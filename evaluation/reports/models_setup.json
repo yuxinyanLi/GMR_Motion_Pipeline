@@ -1,0 +1,613 @@
+{
+  "checked_at_utc": "2026-12-11T13:13:30.503483+00:00",
+  "gmr_retargeting_started": false,
+  "upstream": {
+    "repository": "https://github.com/YanjieZe/GMR",
+    "revision": "25f56db79ac411258b377b6d4ccba0c8ff3372ac",
+    "checkout": "third_party/GMR"
+  },
+  "robots": {
+    "unitree_g1": {
+      "status": "ready",
+      "mjcf": "third_party/GMR/assets/unitree_g1/g1_mocap_29dof.xml",
+      "mjcf_sha256": "943eb0d5e24dad6cb029d3331daf85c139c8f5d8ce9c62e751e3ff69a0e44416",
+      "ik_config": "configs/retargeting/smplx_to_g1.json",
+      "ik_sha256": "e34e04804e19e54a34aae6de2bdc166b12a06dbbbcfd149cf687af56ad437797",
+      "dof": 29,
+      "nq": 36,
+      "nv": 35,
+      "actuators": 29,
+      "meshes_loaded": 35,
+      "mapping_bodies_checked": 14,
+      "root_body": "pelvis",
+      "joints": [
+        {
+          "name": "left_hip_pitch_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -1.57,
+            1.57
+          ],
+          "qpos_address": 7
+        },
+        {
+          "name": "left_hip_roll_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -0.5236,
+            1.57
+          ],
+          "qpos_address": 8
+        },
+        {
+          "name": "left_hip_yaw_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -1.57,
+            1.57
+          ],
+          "qpos_address": 9
+        },
+        {
+          "name": "left_knee_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -0.087267,
+            2.8798
+          ],
+          "qpos_address": 10
+        },
+        {
+          "name": "left_ankle_pitch_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -0.87267,
+            0.5236
+          ],
+          "qpos_address": 11
+        },
+        {
+          "name": "left_ankle_roll_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -0.2618,
+            0.2618
+          ],
+          "qpos_address": 12
+        },
+        {
+          "name": "right_hip_pitch_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -1.57,
+            1.57
+          ],
+          "qpos_address": 13
+        },
+        {
+          "name": "right_hip_roll_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -1.57,
+            0.5236
+          ],
+          "qpos_address": 14
+        },
+        {
+          "name": "right_hip_yaw_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -1.57,
+            1.57
+          ],
+          "qpos_address": 15
+        },
+        {
+          "name": "right_knee_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -0.087267,
+            2.8798
+          ],
+          "qpos_address": 16
+        },
+        {
+          "name": "right_ankle_pitch_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -0.87267,
+            0.5236
+          ],
+          "qpos_address": 17
+        },
+        {
+          "name": "right_ankle_roll_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -0.2618,
+            0.2618
+          ],
+          "qpos_address": 18
+        },
+        {
+          "name": "waist_yaw_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -1.57,
+            1.57
+          ],
+          "qpos_address": 19
+        },
+        {
+          "name": "waist_roll_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -0.52,
+            0.52
+          ],
+          "qpos_address": 20
+        },
+        {
+          "name": "waist_pitch_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -0.52,
+            0.52
+          ],
+          "qpos_address": 21
+        },
+        {
+          "name": "left_shoulder_pitch_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -3.0892,
+            1.149
+          ],
+          "qpos_address": 22
+        },
+        {
+          "name": "left_shoulder_roll_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -0.6,
+            2.2515
+          ],
+          "qpos_address": 23
+        },
+        {
+          "name": "left_shoulder_yaw_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -1.4,
+            2.0
+          ],
+          "qpos_address": 24
+        },
+        {
+          "name": "left_elbow_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -1.0472,
+            1.7
+          ],
+          "qpos_address": 25
+        },
+        {
+          "name": "left_wrist_roll_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -1.97222,
+            1.97222
+          ],
+          "qpos_address": 26
+        },
+        {
+          "name": "left_wrist_pitch_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -1.61443,
+            1.61443
+          ],
+          "qpos_address": 27
+        },
+        {
+          "name": "left_wrist_yaw_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -1.61443,
+            1.61443
+          ],
+          "qpos_address": 28
+        },
+        {
+          "name": "right_shoulder_pitch_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -3.0892,
+            1.149
+          ],
+          "qpos_address": 29
+        },
+        {
+          "name": "right_shoulder_roll_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -2.2515,
+            0.6
+          ],
+          "qpos_address": 30
+        },
+        {
+          "name": "right_shoulder_yaw_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -2.0,
+            1.4
+          ],
+          "qpos_address": 31
+        },
+        {
+          "name": "right_elbow_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -1.0472,
+            1.7
+          ],
+          "qpos_address": 32
+        },
+        {
+          "name": "right_wrist_roll_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -1.97222,
+            1.97222
+          ],
+          "qpos_address": 33
+        },
+        {
+          "name": "right_wrist_pitch_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -1.61443,
+            1.61443
+          ],
+          "qpos_address": 34
+        },
+        {
+          "name": "right_wrist_yaw_joint",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -1.61443,
+            1.61443
+          ],
+          "qpos_address": 35
+        }
+      ]
+    },
+    "booster_k1": {
+      "status": "ready",
+      "mjcf": "third_party/GMR/assets/booster_k1/K1_serial.xml",
+      "mjcf_sha256": "ca24d9c2d11ec0c30827eaa7cd2183f60ff83c6aeca94659f7c482588b329303",
+      "ik_config": "configs/retargeting/smplx_to_k1.json",
+      "ik_sha256": "d42f24077143cb2ce53a95e75fc0bce0522a6146d900581f64c33a1512088da3",
+      "dof": 22,
+      "nq": 29,
+      "nv": 28,
+      "actuators": 22,
+      "meshes_loaded": 23,
+      "mapping_bodies_checked": 12,
+      "root_body": "Trunk",
+      "joints": [
+        {
+          "name": "AAHead_yaw",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -1.0,
+            1.0
+          ],
+          "qpos_address": 7
+        },
+        {
+          "name": "Head_pitch",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -0.349,
+            0.855
+          ],
+          "qpos_address": 8
+        },
+        {
+          "name": "ALeft_Shoulder_Pitch",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -3.316,
+            1.22
+          ],
+          "qpos_address": 9
+        },
+        {
+          "name": "Left_Shoulder_Roll",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -1.74,
+            1.57
+          ],
+          "qpos_address": 10
+        },
+        {
+          "name": "Left_Elbow_Pitch",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -2.27,
+            2.27
+          ],
+          "qpos_address": 11
+        },
+        {
+          "name": "Left_Elbow_Yaw",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -2.44,
+            0.0
+          ],
+          "qpos_address": 12
+        },
+        {
+          "name": "ARight_Shoulder_Pitch",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -3.316,
+            1.22
+          ],
+          "qpos_address": 13
+        },
+        {
+          "name": "Right_Shoulder_Roll",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -1.57,
+            1.74
+          ],
+          "qpos_address": 14
+        },
+        {
+          "name": "Right_Elbow_Pitch",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -2.27,
+            2.27
+          ],
+          "qpos_address": 15
+        },
+        {
+          "name": "Right_Elbow_Yaw",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            0.0,
+            2.44
+          ],
+          "qpos_address": 16
+        },
+        {
+          "name": "Left_Hip_Pitch",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -3.0,
+            2.21
+          ],
+          "qpos_address": 17
+        },
+        {
+          "name": "Left_Hip_Roll",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -0.4,
+            1.57
+          ],
+          "qpos_address": 18
+        },
+        {
+          "name": "Left_Hip_Yaw",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -1.0,
+            1.0
+          ],
+          "qpos_address": 19
+        },
+        {
+          "name": "Left_Knee_Pitch",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            0.0,
+            2.23
+          ],
+          "qpos_address": 20
+        },
+        {
+          "name": "Left_Ankle_Pitch",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -0.87,
+            0.345
+          ],
+          "qpos_address": 21
+        },
+        {
+          "name": "Left_Ankle_Roll",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -0.345,
+            0.345
+          ],
+          "qpos_address": 22
+        },
+        {
+          "name": "Right_Hip_Pitch",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -3.0,
+            2.21
+          ],
+          "qpos_address": 23
+        },
+        {
+          "name": "Right_Hip_Roll",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -1.57,
+            0.4
+          ],
+          "qpos_address": 24
+        },
+        {
+          "name": "Right_Hip_Yaw",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -1.0,
+            1.0
+          ],
+          "qpos_address": 25
+        },
+        {
+          "name": "Right_Knee_Pitch",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            0.0,
+            2.23
+          ],
+          "qpos_address": 26
+        },
+        {
+          "name": "Right_Ankle_Pitch",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -0.87,
+            0.345
+          ],
+          "qpos_address": 27
+        },
+        {
+          "name": "Right_Ankle_Roll",
+          "type": 3,
+          "limited": true,
+          "range_rad": [
+            -0.345,
+            0.345
+          ],
+          "qpos_address": 28
+        }
+      ]
+    }
+  },
+  "dependencies": {
+    "mujoco": "4.1.0",
+    "smplx": "0.1.28",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "smplx": {
+    "status": "ready",
+    "genders": {
+      "male": {
+        "status": "loaded",
+        "sha256": "af7ebc82e44cf098598685474c0592049ddfaca8e850feb0c2b88343f9aacee3",
+        "joints": [
+          1,
+          127,
+          3
+        ],
+        "vertices": [
+          1,
+          10475,
+          3
+        ]
+      },
+      "female": {
+        "status": "loaded",
+        "sha256": "f3ac7af258fd217ab480b839c011545e5826cfa333ab34b3c98244ee3039bddd",
+        "joints": [
+          1,
+          127,
+          3
+        ],
+        "vertices": [
+          1,
+          10475,
+          3
+        ]
+      },
+      "neutral": {
+        "status": "loaded",
+        "sha256": "381c808965deb4f5e845f8c3eddb0cd69930cc72e5774ce4f34c4ce3cf058361",
+        "joints": [
+          1,
+          127,
+          3
+        ],
+        "vertices": [
+          1,
+          10475,
+          3
+        ]
+      }
+    },
+    "sample_frame_check": {
+      "status": "passed",
+      "motion": "projects/05_side_flip/motions/90_08_stageii.npz",
+      "frames_checked": 1
+    }
+  },
+  "status": "ready"
+}

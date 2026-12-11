@@ -1,0 +1,17 @@
+{
+  "experiment_id": "0001_g1_walk_baseline",
+  "question": "Can explicit SMPL-X FK and the pinned upstream GMR map a full walking clip to G1, with traceable timing, joint limits and pose residuals?",
+  "hypothesis": "A simple walking control can establish the data/model/IK interface before interpreting failures on difficult motions",
+  "motion_id": "cmu:08_01",
+  "robot": "unitree_g1",
+  "target_fps": 30,
+  "sampling": "integer_stride_from_original_timestamps",
+  "body_batch_size": 16,
+  "hand_face_policy": "upstream_zero",
+  "height_policy": "upstream_beta0_heuristic",
+  "solver": "daqp",
+  "damping": 0.5,
+  "use_velocity_limit": false,
+  "offset_to_ground": false,
+  "notes": "Control baseline, not one of the ten difficult categories. No K1, training or dynamics claims."
+}

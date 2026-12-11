@@ -1,0 +1,8 @@
+{
+  "mission": "Master GMR through data adaptation, kinematics, retargeting, diagnosis and controlled experiments",
+  "active_robot": "unitree_g1",
+  "deferred_robots": ["booster_k1"],
+  "deferred_work": ["reinforcement_learning", "BeyondMimic", "SuperMimic"],
+  "target_categories": "configs/cmu_categories.json",
+  "experiment_policy": "Preserve original inputs; record hypotheses, hashes, conventions, metrics and limitations"
+}

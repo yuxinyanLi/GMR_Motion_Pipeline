@@ -1,0 +1,611 @@
+{
+  "repository": "https://github.com/YanjieZe/GMR",
+  "commit": "25f56db79ac411258b377b6d4ccba0c8ff3372ac",
+  "files": [
+    {
+      "path": "third_party/GMR/LICENSE",
+      "bytes": 1061,
+      "sha256": "854bc18609996fb5e427ef8d28a9c7b1bbbe2b76b48f218ea1467823e0258fd4"
+    },
+    {
+      "path": "third_party/GMR/general_motion_retargeting/params.py",
+      "bytes": 5120,
+      "sha256": "7865e2251ca4917bb5f412d23533652f6d1bf9d8af450d26305a5d5dc054271a"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/g1_custom_collision_29dof.urdf",
+      "bytes": 38333,
+      "sha256": "e2be8e6323c9af9b1e139f1ba6cfd405b0fa1f144e4fd137ef6c24680c114b2e"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/g1_mocap_29dof.xml",
+      "bytes": 27440,
+      "sha256": "943eb0d5e24dad6cb029d3331daf85c139c8f5d8ce9c62e751e3ff69a0e44416"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/g1_mocap_29dof_with_hands.xml",
+      "bytes": 38641,
+      "sha256": "5d9dae57d5c661fb09e7fac8313525aae87c239b30be99ba4caaa5990b0c9db1"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/LICENSE",
+      "bytes": 1586,
+      "sha256": "6b1b754f76cd8c68f170513277737703cbd8f0872b701ae6124f4be4a3ae7ed8"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/README.md",
+      "bytes": 2064,
+      "sha256": "792f2d2abc2cfd41b435c751115b38a7c0d3fb993cd8e6609232113593cac3be"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/head_link.STL",
+      "bytes": 932784,
+      "sha256": "005fb67fbd3eff94aa8bf4a6e83238174e9f91b6721f7111594322f223724411"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/left_ankle_pitch_link.STL",
+      "bytes": 71184,
+      "sha256": "d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/left_ankle_roll_link.STL",
+      "bytes": 653384,
+      "sha256": "c4092af943141d4d9f74232f3cfa345afc6565f46a077793b8ae0e68b39dc33f"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/left_elbow_link.STL",
+      "bytes": 88784,
+      "sha256": "fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/left_hand_index_0_link.STL",
+      "bytes": 475984,
+      "sha256": "6b35f2f77211d5a366f0b9a4e47c4ee35e536731266f1a34e9efa12db579b892"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/left_hand_index_1_link.STL",
+      "bytes": 1521784,
+      "sha256": "9e315ebc8a7a0cb98e033985b586b20d81cf8aa761181ae61ce56fcb14077a06"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/left_hand_middle_0_link.STL",
+      "bytes": 475984,
+      "sha256": "6b35f2f77211d5a366f0b9a4e47c4ee35e536731266f1a34e9efa12db579b892"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/left_hand_middle_1_link.STL",
+      "bytes": 1521784,
+      "sha256": "9e315ebc8a7a0cb98e033985b586b20d81cf8aa761181ae61ce56fcb14077a06"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/left_hand_palm_link.STL",
+      "bytes": 2140184,
+      "sha256": "23a486b75bd78a9bf03cec25d84d87f97f3dae038cf21a743b6d469b337e4004"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/left_hand_thumb_0_link.STL",
+      "bytes": 8884,
+      "sha256": "a90c721661c0622685488a3c74d1e122c7da89242d3a1daef75edb83422d05e0"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/left_hand_thumb_1_link.STL",
+      "bytes": 475984,
+      "sha256": "445c54a45bc13ce36001556f66bc0f49c83cb40321205ae4d676bb2874325684"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/left_hand_thumb_2_link.STL",
+      "bytes": 1521784,
+      "sha256": "3d8dbe5085acfc213d21aa8b0782e89cd79084e9678f3a85fc7b04a86b029db5"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/left_hip_pitch_link.STL",
+      "bytes": 181684,
+      "sha256": "4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/left_hip_roll_link.STL",
+      "bytes": 192184,
+      "sha256": "91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/left_hip_yaw_link.STL",
+      "bytes": 296284,
+      "sha256": "a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/left_knee_link.STL",
+      "bytes": 854884,
+      "sha256": "8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/left_rubber_hand.STL",
+      "bytes": 2287484,
+      "sha256": "cff2221a690fa69303f61fce68f2d155c1517b52efb6ca9262dd56e0bc6e70fe"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/left_shoulder_pitch_link.STL",
+      "bytes": 176784,
+      "sha256": "f0d1cfd02fcf0d42f95e678eeca33da3afbcc366ffba5c052847773ec4f31d52"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/left_shoulder_roll_link.STL",
+      "bytes": 400284,
+      "sha256": "fb9df21687773522598dc384f1a2945c7519f11cbc8bd372a49170316d6eee88"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/left_shoulder_yaw_link.STL",
+      "bytes": 249184,
+      "sha256": "1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/left_wrist_pitch_link.STL",
+      "bytes": 85984,
+      "sha256": "b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/left_wrist_roll_link.STL",
+      "bytes": 356184,
+      "sha256": "edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/left_wrist_roll_rubber_hand.STL",
+      "bytes": 3484884,
+      "sha256": "e81030abd023bd9e4a308ef376d814a2c12d684d8a7670c335bbd5cd7809c909"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/left_wrist_yaw_link.STL",
+      "bytes": 318684,
+      "sha256": "83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/logo_link.STL",
+      "bytes": 243384,
+      "sha256": "8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/pelvis.STL",
+      "bytes": 1060884,
+      "sha256": "5ba6bbc888e630550140d3c26763f10206da8c8bd30ed886b8ede41c61f57a31"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/pelvis_contour_link.STL",
+      "bytes": 1805184,
+      "sha256": "5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/right_ankle_pitch_link.STL",
+      "bytes": 71184,
+      "sha256": "15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/right_ankle_roll_link.STL",
+      "bytes": 653784,
+      "sha256": "4b66222ea56653e627711b56d0a8949b4920da5df091da0ceb343f54e884e3a5"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/right_elbow_link.STL",
+      "bytes": 88784,
+      "sha256": "1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/right_hand_index_0_link.STL",
+      "bytes": 475984,
+      "sha256": "12ab4300c95e437e834f9aef772b3b431c671bf34338930b52ad11aef73bbd0d"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/right_hand_index_1_link.STL",
+      "bytes": 1521784,
+      "sha256": "c9c34efce4563cacdcfd29fc838a982976d40f5442c71219811dcbbf3923a33d"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/right_hand_middle_0_link.STL",
+      "bytes": 475984,
+      "sha256": "12ab4300c95e437e834f9aef772b3b431c671bf34338930b52ad11aef73bbd0d"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/right_hand_middle_1_link.STL",
+      "bytes": 1521784,
+      "sha256": "c9c34efce4563cacdcfd29fc838a982976d40f5442c71219811dcbbf3923a33d"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/right_hand_palm_link.STL",
+      "bytes": 2140184,
+      "sha256": "86c0b231cc44477d64a6493e5a427ba16617a00738112dd187c652675b086fb9"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/right_hand_thumb_0_link.STL",
+      "bytes": 8884,
+      "sha256": "544298d0ea1088f5b276a10cc6a6a9e533efdd91594955fdc956c46211d07f83"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/right_hand_thumb_1_link.STL",
+      "bytes": 475984,
+      "sha256": "0a9a820da8dd10f298778b714f1364216e8a5976f4fd3a05689ea26327d44bf6"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/right_hand_thumb_2_link.STL",
+      "bytes": 1521784,
+      "sha256": "3f1bfb37668e8f61801c8d25f171fa1949e08666be86c67acad7e0079937cc45"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/right_hip_pitch_link.STL",
+      "bytes": 181284,
+      "sha256": "e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/right_hip_roll_link.STL",
+      "bytes": 192684,
+      "sha256": "4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/right_hip_yaw_link.STL",
+      "bytes": 296284,
+      "sha256": "e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/right_knee_link.STL",
+      "bytes": 852284,
+      "sha256": "63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/right_rubber_hand.STL",
+      "bytes": 2192684,
+      "sha256": "99533b778bca6246144fa511bb9d4e555e075c641f2a0251e04372869cd99d67"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/right_shoulder_pitch_link.STL",
+      "bytes": 176784,
+      "sha256": "24cdb387e0128dfe602770a81c56cdce3a0181d34d039a11d1aaf8819b7b8c02"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/right_shoulder_roll_link.STL",
+      "bytes": 401884,
+      "sha256": "962b97c48f9ce9e8399f45dd9522e0865d19aa9fd299406b2d475a8fc4a53e81"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/right_shoulder_yaw_link.STL",
+      "bytes": 249984,
+      "sha256": "a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/right_wrist_pitch_link.STL",
+      "bytes": 79584,
+      "sha256": "d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/right_wrist_roll_link.STL",
+      "bytes": 356084,
+      "sha256": "a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/right_wrist_roll_rubber_hand.STL",
+      "bytes": 3481584,
+      "sha256": "0729aff1ac4356f9314de13a46906267642e58bc47f0d8a7f17f6590a6242ccf"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/right_wrist_yaw_link.STL",
+      "bytes": 341484,
+      "sha256": "bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/torso_constraint_L_link.STL",
+      "bytes": 203584,
+      "sha256": "82be7f93e85b3d303a1d1e1847e2c916939bd61c424ed1ebd28691ec33909dd1"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/torso_constraint_L_rod_link.STL",
+      "bytes": 74884,
+      "sha256": "c10de1effa7ea797ac268006aa2a739036c7e1f326b2012d711ee2c20c5a6e96"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/torso_constraint_R_link.STL",
+      "bytes": 203584,
+      "sha256": "54ded433a3a0c76027365856fdbd55215643de88846f7d436598a4071e682725"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/torso_constraint_R_rod_link.STL",
+      "bytes": 74884,
+      "sha256": "cb83fd38a9f06c99e3f301c70f12d94ae770a8f0cf9501f83580a27f908990b4"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/torso_link.STL",
+      "bytes": 2232984,
+      "sha256": "e96d023f0368a4e3450b86ca5d4f10227d8141156a373e7da8cb3c93266523e0"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/torso_link_23dof_rev_1_0.STL",
+      "bytes": 7825434,
+      "sha256": "3cd0d56fde14b73c1623304684805029971c4f84b596f9914e823ca70a107fd2"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/torso_link_rev_1_0.STL",
+      "bytes": 2570584,
+      "sha256": "11ddb46f2098efbbd8816b1d65893632d8e78be936376c7cdcd6771899ccc723"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/waist_constraint_L.STL",
+      "bytes": 114684,
+      "sha256": "8ebafdcb4de6871113f0ca2c356618d6e46b1d50f6c0bf9e37f47b9d8e100d99"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/waist_constraint_R.STL",
+      "bytes": 114684,
+      "sha256": "791902a291ffbd35ab97383b7b44ea5d975de7c80eef838797c970790b382ca9"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/waist_roll_link.STL",
+      "bytes": 24184,
+      "sha256": "34f0aa73f41131230be4d25876c944fdf6c24d62553f199ff8b980c15e8913df"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/waist_roll_link_rev_1_0.STL",
+      "bytes": 85884,
+      "sha256": "b67c347a05abc3e8ddae600d98a082bee273bb39f8e651647708b0a7140a8a97"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/waist_support_link.STL",
+      "bytes": 150484,
+      "sha256": "1fae9e1bb609848a1667d32eed8d6083ae443538a306843056a2a660f1b2926a"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/waist_yaw_link.STL",
+      "bytes": 336284,
+      "sha256": "2883f20e03f09b669b5b4ce10677ee6b5191c0934b584d7cbaef2d0662856ffb"
+    },
+    {
+      "path": "third_party/GMR/assets/unitree_g1/meshes/waist_yaw_link_rev_1_0.STL",
+      "bytes": 619984,
+      "sha256": "ec6db442b11f25eed898b5add07940c85d804f300de24dcbd264ccd8be7d554c"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/K1_locomotion.urdf",
+      "bytes": 27956,
+      "sha256": "e6fc32a7610b88da644eb09631a2f0820b4bd427bab5fcc04310171495f48ead"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/K1_serial-ZED.urdf",
+      "bytes": 29739,
+      "sha256": "ab16586e4416663fafcc49ae12eae3613d6fed5418d76e1bf4e79478824cceaa"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/K1_serial.urdf",
+      "bytes": 29738,
+      "sha256": "80805a31f4f21add9c8cc3e67798720858c4ef8da41826842aa7a49a77029610"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/K1_serial.xml",
+      "bytes": 17277,
+      "sha256": "ca24d9c2d11ec0c30827eaa7cd2183f60ff83c6aeca94659f7c482588b329303"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Head_1.STL",
+      "bytes": 509184,
+      "sha256": "9ab00ca2c2ae9b27cdd54cdbbe7d9e50b1873f5815163aef5d719beceb445c96"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Head_2.STL",
+      "bytes": 1648984,
+      "sha256": "37f25818c86ee6f5c69be6e8bbea670aae46814834f8f74ba460945d2c0e084b"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Head_2_ZED.STL",
+      "bytes": 4445234,
+      "sha256": "af0568dcba894d67b8fa3184569db0d64020e3bef7ab40b2684ffc6458e8c666"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/L1_XX_Ball.STL",
+      "bytes": 117684,
+      "sha256": "1e668ea0d7e1b42f83c2de6f2a01682d18c420bef56a334d6842e17226964deb"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/L1_X_Ball.STL",
+      "bytes": 117684,
+      "sha256": "48036910b576cc3536945fcad2963f0fb1e39c0a7749586ef2ed127217271eb1"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/L1_Y_Ball.STL",
+      "bytes": 117684,
+      "sha256": "48036910b576cc3536945fcad2963f0fb1e39c0a7749586ef2ed127217271eb1"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/L2_XX_Ball.STL",
+      "bytes": 117684,
+      "sha256": "9008bd32fb3d396f00c5f6ae34def57c04ad4f0a65365389ac5cb0c3131a1e5e"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/L2_X_Ball.STL",
+      "bytes": 117684,
+      "sha256": "39c0db9c3689ac195efdc441ef1ec5ac7d481692e54d73f5f55ff0a623ee3685"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/L2_Y_Ball.STL",
+      "bytes": 117684,
+      "sha256": "39c0db9c3689ac195efdc441ef1ec5ac7d481692e54d73f5f55ff0a623ee3685"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Left_Ankle_Cross.STL",
+      "bytes": 105984,
+      "sha256": "1798cb3b9721d82c913ce4b0080da9c0eaa69749445bc4a8d6f13dc6a69da232"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Left_Arm_1.STL",
+      "bytes": 142584,
+      "sha256": "e1a6de4b34f17260daa09b81aa3bc115d450787b808190aca286073b45540775"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Left_Arm_2.STL",
+      "bytes": 1258184,
+      "sha256": "b5861bc9f6119baf50f131bbc4f6420867e63c7c1de31792d1e788cac70ad8ae"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Left_Arm_3.STL",
+      "bytes": 147484,
+      "sha256": "5424bdfedad4e70edc2dab6587bf0062c44489768c6e53ba4c2e58d700267f78"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Left_Arm_4.STL",
+      "bytes": 117584,
+      "sha256": "e7de1dc79b85b23792eaf8d49688891876f46b4eab7234f2513ae9e241a72b14"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Left_Crank_Down.STL",
+      "bytes": 374384,
+      "sha256": "6029af63bb74aef9cdc6591d42d03820ed66c4229a8d71205cf787a00d18d2af"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Left_Crank_Up.STL",
+      "bytes": 374384,
+      "sha256": "8be37024b0668c6c6968845dda90d3b0ae463f0a1d78940ab796782c8b492903"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Left_Foot.STL",
+      "bytes": 661684,
+      "sha256": "8dd6582601ad0679683b2c3cb4253adf630893ac43f3a131c62dd75c3d9d9a74"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Left_Hip_Pitch.STL",
+      "bytes": 132784,
+      "sha256": "ca604e643aaf41ec4d05c8a13ff66ce39587f9d80be7268376c2a6368decd55f"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Left_Hip_Roll.STL",
+      "bytes": 37584,
+      "sha256": "aa278205ca751295c3d073ca3ddf682762a66218e6e5f239a22109b1d8f5ecf9"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Left_Hip_Yaw.STL",
+      "bytes": 211384,
+      "sha256": "2d8ed37c3a7c954937d5e3b462869f93292e4c4b76047fd4667380fedd3d66d2"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Left_Link_Long.STL",
+      "bytes": 181584,
+      "sha256": "df3ee938304e26bd752bb31a571896e08445a8e2232c8977e20c56f55d75bb92"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Left_Link_Short.STL",
+      "bytes": 188584,
+      "sha256": "8b6dd6f8cc8a6c7cbb344390b5171ec21b878d4a929b0285864751898cff5e9d"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Left_Shank.STL",
+      "bytes": 314184,
+      "sha256": "0e99f5850ba752492a7d5fa0fb066efae03823cb4020e7e57a38e652a34be85c"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/R1_XX_Ball.STL",
+      "bytes": 117684,
+      "sha256": "ec00f40d361b80aec85a24d5899424266ffd116f62426f1dbfbc6b29999525dc"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/R1_X_Ball.STL",
+      "bytes": 117684,
+      "sha256": "cc8889f243a7b3966b675961164cbbb50bb83d0ab832049f0d7d92335cbe43d2"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/R1_Y_Ball.STL",
+      "bytes": 117684,
+      "sha256": "cc8889f243a7b3966b675961164cbbb50bb83d0ab832049f0d7d92335cbe43d2"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/R2_XX_Ball.STL",
+      "bytes": 117684,
+      "sha256": "7baa5dc5f93dea8bfc8997ebf58abbf41907b6984b05db3ad9ebca3ea9fd58f6"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/R2_X_Ball.STL",
+      "bytes": 117684,
+      "sha256": "f3254f620659e20503e6b386a23b577fa3882409aa7ba819a786a441dba1e2a4"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/R2_Y_Ball.STL",
+      "bytes": 117684,
+      "sha256": "f3254f620659e20503e6b386a23b577fa3882409aa7ba819a786a441dba1e2a4"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Right_Ankle_Cross.STL",
+      "bytes": 105984,
+      "sha256": "fd59798e9b4b55661372b601db3dbec9ef5567256b631c3d679a2e3446638256"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Right_Arm_1.STL",
+      "bytes": 142084,
+      "sha256": "1dc1518437d0b2de09d7c559d13f620ee4910b985ca0b70cb387f29fad67a7d6"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Right_Arm_2.STL",
+      "bytes": 1222784,
+      "sha256": "2f7f4bf14aac5fdb06974c2336be24b5f5577b069a6e0a36e98a443779bb15cc"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Right_Arm_3.STL",
+      "bytes": 216234,
+      "sha256": "e3ae9cbd20736f4c3b29b2a455b07d8a59e6c093258d467fc20ecd4dc4b7486d"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Right_Arm_4.STL",
+      "bytes": 117884,
+      "sha256": "4a70e0006cc89bfeacb9b825821cdf715113b9cf7d267de6fe4b64ad3e5b9aad"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Right_Crank_Down.STL",
+      "bytes": 374384,
+      "sha256": "f04e3b5badf9c5f84bfa386bae2852be80481ec56f8f97ce7bfb2f8d6d0c80aa"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Right_Crank_Up.STL",
+      "bytes": 155984,
+      "sha256": "1fab2a0a32fc4395aa254482b51e8c18e3223b0d0d051b3abcabf0da78794c5d"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Right_Foot.STL",
+      "bytes": 661684,
+      "sha256": "09d148b13607357b9624087f97313ca7629113cc13ea8f31dd11f92aacabd5cb"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Right_Hip_Pitch.STL",
+      "bytes": 132784,
+      "sha256": "ab6052ca8f6a2ddf75ad536e3daf51024cbd8f6b9fa5ca36a8ac966347d850ac"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Right_Hip_Roll.STL",
+      "bytes": 37584,
+      "sha256": "9655e49b0ae12366eb8dba28dcc9593d63d6ec7a8431d90dc692041c8bb74765"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Right_Hip_Yaw.STL",
+      "bytes": 211284,
+      "sha256": "dd54f3cd1cdbaead210692a4cd4e131a1b696ceefd9715ab1eb6a8e9f44d88aa"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Right_Link_Long.STL",
+      "bytes": 181584,
+      "sha256": "fd8474e54cc1738247b3ac7841f171fe1befe21918e5aa7e458c6a6cf9a2f151"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Right_Link_Short.STL",
+      "bytes": 188584,
+      "sha256": "13fc390e6a225f057090b7185b9a1fc6cfb664bd159cadcdd8e041cb60e5650f"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Right_Shank.STL",
+      "bytes": 314284,
+      "sha256": "6a7e831055148894ba623bf8d2eca27f2cef32e324819566c39e33cb12c0b4f9"
+    },
+    {
+      "path": "third_party/GMR/assets/booster_k1/meshes/Trunk.STL",
+      "bytes": 356484,
+      "sha256": "6c2fc1adb1d3d23c081b6cebab1a4d1da57adbd726d6e72c143281ba696ddd5d"
+    },
+    {
+      "path": "third_party/GMR/general_motion_retargeting/ik_configs/smplx_to_g1.json",
+      "bytes": 9737,
+      "sha256": "e34e04804e19e54a34aae6de2bdc166b12a06dbbbcfd149cf687af56ad437797"
+    },
+    {
+      "path": "third_party/GMR/general_motion_retargeting/ik_configs/smplx_to_k1.json",
+      "bytes": 7974,
+      "sha256": "d42f24077143cb2ce53a95e75fc0bce0522a6146d900581f64c33a1512088da3"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Install torch CPU separately; see docs/模型配置说明.md.
+mujoco
+smplx
+numpy
+scipy

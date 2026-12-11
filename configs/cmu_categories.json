@@ -1,0 +1,147 @@
+{
+  "status": "user_defined_ten_targets_description_screening_only",
+  "categories": {
+    "run_up_backflip": "backflip|bkwd.*summersult|bck.*flp",
+    "standing_backflip": "backflip|bkwd.*summersult|bck.*flp",
+    "flip_360": "360",
+    "flip_180": "180",
+    "side_flip": "side[ _-]*flip",
+    "multiple_backflips": "backflips|BreakSequencewithFlips|cartwheel into backflip",
+    "side_roll": "roll",
+    "standing_long_jump": "long jump|JumpForward|forward jump|Jump(?:ing)? Distances",
+    "running_jump": "\\brun\\s*,?\\s+(?:jump|leap)|running jump",
+    "fall_and_get_up": "fall|slip|(?:get|getting) up.*(?:floor|ground|face down|side|back)|(?:lay|lying).*get.*up"
+  },
+  "definitions": {
+    "run_up_backflip": {
+      "id": "01",
+      "name_zh": "助跑后空翻",
+      "name_en": "Run-up Backflip",
+      "evidence_status": "related_only",
+      "caveat": "后翻描述未明确助跑；侧手翻接后翻不能直接等同助跑后空翻。",
+      "priority_clips": [
+        "90_01",
+        "88_05",
+        "90_19"
+      ]
+    },
+    "standing_backflip": {
+      "id": "02",
+      "name_zh": "原地后空翻",
+      "name_en": "Standing Backflip",
+      "evidence_status": "related_only",
+      "caveat": "未明确原地起跳及是否手撑，需预览起跳全过程。",
+      "priority_clips": [
+        "90_01",
+        "90_19"
+      ]
+    },
+    "flip_360": {
+      "id": "03",
+      "name_zh": "360° 翻转",
+      "name_en": "360° Flip",
+      "evidence_status": "related_only",
+      "caveat": "360 jump/turn 可能是竖直轴转体跳，不能直接标为空翻；需确认旋转轴。",
+      "priority_clips": [
+        "75_08",
+        "75_09",
+        "91_60",
+        "105_60"
+      ]
+    },
+    "flip_180": {
+      "id": "04",
+      "name_zh": "180° 翻转",
+      "name_en": "180° Flip",
+      "evidence_status": "related_only",
+      "caveat": "180 jump 不直接证明空翻；需确认转体与翻转的类别边界。",
+      "priority_clips": [
+        "75_06",
+        "91_53",
+        "105_53"
+      ]
+    },
+    "side_flip": {
+      "id": "05",
+      "name_zh": "侧空翻",
+      "name_en": "Side Flip",
+      "evidence_status": "explicit_description_candidate",
+      "caveat": "描述明确为侧翻；仍需确认无手支撑、腾空与动作质量。",
+      "priority_clips": [
+        "90_08"
+      ]
+    },
+    "multiple_backflips": {
+      "id": "06",
+      "name_zh": "连续空翻",
+      "name_en": "Multiple Backflips",
+      "evidence_status": "related_only",
+      "caveat": "复数 flips 未说明连续后空翻；需确认方向、次数和连续性。",
+      "priority_clips": [
+        "85_14",
+        "88_05"
+      ]
+    },
+    "side_roll": {
+      "id": "07",
+      "name_zh": "侧滚翻",
+      "name_en": "Side Roll",
+      "evidence_status": "related_only",
+      "caveat": "roll over / wide leg roll 未明确侧向；跑动前滚不是侧滚翻。",
+      "priority_clips": [
+        "111_21",
+        "90_33",
+        "90_34",
+        "90_35",
+        "90_36"
+      ]
+    },
+    "standing_long_jump": {
+      "id": "08",
+      "name_zh": "立定跳远",
+      "name_en": "Standing Long Jump",
+      "evidence_status": "related_only",
+      "caveat": "long/forward jump 未说明立定双脚起跳，需排除助跑。",
+      "priority_clips": [
+        "83_42",
+        "83_43",
+        "83_47",
+        "83_50",
+        "75_15"
+      ]
+    },
+    "running_jump": {
+      "id": "09",
+      "name_zh": "助跑跳跃",
+      "name_en": "Running Jump",
+      "evidence_status": "explicit_description_candidate",
+      "caveat": "描述明确跑与跳；仍需核实连续性、障碍物依赖和切分区间。",
+      "priority_clips": [
+        "75_01",
+        "75_02",
+        "75_03",
+        "49_04",
+        "49_05",
+        "127_21",
+        "127_22"
+      ]
+    },
+    "fall_and_get_up": {
+      "id": "10",
+      "name_zh": "跌倒与自主起身",
+      "name_en": "Fall and Get Up",
+      "evidence_status": "components_only",
+      "caveat": "跌倒和地面起身分别有候选，尚未确认同序列连续跌倒后自主起身；主动躺下不等同跌倒。",
+      "priority_clips": [
+        "90_16",
+        "90_18",
+        "140_01",
+        "140_02",
+        "140_04",
+        "140_08",
+        "140_09",
+        "113_08"
+      ]
+    }
+  }
+}

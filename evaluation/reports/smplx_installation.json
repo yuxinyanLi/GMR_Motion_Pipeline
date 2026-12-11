@@ -1,0 +1,35 @@
+{
+  "status": "installed_verified",
+  "installed_at_utc": "2026-12-11T13:12:53.664091+00:00",
+  "source": "user_provided_download",
+  "archive": "C:\\Users\\tatak\\Downloads\\models_smplx_v1_1.zip",
+  "archive_bytes": 870108517,
+  "archive_sha256": "cb593838a5d602395735081c7a8fd1d6b04fba261042b84e24644d875039be61",
+  "files": [
+    {
+      "path": "C:\\Users\\tatak\\Projects\\GMR_Motion_Pipeline\\assets\\body_models\\smplx\\SMPLX_MALE.pkl",
+      "archive_member": "models/smplx/SMPLX_MALE.pkl",
+      "bytes": 544477159,
+      "sha256": "af7ebc82e44cf098598685474c0592049ddfaca8e850feb0c2b88343f9aacee3",
+      "zip_crc_verified": true,
+      "written_sha256_verified": true
+    },
+    {
+      "path": "C:\\Users\\tatak\\Projects\\GMR_Motion_Pipeline\\assets\\body_models\\smplx\\SMPLX_FEMALE.pkl",
+      "archive_member": "models/smplx/SMPLX_FEMALE.pkl",
+      "bytes": 544434140,
+      "sha256": "f3ac7af258fd217ab480b839c011545e5826cfa333ab34b3c98244ee3039bddd",
+      "zip_crc_verified": true,
+      "written_sha256_verified": true
+    },
+    {
+      "path": "C:\\Users\\tatak\\Projects\\GMR_Motion_Pipeline\\assets\\body_models\\smplx\\SMPLX_NEUTRAL.pkl",
+      "archive_member": "models/smplx/SMPLX_NEUTRAL.pkl",
+      "bytes": 544173380,
+      "sha256": "381c808965deb4f5e845f8c3eddb0cd69930cc72e5774ce4f34c4ce3cf058361",
+      "zip_crc_verified": true,
+      "written_sha256_verified": true
+    }
+  ],
+  "upstream_version": "This is \"Version 1.0\" of SMPL-X."
+}

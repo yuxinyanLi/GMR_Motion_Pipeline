@@ -1,0 +1,117 @@
+{
+  "status": "data_prepared_pending_preview",
+  "gmr_started": false,
+  "dataset_root": "D:\\MotionDatasets\\CMU_verified",
+  "motion_files": 1983,
+  "assigned_unique_motions": 89,
+  "unassigned_motions": 1894,
+  "candidate_assignments": 97,
+  "storage_mode": "full_npz_copies",
+  "local_motion_files": 97,
+  "local_motion_bytes": 434771296,
+  "categories": [
+    {
+      "id": "01",
+      "category": "run_up_backflip",
+      "name_zh": "助跑后空翻",
+      "candidate_count": 5,
+      "priority_count": 3,
+      "path": "01_run_up_backflip",
+      "evidence_status": "related_only",
+      "full_motion_files": 5
+    },
+    {
+      "id": "02",
+      "category": "standing_backflip",
+      "name_zh": "原地后空翻",
+      "candidate_count": 5,
+      "priority_count": 2,
+      "path": "02_standing_backflip",
+      "evidence_status": "related_only",
+      "full_motion_files": 5
+    },
+    {
+      "id": "03",
+      "category": "flip_360",
+      "name_zh": "360° 翻转",
+      "candidate_count": 12,
+      "priority_count": 4,
+      "path": "03_flip_360",
+      "evidence_status": "related_only",
+      "full_motion_files": 12
+    },
+    {
+      "id": "04",
+      "category": "flip_180",
+      "name_zh": "180° 翻转",
+      "candidate_count": 10,
+      "priority_count": 3,
+      "path": "04_flip_180",
+      "evidence_status": "related_only",
+      "full_motion_files": 10
+    },
+    {
+      "id": "05",
+      "category": "side_flip",
+      "name_zh": "侧空翻",
+      "candidate_count": 1,
+      "priority_count": 1,
+      "path": "05_side_flip",
+      "evidence_status": "explicit_description_candidate",
+      "full_motion_files": 1
+    },
+    {
+      "id": "06",
+      "category": "multiple_backflips",
+      "name_zh": "连续空翻",
+      "candidate_count": 2,
+      "priority_count": 2,
+      "path": "06_multiple_backflips",
+      "evidence_status": "related_only",
+      "full_motion_files": 2
+    },
+    {
+      "id": "07",
+      "category": "side_roll",
+      "name_zh": "侧滚翻",
+      "candidate_count": 10,
+      "priority_count": 5,
+      "path": "07_side_roll",
+      "evidence_status": "related_only",
+      "full_motion_files": 10
+    },
+    {
+      "id": "08",
+      "category": "standing_long_jump",
+      "name_zh": "立定跳远",
+      "candidate_count": 22,
+      "priority_count": 5,
+      "path": "08_standing_long_jump",
+      "evidence_status": "related_only",
+      "full_motion_files": 22
+    },
+    {
+      "id": "09",
+      "category": "running_jump",
+      "name_zh": "助跑跳跃",
+      "candidate_count": 10,
+      "priority_count": 7,
+      "path": "09_running_jump",
+      "evidence_status": "explicit_description_candidate",
+      "full_motion_files": 10
+    },
+    {
+      "id": "10",
+      "category": "fall_and_get_up",
+      "name_zh": "跌倒与自主起身",
+      "candidate_count": 20,
+      "priority_count": 8,
+      "path": "10_fall_and_get_up",
+      "evidence_status": "components_only",
+      "full_motion_files": 20
+    }
+  ],
+  "archive_sha256": "8a276bd0ed23fa72202f80f1dcf8fd9a336eb053ad86233cd47a9a2f51210270",
+  "manifest_sha256": "c3e699714bdbc2cac7615ca02eded15eaaece94f4b9403218d9ab85d8bd22f56",
+  "categories_sha256": "e47a78c97cf6f8ca103a62f51c24bde2a936acfffd4f3cce67177738d76c3d9d"
+}

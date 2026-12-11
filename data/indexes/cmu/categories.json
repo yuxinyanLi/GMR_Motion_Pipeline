@@ -1,0 +1,290 @@
+{
+  "category_definition_status": "user_defined_ten_targets_description_screening_only",
+  "motion_count": 1983,
+  "description_matches": 1925,
+  "unmatched_paths": [
+    "CMU/63/63_14_stageii.npz",
+    "CMU/63/63_16_stageii.npz",
+    "CMU/63/63_09_stageii.npz",
+    "CMU/63/63_08_stageii.npz",
+    "CMU/63/63_19_stageii.npz",
+    "CMU/63/63_21_stageii.npz",
+    "CMU/63/63_17_stageii.npz",
+    "CMU/63/63_11_stageii.npz",
+    "CMU/63/63_29_stageii.npz",
+    "CMU/63/63_05_stageii.npz",
+    "CMU/63/63_30_stageii.npz",
+    "CMU/63/63_07_stageii.npz",
+    "CMU/63/63_06_stageii.npz",
+    "CMU/63/63_18_stageii.npz",
+    "CMU/63/63_25_stageii.npz",
+    "CMU/63/63_24_stageii.npz",
+    "CMU/63/63_02_stageii.npz",
+    "CMU/63/63_26_stageii.npz",
+    "CMU/63/63_12_stageii.npz",
+    "CMU/63/63_04_stageii.npz",
+    "CMU/63/63_20_stageii.npz",
+    "CMU/63/63_13_stageii.npz",
+    "CMU/63/63_28_stageii.npz",
+    "CMU/63/63_10_stageii.npz",
+    "CMU/63/63_15_stageii.npz",
+    "CMU/63/63_27_stageii.npz",
+    "CMU/63/63_22_stageii.npz",
+    "CMU/63/63_03_stageii.npz",
+    "CMU/63/63_23_stageii.npz",
+    "CMU/73/73_09_stageii.npz",
+    "CMU/73/73_04_stageii.npz",
+    "CMU/73/73_06_stageii.npz",
+    "CMU/73/73_10_stageii.npz",
+    "CMU/73/73_03_stageii.npz",
+    "CMU/73/73_08_stageii.npz",
+    "CMU/73/73_05_stageii.npz",
+    "CMU/73/73_01_stageii.npz",
+    "CMU/73/73_02_stageii.npz",
+    "CMU/84/84_07_stageii.npz",
+    "CMU/84/84_15_stageii.npz",
+    "CMU/84/84_02_stageii.npz",
+    "CMU/84/84_16_stageii.npz",
+    "CMU/84/84_09_stageii.npz",
+    "CMU/84/84_10_stageii.npz",
+    "CMU/84/84_08_stageii.npz",
+    "CMU/84/84_03_stageii.npz",
+    "CMU/84/84_20_stageii.npz",
+    "CMU/84/84_06_stageii.npz",
+    "CMU/84/84_18_stageii.npz",
+    "CMU/84/84_04_stageii.npz",
+    "CMU/84/84_13_stageii.npz",
+    "CMU/84/84_11_stageii.npz",
+    "CMU/84/84_05_stageii.npz",
+    "CMU/84/84_14_stageii.npz",
+    "CMU/84/84_01_stageii.npz",
+    "CMU/84/84_19_stageii.npz",
+    "CMU/84/84_17_stageii.npz",
+    "CMU/84/84_12_stageii.npz"
+  ],
+  "candidate_counts": {
+    "run_up_backflip": 5,
+    "standing_backflip": 5,
+    "flip_360": 12,
+    "flip_180": 10,
+    "side_flip": 1,
+    "multiple_backflips": 2,
+    "side_roll": 10,
+    "standing_long_jump": 22,
+    "running_jump": 10,
+    "fall_and_get_up": 20
+  },
+  "note": "Multi-label regex candidates; no motion preview performed",
+  "target_assessments": {
+    "run_up_backflip": {
+      "id": "01",
+      "name_zh": "助跑后空翻",
+      "name_en": "Run-up Backflip",
+      "evidence_status": "related_only",
+      "caveat": "后翻描述未明确助跑；侧手翻接后翻不能直接等同助跑后空翻。",
+      "priority_clips": [
+        "90_01",
+        "88_05",
+        "90_19"
+      ],
+      "retrieval_count": 5,
+      "shortlist_count": 3,
+      "preview_verified_count": 0
+    },
+    "standing_backflip": {
+      "id": "02",
+      "name_zh": "原地后空翻",
+      "name_en": "Standing Backflip",
+      "evidence_status": "related_only",
+      "caveat": "未明确原地起跳及是否手撑，需预览起跳全过程。",
+      "priority_clips": [
+        "90_01",
+        "90_19"
+      ],
+      "retrieval_count": 5,
+      "shortlist_count": 2,
+      "preview_verified_count": 0
+    },
+    "flip_360": {
+      "id": "03",
+      "name_zh": "360° 翻转",
+      "name_en": "360° Flip",
+      "evidence_status": "related_only",
+      "caveat": "360 jump/turn 可能是竖直轴转体跳，不能直接标为空翻；需确认旋转轴。",
+      "priority_clips": [
+        "75_08",
+        "75_09",
+        "91_60",
+        "105_60"
+      ],
+      "retrieval_count": 12,
+      "shortlist_count": 4,
+      "preview_verified_count": 0
+    },
+    "flip_180": {
+      "id": "04",
+      "name_zh": "180° 翻转",
+      "name_en": "180° Flip",
+      "evidence_status": "related_only",
+      "caveat": "180 jump 不直接证明空翻；需确认转体与翻转的类别边界。",
+      "priority_clips": [
+        "75_06",
+        "91_53",
+        "105_53"
+      ],
+      "retrieval_count": 10,
+      "shortlist_count": 3,
+      "preview_verified_count": 0
+    },
+    "side_flip": {
+      "id": "05",
+      "name_zh": "侧空翻",
+      "name_en": "Side Flip",
+      "evidence_status": "explicit_description_candidate",
+      "caveat": "描述明确为侧翻；仍需确认无手支撑、腾空与动作质量。",
+      "priority_clips": [
+        "90_08"
+      ],
+      "retrieval_count": 1,
+      "shortlist_count": 1,
+      "preview_verified_count": 0
+    },
+    "multiple_backflips": {
+      "id": "06",
+      "name_zh": "连续空翻",
+      "name_en": "Multiple Backflips",
+      "evidence_status": "related_only",
+      "caveat": "复数 flips 未说明连续后空翻；需确认方向、次数和连续性。",
+      "priority_clips": [
+        "85_14",
+        "88_05"
+      ],
+      "retrieval_count": 2,
+      "shortlist_count": 2,
+      "preview_verified_count": 0
+    },
+    "side_roll": {
+      "id": "07",
+      "name_zh": "侧滚翻",
+      "name_en": "Side Roll",
+      "evidence_status": "related_only",
+      "caveat": "roll over / wide leg roll 未明确侧向；跑动前滚不是侧滚翻。",
+      "priority_clips": [
+        "111_21",
+        "90_33",
+        "90_34",
+        "90_35",
+        "90_36"
+      ],
+      "retrieval_count": 10,
+      "shortlist_count": 5,
+      "preview_verified_count": 0
+    },
+    "standing_long_jump": {
+      "id": "08",
+      "name_zh": "立定跳远",
+      "name_en": "Standing Long Jump",
+      "evidence_status": "related_only",
+      "caveat": "long/forward jump 未说明立定双脚起跳，需排除助跑。",
+      "priority_clips": [
+        "83_42",
+        "83_43",
+        "83_47",
+        "83_50",
+        "75_15"
+      ],
+      "retrieval_count": 22,
+      "shortlist_count": 5,
+      "preview_verified_count": 0
+    },
+    "running_jump": {
+      "id": "09",
+      "name_zh": "助跑跳跃",
+      "name_en": "Running Jump",
+      "evidence_status": "explicit_description_candidate",
+      "caveat": "描述明确跑与跳；仍需核实连续性、障碍物依赖和切分区间。",
+      "priority_clips": [
+        "75_01",
+        "75_02",
+        "75_03",
+        "49_04",
+        "49_05",
+        "127_21",
+        "127_22"
+      ],
+      "retrieval_count": 10,
+      "shortlist_count": 7,
+      "preview_verified_count": 0
+    },
+    "fall_and_get_up": {
+      "id": "10",
+      "name_zh": "跌倒与自主起身",
+      "name_en": "Fall and Get Up",
+      "evidence_status": "components_only",
+      "caveat": "跌倒和地面起身分别有候选，尚未确认同序列连续跌倒后自主起身；主动躺下不等同跌倒。",
+      "priority_clips": [
+        "90_16",
+        "90_18",
+        "140_01",
+        "140_02",
+        "140_04",
+        "140_08",
+        "140_09",
+        "113_08"
+      ],
+      "retrieval_count": 20,
+      "shortlist_count": 8,
+      "preview_verified_count": 0
+    }
+  },
+  "reference_only_acrobatics": [
+    {
+      "clip_id": "87_03",
+      "description": "Backflip",
+      "available_in_archive": false
+    },
+    {
+      "clip_id": "87_04",
+      "description": "backflip",
+      "available_in_archive": false
+    },
+    {
+      "clip_id": "88_01",
+      "description": "backflip",
+      "available_in_archive": false
+    },
+    {
+      "clip_id": "88_02",
+      "description": "backflips, jump onto platform, handstands, vertical pushups",
+      "available_in_archive": false
+    },
+    {
+      "clip_id": "88_04",
+      "description": "stretches, cartwheels, flips, spin kicks, spins, and fall",
+      "available_in_archive": false
+    },
+    {
+      "clip_id": "89_03",
+      "description": "flip and stand on one hand",
+      "available_in_archive": false
+    },
+    {
+      "clip_id": "89_04",
+      "description": "spins, flips, stand on one hand",
+      "available_in_archive": false
+    },
+    {
+      "clip_id": "89_05",
+      "description": "spin upside down, handstand, flips",
+      "available_in_archive": false
+    },
+    {
+      "clip_id": "90_09",
+      "description": "Flip forward onto hands and back again",
+      "available_in_archive": false
+    }
+  ],
+  "official_description_count": 2435,
+  "fps_disagreement_count": 300,
+  "categories_sha256": "e47a78c97cf6f8ca103a62f51c24bde2a936acfffd4f3cce67177738d76c3d9d"
+}

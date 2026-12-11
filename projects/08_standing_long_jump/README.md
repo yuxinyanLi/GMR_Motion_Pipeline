@@ -1,0 +1,13 @@
+# 08 立定跳远 / Standing Long Jump
+
+本目录只准备候选数据，尚未运行 GMR。
+
+- 描述检索候选：22 条；优先候选：5 条。
+- 证据状态：`related_only`，全部 `review_status=unreviewed`。
+- 判断限制：long/forward jump 未说明立定双脚起跳，需排除助跑。
+
+`motions/` 存放本类别候选的完整原始 NPZ 副本，包含全部帧与数组，可直接打开使用。`candidates.csv` 中 `local_path` 指向本目录内完整文件，`source_path` 保留 D 盘来源。同一动作可属于多个候选类别。`priority=True` 表示优先预览，不表示已经合格。
+
+本地副本已逐文件核对 SHA-256，与原始文件一致；类别与动作质量尚未人工确认。原始帧率对照不同的文件仍需核实；数据未重采样、未切分、未修改。
+
+后续人工选片记录请另建 `review.csv`，建议字段为 motion_id、source_sha256、start_frame、end_frame、verified_fps、accepted、review_note。不要直接修改自动生成的 candidates.csv。

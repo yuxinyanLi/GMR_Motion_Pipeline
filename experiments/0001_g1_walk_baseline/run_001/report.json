@@ -1,0 +1,133 @@
+{
+  "status": "completed_kinematic_baseline",
+  "config": {
+    "experiment_id": "0001_g1_walk_baseline",
+    "question": "Can explicit SMPL-X FK and the pinned upstream GMR map a full walking clip to G1, with traceable timing, joint limits and pose residuals?",
+    "hypothesis": "A simple walking control can establish the data/model/IK interface before interpreting failures on difficult motions",
+    "motion_id": "cmu:08_01",
+    "robot": "unitree_g1",
+    "target_fps": 30,
+    "sampling": "integer_stride_from_original_timestamps",
+    "body_batch_size": 16,
+    "hand_face_policy": "upstream_zero",
+    "height_policy": "upstream_beta0_heuristic",
+    "solver": "daqp",
+    "damping": 0.5,
+    "use_velocity_limit": false,
+    "offset_to_ground": false,
+    "notes": "Control baseline, not one of the ten difficult categories. No K1, training or dynamics claims."
+  },
+  "source": {
+    "motion_id": "cmu:08_01",
+    "relative_path": "CMU/08/08_01_stageii.npz",
+    "description": "walk",
+    "candidate_categories": "",
+    "candidate_evidence": "{}",
+    "review_status": "unreviewed",
+    "frames": "277",
+    "fps": "120.0",
+    "original_cmu_fps": "120.0",
+    "description_source": "https://mocap.cs.cmu.edu/search.php",
+    "duration_s": "2.308333333333333",
+    "sha256": "d32770f62ce392857b8952b4a4fccb4ede89e4ff0e71ae2bd7ce44bc7da4713c"
+  },
+  "source_path": "D:\\MotionDatasets\\CMU_verified\\CMU\\08\\08_01_stageii.npz",
+  "gmr_commit": "25f56db79ac411258b377b6d4ccba0c8ff3372ac",
+  "input_hashes": {
+    "configs\\experiments\\0001_g1_walk_baseline.json": "fd71297bc3bc8f9924622303a39bf406862b3922a98e514146a90b2dbb5d76d4",
+    "third_party\\GMR\\assets\\unitree_g1\\g1_mocap_29dof.xml": "943eb0d5e24dad6cb029d3331daf85c139c8f5d8ce9c62e751e3ff69a0e44416",
+    "configs\\retargeting\\smplx_to_g1.json": "e34e04804e19e54a34aae6de2bdc166b12a06dbbbcfd149cf687af56ad437797",
+    "scripts\\run_g1_baseline.py": "ab8f92957eddd1ac6187083ceedd9fbc2c0fc3451018c44f5da190dc676798a5",
+    "motion_pipeline\\smplx_adapter.py": "98d5350b41bd334f692e63ce034a0e0c6203f2e186abec3ea600aada045c28e6",
+    "third_party\\GMR\\general_motion_retargeting\\motion_retarget.py": "53dd6a2f88eab54f8a0575955f721c9861718c43566cfcb872235e392f156742",
+    "third_party\\GMR\\general_motion_retargeting\\params.py": "7865e2251ca4917bb5f412d23533652f6d1bf9d8af450d26305a5d5dc054271a",
+    "assets\\body_models\\smplx\\SMPLX_MALE.pkl": "af7ebc82e44cf098598685474c0592049ddfaca8e850feb0c2b88343f9aacee3"
+  },
+  "environment": {
+    "numpy": "2.5.5",
+    "torch": "2.15.0+cpu",
+    "smplx": "0.1.28",
+    "mujoco": "4.1.0",
+    "mink": "1.4.0",
+    "qpsolvers": "4.13.0",
+    "daqp": "0.12.0"
+  },
+  "time": {
+    "source_fps": 120.0,
+    "target_fps": 30,
+    "source_frames": 277,
+    "output_frames": 70,
+    "first_source_index": 0,
+    "last_source_index": 276,
+    "timestamp_span_s": 2.3,
+    "stride": 4
+  },
+  "conventions": {
+    "units": "meters and radians",
+    "world_axis": "Z up (AMASS/GMR assumption)",
+    "trace_quaternion": "wxyz",
+    "pkl_root_rot": "xyzw",
+    "human_orientation": "parent-global rotation * local rotation",
+    "joint_order": [
+      "left_hip_pitch_joint",
+      "left_hip_roll_joint",
+      "left_hip_yaw_joint",
+      "left_knee_joint",
+      "left_ankle_pitch_joint",
+      "left_ankle_roll_joint",
+      "right_hip_pitch_joint",
+      "right_hip_roll_joint",
+      "right_hip_yaw_joint",
+      "right_knee_joint",
+      "right_ankle_pitch_joint",
+      "right_ankle_roll_joint",
+      "waist_yaw_joint",
+      "waist_roll_joint",
+      "waist_pitch_joint",
+      "left_shoulder_pitch_joint",
+      "left_shoulder_roll_joint",
+      "left_shoulder_yaw_joint",
+      "left_elbow_joint",
+      "left_wrist_roll_joint",
+      "left_wrist_pitch_joint",
+      "left_wrist_yaw_joint",
+      "right_shoulder_pitch_joint",
+      "right_shoulder_roll_joint",
+      "right_shoulder_yaw_joint",
+      "right_elbow_joint",
+      "right_wrist_roll_joint",
+      "right_wrist_pitch_joint",
+      "right_wrist_yaw_joint"
+    ]
+  },
+  "human_adapter": {
+    "gender": "male",
+    "height_proxy_m": 1.7514344665208172,
+    "height_proxy_warning": "Upstream beta0 heuristic; not a measured physical height",
+    "hand_face_policy": "Upstream baseline zero input parameters; model pose mean still applies"
+  },
+  "ik": {
+    "max_additional_iterations_per_table": 10,
+    "persistent_warm_start": true,
+    "solver_timestep_s": 0.002,
+    "timestep_note": "IK integration step, distinct from source/output sampling"
+  },
+  "metrics": {
+    "all_finite": true,
+    "max_joint_limit_violation_rad": 0.0,
+    "position_residual_mean_m": 0.06048616145580454,
+    "position_residual_p95_m": 0.1311262189552057,
+    "orientation_residual_mean_deg": 5.555677814523972,
+    "max_joint_velocity_rad_s": 20.120250358278216,
+    "root_quaternion_max_norm_error": 9.992007221626409e-16
+  },
+  "limitations": [
+    "No contact, collision, foot-sliding or dynamics validation",
+    "Residuals use scaled and offset targets; duplicated table entries are included",
+    "No acceptable-motion threshold or real robot feasibility conclusion",
+    "Unfiltered integer decimation is a timing-preserving control baseline, not general motion resampling",
+    "Human height is an upstream beta0 heuristic; hands/face use zero input parameters",
+    "K1 and reinforcement learning are not run"
+  ],
+  "elapsed_s": 5.59
+}

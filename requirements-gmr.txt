@@ -1,0 +1,12 @@
+# Extend the isolated .venv-models environment; CPU torch/SMPL-X are already installed.
+# DAQP is the explicit QP solver for the first Windows baseline.
+mink
+daqp
+qpsolvers
+rich
+loop_rate_limiters
+natsort
+psutil
+opencv-python
+imageio[ffmpeg]
+matplotlib

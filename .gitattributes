@@ -1,0 +1,8 @@
+# Preserve byte hashes for dataset manifests, downloaded references and run snapshots.
+data/indexes/cmu/** -text -whitespace
+experiments/**/input_snapshot/** -text
+projects/*/LICENSE.txt -text
+# Imported third-party pages/licenses are kept verbatim, including whitespace.
+data/indexes/cmu/reference/** -whitespace
+projects/*/LICENSE.txt -whitespace
+experiments/**/input_snapshot/** -whitespace

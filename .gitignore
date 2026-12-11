@@ -29,6 +29,31 @@ desktop.ini
 # .vscode/ is intentionally NOT ignored
 
 # Motion datasets and experimental outputs
-# BVH, CSV, NPZ, PKL, JSON, logs and reports
-# are intentionally NOT ignored.
+# Most motion metadata and experimental reports remain trackable.
+# Licensed-data exclusions below are scoped to their storage locations.
+
+# Local CMU archive and optional audit decoder (reproducible tools, not source)
+/data/CMU.tar.bz2
+/data/indexes/cmu/tools/
+/configs/datasets.local.json
+
+# Isolated model-check environment and official upstream checkout
+/.venv-models/
+/third_party/GMR/
+/configs/models.local.json
+# Licensed SMPL-X weights are acquired per user; keep instructions trackable
+/assets/body_models/smplx/*.pkl
+/assets/body_models/smplx/*.npz
+/assets/body_models/smplx/*.zip
+
+# AMASS package license: No Distribution. Preserve complete files locally.
+/projects/*/motions/
+# Full motion traces and rendered previews stay local; publish summaries/code.
+/experiments/**/run_*/*.npz
+/experiments/**/run_*/*.pkl
+/experiments/**/run_*/*.mp4
+/experiments/**/run_*/*.png
+/experiments/**/run_*/frames.csv
+/experiments/**/run_*/mapping_errors.csv
+/experiments/**/run_*/joint_velocities.csv
 

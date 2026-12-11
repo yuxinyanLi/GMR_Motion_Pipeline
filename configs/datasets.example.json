@@ -1,0 +1,9 @@
+{
+  "cmu": {
+    "root": "D:/MotionDatasets/CMU_verified",
+    "catalog": "data/indexes/cmu/catalog.csv",
+    "model_type": "smplx",
+    "category_status": "user_defined_ten_targets_pending_motion_preview",
+    "note": "relative_path includes CMU/. Set CMU_DATA_ROOT to override root. Copy to datasets.local.json for machine-local paths."
+  }
+}

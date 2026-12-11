@@ -1,0 +1,11 @@
+{
+  "status": "verified",
+  "dataset_root": "D:\\MotionDatasets\\CMU_verified",
+  "archive_sha256": "8a276bd0ed23fa72202f80f1dcf8fd9a336eb053ad86233cd47a9a2f51210270",
+  "files_verified": 2080,
+  "motion_files": 1983,
+  "payload_bytes": 27261391446,
+  "manifest_sha256": "c3e699714bdbc2cac7615ca02eded15eaaece94f4b9403218d9ab85d8bd22f56",
+  "verified_at_utc": "2026-12-11T11:52:09.804119+00:00",
+  "elapsed_s": 227.4
+}

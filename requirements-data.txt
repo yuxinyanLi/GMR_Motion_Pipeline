@@ -1,0 +1,5 @@
+# Tested in this workspace with Python 3.12.4 and NumPy 2.5.4.
+numpy==2.5.4
+
+# Optional parallel decoding (default extraction uses Python's builtin bz2):
+# indexed_bzip2==2.0.1

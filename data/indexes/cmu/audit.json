@@ -1,0 +1,23 @@
+{
+  "archive": "C:\\Users\\tatak\\Projects\\GMR_Motion_Pipeline\\data\\CMU.tar.bz2",
+  "archive_bytes": 11572134418,
+  "status": "passed",
+  "members": 2177,
+  "directories": 97,
+  "regular_files": 2080,
+  "payload_bytes": 27261391446,
+  "errors": [],
+  "decoder": "indexed_bzip2",
+  "trailing_zero_bytes": 0,
+  "bzip2_stream_valid": true,
+  "archive_sha256": "8a276bd0ed23fa72202f80f1dcf8fd9a336eb053ad86233cd47a9a2f51210270",
+  "motion_files": 1983,
+  "metadata_files": 97,
+  "subjects": 96,
+  "total_frames": 3451735,
+  "total_duration_s": 28764.458333333332,
+  "elapsed_s": 195.5,
+  "object_array_files": 2079,
+  "stagei_files": 96,
+  "license_files": 1
+}
