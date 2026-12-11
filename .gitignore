@@ -1,0 +1,34 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# OS temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# Keep VS Code project settings trackable
+# .vscode/ is intentionally NOT ignored
+
+# Motion datasets and experimental outputs
+# BVH, CSV, NPZ, PKL, JSON, logs and reports
+# are intentionally NOT ignored.
+
