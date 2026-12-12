@@ -1,0 +1,120 @@
+<div id="walk-fk-lesson">
+  <style>
+    #walk-fk-lesson { display:grid; gap:calc(var(--font-size-base) * .8); }
+    #walk-fk-lesson .pose-views { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr)); gap:calc(var(--font-size-base) * .8); }
+    #walk-fk-lesson .pose-view[hidden] { display:none; }
+    #walk-fk-lesson svg { width:100%; height:330px; display:block; }
+    #walk-fk-lesson .pose-caption { font-weight:500; }
+    #walk-fk-lesson .bone { fill:none; stroke-width:3; stroke-linecap:round; }
+    #walk-fk-lesson .grid-line { stroke:var(--border); stroke-width:1; }
+    #walk-fk-lesson .selected-dot { stroke:var(--foreground); stroke-width:2; }
+    #walk-fk-lesson .state-value { overflow-wrap:anywhere; }
+  </style>
+  <div class="viz-controls">
+    <label class="form-label">演示阶段
+      <select id="walk-stage" class="form-select">
+        <option value="human">① 动作数据还原人体</option>
+        <option value="neutral">② 对照 G1 参考姿态</option>
+        <option value="retarget">③ 已有 G1 结果（后续原理）</option>
+      </select>
+    </label>
+    <label class="form-label">观察部位
+      <select id="walk-joint" class="form-select">
+        <option value="pelvis">骨盆</option><option value="left_knee">左膝</option>
+        <option value="right_knee">右膝</option><option value="left_foot" selected>左脚</option>
+        <option value="right_foot">右脚</option>
+      </select>
+    </label>
+    <button id="walk-play" type="button" class="btn btn-primary">播放一次</button>
+  </div>
+  <label class="form-label" for="walk-frame">原始帧与时间：<span id="walk-time" class="tabular-nums"></span></label>
+  <input id="walk-frame" class="form-range" type="range" min="0" max="69" value="0" step="1" aria-label="选择演示帧">
+  <div class="pose-views">
+    <div class="pose-view">
+      <div class="pose-caption">SMPL-X 人体 FK · 实心关节点</div>
+      <svg id="walk-human" role="img" aria-label="当前帧人体骨架、选定关节与 Z 轴"></svg>
+    </div>
+    <div class="pose-view" id="walk-robot-panel" hidden>
+      <div id="walk-robot-title" class="pose-caption"></div>
+      <svg id="walk-robot" role="img" aria-label="G1 参考或已有重定向姿态、选定身体部位与 Z 轴"></svg>
+    </div>
+  </div>
+  <div id="walk-readout" class="tabular-nums state-value" aria-live="polite"></div>
+  <div class="text-small text-muted">显示：各自骨盆 XY 居中，Z 保持；同一米制比例。G1 第③阶段复用已有基线；均为运动学演示。</div>
+  <script id="walk-data" type="application/json">__WALK_DATA__</script>
+  <script>
+  (() => {
+    const root = document.getElementById('walk-fk-lesson');
+    const D = JSON.parse(root.querySelector('#walk-data').textContent);
+    const stage = root.querySelector('#walk-stage'), joint = root.querySelector('#walk-joint');
+    const slider = root.querySelector('#walk-frame'), play = root.querySelector('#walk-play');
+    const time = root.querySelector('#walk-time'), readout = root.querySelector('#walk-readout');
+    const panel = root.querySelector('#walk-robot-panel'), robotTitle = root.querySelector('#walk-robot-title');
+    const humanSVG = root.querySelector('#walk-human'), robotSVG = root.querySelector('#walk-robot');
+    let timer = null;
+    slider.max = String(D.indices.length - 1);
+    const ns = 'http://www.w3.org/2000/svg';
+    const el = (name, attrs, text) => { const n=document.createElementNS(ns,name); for(const [k,v] of Object.entries(attrs)) n.setAttribute(k,String(v)); if(text!==undefined)n.textContent=text; return n; };
+    const format = v => '(' + v.map(x => x.toFixed(3)).join(', ') + ')';
+    function draw(svg, positions, parents, rootIndex, selected, color, label) {
+      const w = Math.max(280,svg.getBoundingClientRect().width || 320), h = 330, scale = 132;
+      svg.setAttribute('viewBox',`0 0 ${w} ${h}`); svg.replaceChildren();
+      const title=el('title',{},label);svg.append(title);
+      const center = positions[rootIndex];
+      const project = p => [w/2 + scale*((p[0]-center[0])*.82-(p[1]-center[1])*.57), 286-scale*(p[2]+.15*(p[0]-center[0])+.21*(p[1]-center[1]))];
+      for(let i=-2;i<=2;i++) {
+        const o=[center[0],center[1],0], a=[o[0]+i*.25,o[1]-.5,0],b=[o[0]+i*.25,o[1]+.5,0];
+        const c=[o[0]-.5,o[1]+i*.25,0],d=[o[0]+.5,o[1]+i*.25,0];
+        for(const [u,v] of [[a,b],[c,d]]){const A=project(u),B=project(v);svg.append(el('line',{x1:A[0],y1:A[1],x2:B[0],y2:B[1],class:'grid-line'}));}
+      }
+      const origin=project([center[0],center[1],0]),top=project([center[0],center[1],1]);
+      svg.append(el('line',{x1:origin[0],y1:origin[1],x2:top[0],y2:top[1],stroke:'var(--muted-foreground)','stroke-width':1}));
+      svg.append(el('text',{x:top[0]+7,y:top[1],fill:'var(--muted-foreground)'},'Z · 1 m'));
+      parents.forEach((p,i)=>{if(p<0 || (rootIndex!==0 && p===0))return;const A=project(positions[p]),B=project(positions[i]);svg.append(el('line',{x1:A[0],y1:A[1],x2:B[0],y2:B[1],stroke:color,class:'bone'}));});
+      positions.forEach((p,i)=>{const P=project(p);svg.append(el('circle',{cx:P[0],cy:P[1],r:i===selected?6:2.5,fill:color,class:i===selected?'selected-dot':''}));});
+      const P=project(positions[selected]), labelX=Math.max(10,Math.min(w-116,P[0]+22)),labelY=Math.max(25,Math.min(318,P[1]-13));
+      svg.append(el('line',{x1:P[0],y1:P[1],x2:labelX,y2:labelY,stroke:'var(--foreground)','stroke-width':1}));
+      svg.append(el('text',{x:labelX,y:labelY-4,fill:'var(--foreground)'},label));
+    }
+    function render() {
+      const i=Number(slider.value), key=joint.value, hIndex=D.human_names.indexOf(key);
+      const robotName=D.mapping[key], rIndex=D.robot_names.indexOf(robotName);
+      time.textContent=`${D.indices[i]} / ${D.original_frames-1} · ${D.times[i].toFixed(3)} s · 演示 ${i+1}/${D.indices.length}`;
+      panel.hidden=stage.value==='human';
+      draw(humanSVG,D.human[i],D.human_parents,0,hIndex,'var(--viz-series-1)',key);
+      if(stage.value!=='human') {
+        robotTitle.textContent=stage.value==='neutral'?'G1 模型参考姿态 · 方位未拟合':'G1 已有重定向结果 · 实心关节点';
+        const poses=stage.value==='neutral'?D.neutral:D.robot[i];
+        draw(robotSVG,poses,D.robot_parents,D.robot_root,rIndex,'var(--viz-series-2)',robotName);
+      }
+      const parts=[`${key} ${key==='pelvis'?'输入根朝向旋转向量':'输入局部旋转向量'} rad：${format(D.local_rotation[i][hIndex])}`,`人体 FK 全局位置 m：${format(D.human[i][hIndex])}`];
+      if(stage.value!=='human')parts.push(`G1 body 全局位置 m：${format((stage.value==='neutral'?D.neutral:D.robot[i])[rIndex])}`);
+      readout.textContent=parts.join('；');
+      readout.setAttribute('aria-live',timer?'off':'polite');
+    }
+    function save() {
+      const api=window.openai;if(!api || typeof api.setWidgetState!=='function')return;
+      Promise.resolve(api.setWidgetState({modelContent:{lesson:'CMU 08_01 human FK',sourceFrame:D.indices[Number(slider.value)],stage:stage.value,joint:joint.value},privateContent:{frame:Number(slider.value)}})).catch(()=>{});
+    }
+    function stop() {if(timer)clearInterval(timer);timer=null;play.textContent='播放一次';}
+    function apply(state) {
+      if(!state)return;const m=state.modelContent || {},p=state.privateContent || {};
+      if(['human','neutral','retarget'].includes(m.stage))stage.value=m.stage;
+      if(Object.keys(D.mapping).includes(m.joint))joint.value=m.joint;
+      if(Number.isInteger(p.frame))slider.value=String(Math.max(0,Math.min(D.indices.length-1,p.frame)));
+    }
+    slider.addEventListener('input',()=>{stop();render();save();});
+    stage.addEventListener('change',()=>{stop();render();save();});
+    joint.addEventListener('change',()=>{render();save();});
+    play.addEventListener('click',()=>{
+      if(timer){stop();render();save();return;}
+      if(Number(slider.value)===D.indices.length-1)slider.value='0';
+      play.textContent='暂停';const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      timer=setInterval(()=>{const i=Number(slider.value);if(i>=D.indices.length-1){stop();render();save();return;}slider.value=String(i+1);render();},reduced?160:1000/D.display_fps);render();
+    });
+    new ResizeObserver(()=>render()).observe(root);
+    window.addEventListener('openai:set_globals',e=>{if(e.detail?.globals?.widgetState){stop();apply(e.detail.globals.widgetState);render();}});
+    apply(window.openai?.widgetState);render();
+  })();
+  </script>
+</div>

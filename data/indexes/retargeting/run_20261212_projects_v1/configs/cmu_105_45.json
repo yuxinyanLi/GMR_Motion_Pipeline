@@ -1,0 +1,19 @@
+{
+  "experiment_id": "0003_projects_g1",
+  "question": "Can every existing project candidate be exported through the same pinned G1 kinematic mapping with complete provenance and separate category assignments?",
+  "hypothesis": "A common untuned mapping establishes a diagnostic baseline; a successful export does not establish semantic correctness, timing correctness or physical feasibility",
+  "robot": "unitree_g1",
+  "target_fps": 60,
+  "sampling": "integer_stride_from_original_timestamps",
+  "body_batch_size": 16,
+  "hand_face_policy": "upstream_zero",
+  "height_policy": "upstream_beta0_heuristic",
+  "solver": "daqp",
+  "damping": 0.5,
+  "use_velocity_limit": false,
+  "offset_to_ground": false,
+  "timing_conflict_policy": "use_declared_npz_time_and_flag_unverified",
+  "ik_config": "configs/retargeting/smplx_to_g1.json",
+  "notes": "Full untrimmed project candidates. Fresh solver per unique clip, warm start only within a clip. Integer decimation without anti-alias filtering is a preliminary baseline; no RL or K1 experiments.",
+  "motion_id": "cmu:105_45"
+}

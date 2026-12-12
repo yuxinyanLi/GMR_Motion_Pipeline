@@ -1,0 +1,34 @@
+{
+  "upstream": {
+    "repository": "https://github.com/YanjieZe/GMR",
+    "revision": "25f56db79ac411258b377b6d4ccba0c8ff3372ac",
+    "checkout": "third_party/GMR"
+  },
+  "smplx": {
+    "model_root": "assets/body_models",
+    "model_type": "smplx",
+    "extension": "pkl",
+    "genders": ["male", "female", "neutral"],
+    "num_betas": 16,
+    "use_pca": false,
+    "download_url": "https://smpl-x.is.tue.mpg.de/",
+    "license_acceptance": "user_required",
+    "sample_motion": "projects/05_side_flip/motions/90_08_stageii.npz"
+  },
+  "robots": {
+    "unitree_g1": {
+      "display_name": "Unitree G1 29 DoF",
+      "mjcf": "third_party/GMR/assets/unitree_g1/g1_mocap_29dof.xml",
+      "ik_config": "configs/retargeting/smplx_to_g1.json",
+      "expected_dof": 29,
+      "root_body": "pelvis"
+    },
+    "booster_k1": {
+      "display_name": "Booster K1 22 DoF",
+      "mjcf": "third_party/GMR/assets/booster_k1/K1_serial.xml",
+      "ik_config": "configs/retargeting/smplx_to_k1.json",
+      "expected_dof": 22,
+      "root_body": "Trunk"
+    }
+  }
+}

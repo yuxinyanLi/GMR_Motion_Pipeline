@@ -1,0 +1,20 @@
+{
+  "experiment_id": "0002_right_wrist_weight",
+  "question": "Does reducing right-wrist orientation costs by 10x reduce wrist velocity without unacceptable pose tradeoffs?",
+  "hypothesis": "The orientation task transmits some source-wrist variability; reducing its cost may trade orientation accuracy for lower joint velocity",
+  "motion_id": "cmu:08_01",
+  "robot": "unitree_g1",
+  "target_fps": 30,
+  "sampling": "integer_stride_from_original_timestamps",
+  "body_batch_size": 16,
+  "hand_face_policy": "upstream_zero",
+  "height_policy": "upstream_beta0_heuristic",
+  "solver": "daqp",
+  "damping": 0.5,
+  "use_velocity_limit": false,
+  "offset_to_ground": false,
+  "notes": "Paired G1-only control; identical data and timing; no source filtering, velocity limits or K1 experiment.",
+  "condition": "right_wrist_orientation_0.1",
+  "right_wrist_orientation_scale": 0.1,
+  "ik_config": "configs/retargeting/experiments/smplx_to_g1_right_wrist_rot_0p1.json"
+}

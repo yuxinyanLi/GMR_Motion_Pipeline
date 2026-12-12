@@ -1,4 +1,4 @@
-"""Experiment 0001: explicit human FK -> upstream GMR -> G1 FK diagnostics.
+"""G1 experiment runner: explicit human FK -> upstream GMR -> G1 diagnostics.
 
 No dynamics, training, K1 experiment or robot connection is performed.
 """
@@ -37,26 +37,29 @@ def write_csv(path, rows):
         writer.writerows(rows)
 
 
-def main():
-    p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--config', type=Path, default=PROJECT/'configs/experiments/0001_g1_walk_baseline.json')
-    p.add_argument('--output', type=Path)
-    a = p.parse_args()
-    config = json.loads(a.config.read_text(encoding='utf-8'))
+def run(config_path, output=None, *, source_override=None, motion_override=None,
+        allow_timing_conflict=False, model_cache=None, progress_every=10, hash_cache=None):
+    config_path = Path(config_path)
+    config = json.loads(config_path.read_text(encoding='utf-8'))
     if config['robot'] != 'unitree_g1':
         raise ValueError('Current research scope permits only the G1 baseline')
     if (config['hand_face_policy'] != 'upstream_zero' or config['height_policy'] != 'upstream_beta0_heuristic'
             or config['sampling'] != 'integer_stride_from_original_timestamps'):
         raise ValueError('Unsupported baseline adaptation policy')
     models = json.loads((PROJECT/'configs/models.local.json').read_text(encoding='utf-8'))
-    dataset = json.loads((PROJECT/'configs/datasets.local.json').read_text(encoding='utf-8'))['cmu']
-    with (PROJECT/dataset['catalog']).open(encoding='utf-8-sig', newline='') as f:
-        source = next(row for row in csv.DictReader(f) if row['motion_id']==config['motion_id'])
-    motion = Path(dataset['root'])/source['relative_path']
+    if source_override is None:
+        dataset = json.loads((PROJECT/'configs/datasets.local.json').read_text(encoding='utf-8'))['cmu']
+        with (PROJECT/dataset['catalog']).open(encoding='utf-8-sig', newline='') as f:
+            source = next(row for row in csv.DictReader(f) if row['motion_id']==config['motion_id'])
+        motion = Path(dataset['root'])/source['relative_path']
+    else:
+        source = dict(source_override)
+        motion = Path(motion_override)
     if sha(motion) != source['sha256']:
         raise ValueError('Source SHA-256 does not match catalog')
     src_fps = float(source['fps'])
-    if float(source['original_cmu_fps']) != src_fps:
+    timing_conflict = float(source['original_cmu_fps']) != src_fps
+    if timing_conflict and not allow_timing_conflict:
         raise ValueError('Resolve conflicting original/declared FPS before baseline')
     ratio = src_fps/config['target_fps']
     if ratio < 1 or not ratio.is_integer():
@@ -66,18 +69,19 @@ def main():
             raise ValueError('Source timing/frames differ from catalog')
     indices = np.arange(0,int(source['frames']),int(ratio))
     timestamps = indices/src_fps
-    output = a.output or PROJECT/'experiments'/config['experiment_id']/datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
+    output = output or PROJECT/'experiments'/config['experiment_id']/datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
     output = output.resolve()
     output.mkdir(parents=True, exist_ok=False)
     started = time.monotonic()
     torch.set_num_threads(2)
     print(f'Human FK: {len(indices)} samples from {source["frames"]} original frames', flush=True)
     frames, human_pos, human_quat, names, parents, body_info = load_human_frames(
-        motion, models['smplx'], PROJECT, indices, config['body_batch_size'])
+        motion, models['smplx'], PROJECT, indices, config['body_batch_size'], model_cache=model_cache)
     robot = models['robots'][config['robot']]
+    ik_path = PROJECT/config.get('ik_config', robot['ik_config'])
     # Registry overrides are process-local; the pinned upstream source is never edited.
     params.ROBOT_XML_DICT['unitree_g1'] = PROJECT/robot['mjcf']
-    params.IK_CONFIG_DICT['smplx']['unitree_g1'] = PROJECT/robot['ik_config']
+    params.IK_CONFIG_DICT['smplx']['unitree_g1'] = ik_path
     retarget = GeneralMotionRetargeting(src_human='smplx', tgt_robot='unitree_g1',
         actual_human_height=body_info['height_proxy_m'], solver=config['solver'],
         damping=config['damping'], verbose=False, use_velocity_limit=config['use_velocity_limit'])
@@ -90,7 +94,7 @@ def main():
     limited = model.jnt_limited[joint_ids].astype(bool)
     if len(joint_ids)!=29 or not np.array_equal(addresses,np.arange(7,36)):
         raise ValueError('Robot qpos ordering is not expected G1 free root + 29 joints')
-    mapping = json.loads((PROJECT/robot['ik_config']).read_text(encoding='utf-8'))
+    mapping = json.loads(ik_path.read_text(encoding='utf-8'))
     qposes, robot_pos, target_pos, diagnostics, residuals = [], [], [], [], []
     target_names = list(retarget.human_scale_table)
     for i, frame in enumerate(frames):
@@ -121,7 +125,7 @@ def main():
         qposes.append(qpos.copy())
         robot_pos.append(data.xpos.copy())
         target_pos.append(np.stack([retarget.scaled_human_data[n][0] for n in target_names]))
-        if (i+1)%10==0:
+        if progress_every and (i+1)%progress_every==0:
             print(f'G1 IK {i+1}/{len(frames)}',flush=True)
     qposes, robot_pos = np.stack(qposes), np.stack(robot_pos)
     body_names = [mujoco.mj_id2name(model,mujoco.mjtObj.mjOBJ_BODY,i) or 'world' for i in range(model.nbody)]
@@ -140,7 +144,7 @@ def main():
     active_pos = [r['position_error_m'] for r in residuals if r['position_weight']>0]
     active_rot = [r['orientation_error_deg'] for r in residuals if r['orientation_weight']>0]
     velocities = np.diff(qposes[:,7:],axis=0)/np.diff(timestamps)[:,None]
-    provenance_paths = [a.config,PROJECT/robot['mjcf'],PROJECT/robot['ik_config'],
+    provenance_paths = [config_path,PROJECT/robot['mjcf'],ik_path,
         PROJECT/'scripts/run_g1_baseline.py',PROJECT/'motion_pipeline/smplx_adapter.py',
         PROJECT/'third_party/GMR/general_motion_retargeting/motion_retarget.py',
         PROJECT/'third_party/GMR/general_motion_retargeting/params.py',
@@ -148,11 +152,24 @@ def main():
     commit = subprocess.check_output(['git','-C',str(PROJECT/'third_party/GMR'),'rev-parse','HEAD'],text=True).strip()
     if commit != models['upstream']['revision']:
         raise ValueError('Upstream commit differs from model configuration')
+    def input_sha(path):
+        path = Path(path).resolve()
+        stat = path.stat()
+        key = (str(path), stat.st_size, stat.st_mtime_ns)
+        if hash_cache is None:
+            return sha(path)
+        if key not in hash_cache:
+            hash_cache[key] = sha(path)
+        return hash_cache[key]
     report = {'status':'completed_kinematic_baseline','config':config,'source':source,
         'source_path':str(motion),'gmr_commit':commit,
-        'input_hashes':{str(Path(path).resolve().relative_to(PROJECT)):sha(path) for path in provenance_paths},
+        'ik_config_path':ik_path.relative_to(PROJECT).as_posix(),
+        'input_hashes':{str(Path(path).resolve().relative_to(PROJECT)):input_sha(path) for path in provenance_paths},
         'environment':{pkg:importlib.metadata.version(pkg) for pkg in ('numpy','torch','smplx','mujoco','mink','qpsolvers','daqp')},
-        'time':{'source_fps':src_fps,'target_fps':config['target_fps'],'source_frames':int(source['frames']),
+        'time':{'source_fps':src_fps,'original_cmu_fps':float(source['original_cmu_fps']),
+            'timing_status':'unverified_fps_conflict' if timing_conflict else 'metadata_agree_not_independently_verified',
+            'timing_policy':'Use NPZ declared time without asserting original CMU time is correct',
+            'target_fps':config['target_fps'],'source_frames':int(source['frames']),
             'output_frames':len(qposes),'first_source_index':int(indices[0]),'last_source_index':int(indices[-1]),
             'timestamp_span_s':float(timestamps[-1]-timestamps[0]),'stride':int(ratio)},
         'conventions':{'units':'meters and radians','world_axis':'Z up (AMASS/GMR assumption)',
@@ -173,7 +190,16 @@ def main():
             'K1 and reinforcement learning are not run'],
         'elapsed_s':round(time.monotonic()-started,2)}
     (output/'report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
-    print(json.dumps({'output':str(output),'frames':len(qposes),'metrics':report['metrics']},indent=2),flush=True)
+    print(json.dumps({'output':str(output),'frames':len(qposes),'metrics':report['metrics']}),flush=True)
+    return report
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--config', type=Path, default=PROJECT/'configs/experiments/0001_g1_walk_baseline.json')
+    p.add_argument('--output', type=Path)
+    a = p.parse_args()
+    run(a.config, a.output)
 
 
 if __name__=='__main__':

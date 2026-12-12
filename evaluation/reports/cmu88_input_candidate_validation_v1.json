@@ -1,0 +1,120 @@
+{
+  "created_at_utc": "2026-12-12T12:16:24.046251+00:00",
+  "status": "UNACCEPTED_DIAGNOSTIC_INPUT_CANDIDATE",
+  "question": "Can a marker-constrained continuous left-arm refit supply a more stable input without silently changing observations?",
+  "source_path": "projects\\01_run_up_backflip\\derived\\cmu_88_05\\timing_60fps_v1\\88_05_stageii.npz",
+  "source_sha256": "d77dbeec8f856d3205bc51fba996d4d7575023a77cb2b80642880d8044f2999e",
+  "output_sha256": "6e384a52aba60b942fadc86447c6634917bf54bfff261bdac6e6703bb92229ad",
+  "producer_sha256": "79f998e7a76de5c1bd746e7a8508939ef69088954f0773580384af00ea77446b",
+  "trial_path": "evaluation\\diagnostics\\cmu88_input_refit_v2\\trial_temporal_10p0.npz",
+  "trial_sha256": "106b3d3ef94a586dee4369b56c9501d1ba70f4a3157f0515cde39e498a11ae62",
+  "experiment_report_sha256": "70ebd78867e729e63e5f101653a46988577d7ecaaa02fc4643e131b9c43310e7",
+  "experiment": "evaluation\\diagnostics\\cmu88_input_refit_v2\\report.json",
+  "selection": "Temporal cost 10 diagnostic candidate; lowers peak rotation and mean/p95 fit error, but worsens worst marker. NOT accepted or selected for robot retargeting.",
+  "parameters": {
+    "changed_source_frames": [
+      33,
+      68
+    ],
+    "changed_full_pose_columns": [
+      54,
+      55,
+      56,
+      60,
+      61,
+      62
+    ],
+    "fixed_endpoints": [
+      32,
+      69
+    ],
+    "same_initialization_for_all_trials": true,
+    "source_pose_prior": 0.002,
+    "data_term": "Huber coordinate error, scale .02m",
+    "marker_model": "Approximate: stored latent marker canonical positions, nearest stored vertex skin weights and pose blend directions; not MoSh exact surface attachment",
+    "temporal": "Second matrix differences of elbow/wrist local rotations"
+  },
+  "metrics": {
+    "temporal_cost": 10.0,
+    "max_iterations": 300,
+    "function_evaluations": 99,
+    "loss_final": 0.2896576225757599,
+    "elapsed_s": 1.44,
+    "wrist_local_max_deg": 26.666344835087322,
+    "wrist_world_max_deg": 29.390436827551667,
+    "wrist_local_60_61_deg": 25.44596001633902,
+    "elbow_local_max_deg": 15.418255131283313,
+    "marker_mean_error_m": 0.021526094013729444,
+    "marker_p95_error_m": 0.06195474188223267,
+    "marker_peak_error_m": 0.1532570176100877,
+    "per_marker_mean_error_m": {
+      "LELB": 0.013016274769121174,
+      "LFRM": 0.029829249023534985,
+      "LIWR": 0.012725873247463075,
+      "LOWR": 0.028298747569717887,
+      "LFIN": 0.02376032545881008
+    },
+    "human_wrist_max_position_change_m": 0.03811516985297203,
+    "max_other_body_position_change_m": 0.0,
+    "wrist_peak_pair": 29,
+    "acceptance": "not_automatically_accepted"
+  },
+  "baseline_metrics": {
+    "marker_mean_error_m": 0.025825401805509452,
+    "marker_p95_error_m": 0.06714611183344593,
+    "per_marker_mean_error_m": {
+      "LELB": 0.019441790487252097,
+      "LFRM": 0.02912049311021467,
+      "LIWR": 0.02781939303391559,
+      "LOWR": 0.02760125628615982,
+      "LFIN": 0.025144076110005097
+    },
+    "wrist_local_max_deg": 130.4238530616217
+  },
+  "validation": {
+    "changed_npz_members": [
+      "poses.npy",
+      "pose_body.npy"
+    ],
+    "all_other_member_bytes_unchanged": true,
+    "all_149_samples_retained": true,
+    "fps": 60,
+    "source_markers_unchanged": true,
+    "root_shape_unchanged": true,
+    "body_pose_full_pose_consistent": true,
+    "unaffected_human_fk_byte_equal": true,
+    "max_human_left_wrist_position_change_m": 0.03811516985297203,
+    "candidate_world_rotation_step_max_deg": 29.390437490877027
+  },
+  "untouched_member_sha256": {
+    "gender.npy": "6dc3d9751872501c52b2071d34774aade636acc381040d90566b8f08d4c91902",
+    "surface_model_type.npy": "006d843b171f7a13de341e29ddd08e2c9f9fb8171e6d81c19051c83b9efd9c8b",
+    "mocap_frame_rate.npy": "f03cc1a9e317767180865e7f081e72cff9345b45e8c4d5376c00b8a4e9c2f453",
+    "mocap_time_length.npy": "a08320696b9b619a392164c2b735fcd6e268a1615711dd2a590ce8e52b60a00f",
+    "markers_latent.npy": "fdec201b268c16d3ffb80bf82f5d0783f55772f75284671c8ff01c0022cf1406",
+    "latent_labels.npy": "465735babe1d0a9b24890ebdf071395f3562b8865520115f8902b7e2f97b6387",
+    "markers_latent_vids.npy": "e26ad5f1bc721c9a7b4b424a804b03b1e622a5ea44af8b6d1bd57d56b2c297c4",
+    "trans.npy": "8587131a074d1eee0af7d53a557017ac9ba43ec34bc94086c532ff86f90df8fa",
+    "betas.npy": "f32989270ab5e3e687350b555932f7c0c59f34b3114257130b41d34e92449806",
+    "num_betas.npy": "c884e92485cbb0abbe5579bcf36c595b6cd6e21677c3df52d2c5932b54a9f900",
+    "root_orient.npy": "3768bdf9bf73ec276ad2f7496bbb315722135127bbaf2fa50d5c997001a5bb0f",
+    "pose_hand.npy": "4774c24f438ad47a92b1db6eb84f3519dd1b6b7df9d7164a40d868675d7e17c1",
+    "pose_jaw.npy": "63e43a07cd3810208748ad3b9c260f48ebfa15365c66a138623c1190a33d4fdc",
+    "pose_eye.npy": "159fd0c8e054cefe5a495fae3f52e56c1c11f210d62d82695c2b1cf9e5644b8f",
+    "markers.npy": "3c3dd7a5bcba38bf3fa65eed97716f4864a352c084cecdd5684801d668104b06",
+    "labels.npy": "fa6b4220e46a0939dfc794d5486450fbc77a1de3de422a552fff9fe0c1cb09ba",
+    "markers_obs.npy": "7fc2455540bd457f267310cda757751efab4a41d5b94a9cef45a53cad893a5e6",
+    "labels_obs.npy": "1e100156c2ef0fb2cb79312c9bfbce6ba09828520d86d0032233840ec7f88535",
+    "markers_sim.npy": "2509a2a8c0065138330e4c6a14c5cea8e3382f5dae872f51133f61afe4b89478",
+    "marker_meta.npy": "2a313000c45d6733bb96845e7cb9c906998655ef4f123637274f818aac494bdb",
+    "num_markers.npy": "544e9ba0208664e7e5ad0b92d9520a795d408c200f3d63b8aaed232b11c9d618"
+  },
+  "limits": [
+    "Approximate latent marker attachments, not exact MoSh surface fitting",
+    "Mean and p95 improvement do not validate the worst marker or real human wrist orientation",
+    "Raw C3D contains processed zero residuals for this arm, no calibrated per-frame observation uncertainty",
+    "No robot IK or visualization; previously selected output and input remain the baseline",
+    "Copied object/cache metadata is historical source content; not recalculated or executed"
+  ],
+  "default_input_remains": "projects\\01_run_up_backflip\\derived\\cmu_88_05\\timing_60fps_v1\\88_05_stageii.npz"
+}

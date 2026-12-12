@@ -48,6 +48,9 @@ desktop.ini
 
 # AMASS package license: No Distribution. Preserve complete files locally.
 /projects/*/motions/
+/projects/*/derived/
+# Complete classified G1/K1-derived motion data stay local with their source license.
+/projects/*/outputs/
 # Full motion traces and rendered previews stay local; publish summaries/code.
 /experiments/**/run_*/*.npz
 /experiments/**/run_*/*.pkl
@@ -56,4 +59,10 @@ desktop.ini
 /experiments/**/run_*/frames.csv
 /experiments/**/run_*/mapping_errors.csv
 /experiments/**/run_*/joint_velocities.csv
+
+# Local teaching demos contain licensed motion/model visualizations.
+/visualization/demos/
+
+# Local per-frame diagnostic excerpts derived from licensed motion data.
+/evaluation/diagnostics/
 

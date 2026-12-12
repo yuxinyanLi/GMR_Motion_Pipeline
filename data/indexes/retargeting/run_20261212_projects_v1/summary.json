@@ -1,0 +1,55 @@
+{
+  "batch_id": "run_20261212_projects_v1",
+  "robot": "unitree_g1",
+  "status": "complete",
+  "assignments": 97,
+  "unique_source_motions": 89,
+  "counts": {
+    "exported": 97
+  },
+  "unique_exported_motions": 89,
+  "categories": {
+    "01_run_up_backflip": {
+      "exported": 5
+    },
+    "02_standing_backflip": {
+      "exported": 5
+    },
+    "03_flip_360": {
+      "exported": 12
+    },
+    "04_flip_180": {
+      "exported": 10
+    },
+    "05_side_flip": {
+      "exported": 1
+    },
+    "06_multiple_backflips": {
+      "exported": 2
+    },
+    "07_side_roll": {
+      "exported": 10
+    },
+    "08_standing_long_jump": {
+      "exported": 22
+    },
+    "09_running_jump": {
+      "exported": 10
+    },
+    "10_fall_and_get_up": {
+      "exported": 20
+    }
+  },
+  "timing_status_counts": {
+    "unverified_fps_conflict": 13,
+    "metadata_agree_not_independently_verified": 84
+  },
+  "all_quality_status": "pending_review",
+  "updated_at_utc": "2026-12-12T06:36:23.779563+00:00",
+  "limitations": [
+    "Candidate assignments are not approved action labels",
+    "FPS conflicts use the NPZ declaration provisionally; speed/acceleration remain uncertain",
+    "No contact, collision, tracking dynamics, training or hardware validation",
+    "No trimming or per-category tuning; integer decimation has no anti-alias filter"
+  ]
+}

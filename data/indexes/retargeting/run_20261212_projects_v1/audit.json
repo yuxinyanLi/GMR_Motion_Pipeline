@@ -1,0 +1,42 @@
+{
+  "status": "passed_export_integrity_and_kinematic_consistency",
+  "created_at_utc": "2026-12-12T06:41:10.008963+00:00",
+  "audit_code_sha256": "f701c07e9a5f38d274ebe39b12d1a607850c272d63f6c97e73bf22851f5dadf7",
+  "classified_exports": 97,
+  "unique_motions": 89,
+  "unique_output_frames": 31120,
+  "previews": 97,
+  "categories": {
+    "01_run_up_backflip": 5,
+    "02_standing_backflip": 5,
+    "03_flip_360": 12,
+    "04_flip_180": 10,
+    "05_side_flip": 1,
+    "06_multiple_backflips": 2,
+    "07_side_roll": 10,
+    "08_standing_long_jump": 22,
+    "09_running_jump": 10,
+    "10_fall_and_get_up": 20
+  },
+  "unique_timing_conflicts": 11,
+  "classified_timing_status_counts": {
+    "unverified_fps_conflict": 13,
+    "metadata_agree_not_independently_verified": 84
+  },
+  "max_joint_limit_violation_rad": 2.841859603197605e-08,
+  "max_fk_reproduction_difference_m": 0.0,
+  "classified_payload_bytes_excluding_previews": 249576895,
+  "checks": [
+    "All current source, code and model hashes match the frozen batch",
+    "All classified payload hashes and cross-category copies match",
+    "NPZ/PKL/trace agree on poses, quaternions, joint order and source timing",
+    "All saved robot FK frames reproduce with the declared robot model"
+  ],
+  "quality_status": "pending_review",
+  "label_status": "unreviewed",
+  "limitations": [
+    "Metadata agreement is not independent validation of real FPS",
+    "Sampled joint limits do not establish continuous-time feasibility",
+    "No contact, collision, dynamics, training or hardware approval"
+  ]
+}

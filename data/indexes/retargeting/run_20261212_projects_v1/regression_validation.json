@@ -1,0 +1,52 @@
+{
+  "created_at_utc": "2026-12-12T06:41:27.825410+00:00",
+  "walk_all_arrays_exactly_reproduced": {
+    "qpos_wxyz": true,
+    "timestamps_s": true,
+    "source_frame_indices": true,
+    "human_positions_m": true,
+    "human_quaternions_wxyz": true,
+    "human_joint_names": true,
+    "human_parents": true,
+    "robot_positions_m": true,
+    "robot_body_names": true,
+    "robot_parents": true,
+    "scaled_target_positions_m": true,
+    "scaled_target_names": true,
+    "robot_joint_names": true
+  },
+  "human_cache_reuse_check": {
+    "motion_id": "cmu:90_08",
+    "positions_exactly_equal": true,
+    "quaternions_exactly_equal": true
+  },
+  "decoded_video_checks": [
+    {
+      "motion_id": "cmu:88_05",
+      "frames": 38,
+      "fps": 30.0,
+      "size": [
+        640,
+        480
+      ]
+    },
+    {
+      "motion_id": "cmu:90_08",
+      "frames": 85,
+      "fps": 30.0,
+      "size": [
+        640,
+        480
+      ]
+    },
+    {
+      "motion_id": "cmu:114_11",
+      "frames": 871,
+      "fps": 30.0,
+      "size": [
+        640,
+        480
+      ]
+    }
+  ]
+}

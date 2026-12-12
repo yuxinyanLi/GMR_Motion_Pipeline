@@ -1,0 +1,115 @@
+{
+  "peak_joint_velocity": {
+    "joint": "right_wrist_yaw_joint",
+    "output_frames": [
+      49,
+      50
+    ],
+    "source_frames": [
+      196,
+      200
+    ],
+    "times_s": [
+      1.6333333333333333,
+      1.6666666666666667
+    ],
+    "velocity_rad_s": -20.120250358278216,
+    "angle_step_deg": -38.426847609197594,
+    "human_joint": "right_wrist",
+    "human_global_orientation_step_deg": 36.81276190021702,
+    "human_joint_position_step_m": 0.07232395559549332,
+    "human_wrist_position_step_m": 0.07232395559549332,
+    "native_human_rotation_steps_deg": [
+      11.557238568391995,
+      10.423425464783826,
+      6.528440823884583,
+      8.371821068669622
+    ],
+    "native_source_fps": 120.0
+  },
+  "body_position_residuals": [
+    {
+      "robot_body": "left_elbow_link",
+      "mean_position_error_m": 0.09998513188328229,
+      "max_position_error_m": 0.11211938905712888
+    },
+    {
+      "robot_body": "left_hip_roll_link",
+      "mean_position_error_m": 0.09093099182063838,
+      "max_position_error_m": 0.09544217515095661
+    },
+    {
+      "robot_body": "left_knee_link",
+      "mean_position_error_m": 0.05138275469902448,
+      "max_position_error_m": 0.06871965528636467
+    },
+    {
+      "robot_body": "left_shoulder_yaw_link",
+      "mean_position_error_m": 0.12552398584927893,
+      "max_position_error_m": 0.1477038508802461
+    },
+    {
+      "robot_body": "left_toe_link",
+      "mean_position_error_m": 0.008799498448578715,
+      "max_position_error_m": 0.012073638594620007
+    },
+    {
+      "robot_body": "left_wrist_yaw_link",
+      "mean_position_error_m": 0.0801007930739992,
+      "max_position_error_m": 0.09608552081182017
+    },
+    {
+      "robot_body": "pelvis",
+      "mean_position_error_m": 0.015070100124672883,
+      "max_position_error_m": 0.02533485758926034
+    },
+    {
+      "robot_body": "right_elbow_link",
+      "mean_position_error_m": 0.0920858137978267,
+      "max_position_error_m": 0.10907238215564198
+    },
+    {
+      "robot_body": "right_hip_roll_link",
+      "mean_position_error_m": 0.08417334927829409,
+      "max_position_error_m": 0.10076716895849683
+    },
+    {
+      "robot_body": "right_knee_link",
+      "mean_position_error_m": 0.06525070639096282,
+      "max_position_error_m": 0.08070742401565584
+    },
+    {
+      "robot_body": "right_shoulder_yaw_link",
+      "mean_position_error_m": 0.12817137907243736,
+      "max_position_error_m": 0.1524331427000011
+    },
+    {
+      "robot_body": "right_toe_link",
+      "mean_position_error_m": 0.012034010239806983,
+      "max_position_error_m": 0.027672594380998713
+    },
+    {
+      "robot_body": "right_wrist_yaw_link",
+      "mean_position_error_m": 0.0783664598010112,
+      "max_position_error_m": 0.09268498167445965
+    }
+  ],
+  "observations": [
+    "No joint-limit violation does not imply temporal smoothness",
+    "Compare the measured source-body rotation at the peak before assigning the event to IK or input motion",
+    "A 3D human orientation angle and a single robot joint angle are different metrics, not a causal equivalence"
+  ],
+  "hypotheses_not_yet_verified": [
+    "Real wrist movement versus source fitting noise needs motion review",
+    "Wrist orientation costs may transmit source rotation variability",
+    "IK redundancy and sampling may additionally affect robot joint coordinates"
+  ],
+  "next_control": "Review native wrist rotations first; then change only wrist orientation costs, keeping source, timestamps and all other settings fixed",
+  "not_tested": [
+    "foot sliding",
+    "self collision",
+    "physical tracking",
+    "real hardware"
+  ],
+  "analysis_code_sha256": "9d57f7bb9eaee116b2291497eeb2d2dfc340bae040d18bd79fa5ef6eb2bdf549"
+}

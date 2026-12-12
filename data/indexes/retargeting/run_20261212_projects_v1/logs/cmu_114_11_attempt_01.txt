@@ -1,0 +1,22 @@
+Human FK: 1741 samples from 3482 original frames
+[GMR] Robot Degrees of Freedom (DoF) names and their order:
+[GMR] Robot Body names and their IDs:
+[GMR] Robot Motor (Actuator) names and their IDs:
+G1 IK 100/1741
+G1 IK 200/1741
+G1 IK 300/1741
+G1 IK 400/1741
+G1 IK 500/1741
+G1 IK 600/1741
+G1 IK 700/1741
+G1 IK 800/1741
+G1 IK 900/1741
+G1 IK 1000/1741
+G1 IK 1100/1741
+G1 IK 1200/1741
+G1 IK 1300/1741
+G1 IK 1400/1741
+G1 IK 1500/1741
+G1 IK 1600/1741
+G1 IK 1700/1741
+{"output": "C:\\Users\\tatak\\Projects\\GMR_Motion_Pipeline\\projects\\10_fall_and_get_up\\outputs\\unitree_g1\\cmu_114_11\\run_20261212_projects_v1", "frames": 1741, "metrics": {"all_finite": true, "max_joint_limit_violation_rad": 1.1102230246251565e-16, "position_residual_mean_m": 0.056505967995931064, "position_residual_p95_m": 0.14033703906552336, "orientation_residual_mean_deg": 8.231455682710827, "max_joint_velocity_rad_s": 19.028992504797333, "root_quaternion_max_norm_error": 1.1102230246251565e-15}}

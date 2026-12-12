@@ -1,0 +1,5099 @@
+{
+  "status": "screened_for_review_not_quality_acceptance",
+  "created_at_utc": "2026-12-12T08:21:32.726542+00:00",
+  "question": "Which complete exported clips contain basic defects or conspicuous sampled pose changes for visual inspection?",
+  "hypothesis": "Whole-clip step screening identifies review locations; acrobatics and initialization can also create large steps",
+  "index_path": "C:\\Users\\tatak\\Projects\\GMR_Motion_Pipeline\\data\\indexes\\retargeting\\run_20261212_projects_v1\\index.json",
+  "index_sha256": "6067e8a537606342bb1b584bd39c457b7e7ee744376f68ea21fb5bb908dcb1d7",
+  "screen_code_sha256": "d4b65a9fb0c8d2b4bfe706953622ab1860f0e8b2d2f56beb1f8a17ebf1942727",
+  "robot_xml_sha256": "943eb0d5e24dad6cb029d3331daf85c139c8f5d8ce9c62e751e3ff69a0e44416",
+  "classified_exports": 97,
+  "unique_motions": 89,
+  "thresholds": {
+    "joint_step_deg": 30.0,
+    "root_step_m": 0.1,
+    "root_turn_deg": 30.0,
+    "basic_limit_tolerance_rad": 1e-06
+  },
+  "threshold_meaning": "Manual review triggers at the recorded sampling rate, not pass/fail or hardware limits",
+  "counts": {
+    "joint_step_ge_30deg": 38,
+    "root_step_ge_0p10m": 8,
+    "root_turn_ge_30deg": 9,
+    "basic_defects": 0,
+    "any_large_step": 38,
+    "no_large_step_trigger": 51,
+    "timing_conflict": 11
+  },
+  "categories": {
+    "01_run_up_backflip": {
+      "assignments": 5,
+      "large_step_candidates": 2,
+      "timing_conflicts": 1
+    },
+    "02_standing_backflip": {
+      "assignments": 5,
+      "large_step_candidates": 2,
+      "timing_conflicts": 1
+    },
+    "03_flip_360": {
+      "assignments": 12,
+      "large_step_candidates": 7,
+      "timing_conflicts": 2
+    },
+    "04_flip_180": {
+      "assignments": 10,
+      "large_step_candidates": 3,
+      "timing_conflicts": 1
+    },
+    "05_side_flip": {
+      "assignments": 1,
+      "large_step_candidates": 1,
+      "timing_conflicts": 0
+    },
+    "06_multiple_backflips": {
+      "assignments": 2,
+      "large_step_candidates": 2,
+      "timing_conflicts": 1
+    },
+    "07_side_roll": {
+      "assignments": 10,
+      "large_step_candidates": 3,
+      "timing_conflicts": 0
+    },
+    "08_standing_long_jump": {
+      "assignments": 22,
+      "large_step_candidates": 9,
+      "timing_conflicts": 1
+    },
+    "09_running_jump": {
+      "assignments": 10,
+      "large_step_candidates": 5,
+      "timing_conflicts": 3
+    },
+    "10_fall_and_get_up": {
+      "assignments": 20,
+      "large_step_candidates": 7,
+      "timing_conflicts": 3
+    }
+  },
+  "conventions": {
+    "joint_difference": "Direct scalar differences for bounded G1 joints; no Euler conversion",
+    "root_rotation": "Shortest relative SO(3) rotation, invariant to quaternion sign",
+    "root_translation": "World XYZ Euclidean displacement",
+    "units": "m, s, radians; step angles reported in degrees"
+  },
+  "quality_status": "pending_review",
+  "limitations": [
+    "Threshold crossings are hypotheses for inspection, not proof of bad data",
+    "No trigger does not establish good semantics, ground contact, collision clearance or dynamics",
+    "FPS-conflicted speed and acceleration remain provisional",
+    "No source correction, IK tuning, retargeting, training or hardware execution"
+  ],
+  "motions": [
+    {
+      "motion_id": "cmu:88_05",
+      "source_sha256": "ad166255cae466b54b51cd56e4ad658227ce7783acd63a5bd92af5f1288260fd",
+      "categories": [
+        "01_run_up_backflip",
+        "02_standing_backflip",
+        "06_multiple_backflips"
+      ],
+      "output_dirs": [
+        "projects/01_run_up_backflip/outputs/unitree_g1/cmu_88_05/run_20261212_projects_v1",
+        "projects/02_standing_backflip/outputs/unitree_g1/cmu_88_05/run_20261212_projects_v1",
+        "projects/06_multiple_backflips/outputs/unitree_g1/cmu_88_05/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "95e8c46d5d14a06d6dec177e667768bc58678ab3b0cbd687de85d3700520741b",
+      "report_sha256": "5225f93f9bbfb20d273c0cee3d95902e9410bb19e490a5b0a614227063c16a76",
+      "frames": 75,
+      "fps": 60,
+      "timing_status": "unverified_fps_conflict",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg",
+        "root_step_ge_0p10m"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 128.27498497903412,
+      "peak_joint": "left_shoulder_roll_joint",
+      "peak_output_pair": [
+        30,
+        31
+      ],
+      "peak_source_pair": [
+        60,
+        62
+      ],
+      "max_joint_velocity_rad_s": 134.32925014982447,
+      "max_joint_acceleration_rad_s2": 9646.894975386915,
+      "joint_large_step_intervals": 6,
+      "joint_large_step_intervals_after_first_three": 5,
+      "max_root_step_m": 0.13630876024265204,
+      "root_peak_output_pair": [
+        47,
+        48
+      ],
+      "root_peak_source_pair": [
+        94,
+        96
+      ],
+      "max_root_turn_deg": 23.53249844878541,
+      "root_turn_peak_output_pair": [
+        41,
+        42
+      ],
+      "root_turn_peak_source_pair": [
+        82,
+        84
+      ],
+      "root_large_step_intervals": 18,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 8.881784197001252e-16,
+      "max_limit_violation_rad": 0.0,
+      "position_residual_mean_m": 0.08089324311680207
+    },
+    {
+      "motion_id": "cmu:75_15",
+      "source_sha256": "eefd3ef3f80b3c92a13fa3a9b341988b8951bc5ae91c47b372dcecc4bf3fa5d8",
+      "categories": [
+        "08_standing_long_jump"
+      ],
+      "output_dirs": [
+        "projects/08_standing_long_jump/outputs/unitree_g1/cmu_75_15/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "48ec9855e725f8ca8b606485c72b96b42ddd840bc1cc76daa5ca92a104e7a2f6",
+      "report_sha256": "276a20e7457c1e376fbeda32b6d98894bddba33051a32fbccc15b284dba78478",
+      "frames": 873,
+      "fps": 60,
+      "timing_status": "unverified_fps_conflict",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg",
+        "root_step_ge_0p10m"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 95.40855781225557,
+      "peak_joint": "right_wrist_roll_joint",
+      "peak_output_pair": [
+        66,
+        67
+      ],
+      "peak_source_pair": [
+        132,
+        134
+      ],
+      "max_joint_velocity_rad_s": 99.9116081041934,
+      "max_joint_acceleration_rad_s2": 5974.5335821996805,
+      "joint_large_step_intervals": 8,
+      "joint_large_step_intervals_after_first_three": 8,
+      "max_root_step_m": 0.10807070138511704,
+      "root_peak_output_pair": [
+        415,
+        416
+      ],
+      "root_peak_source_pair": [
+        830,
+        832
+      ],
+      "max_root_turn_deg": 5.3045204023263155,
+      "root_turn_peak_output_pair": [
+        703,
+        704
+      ],
+      "root_turn_peak_source_pair": [
+        1406,
+        1408
+      ],
+      "root_large_step_intervals": 7,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 0.0,
+      "position_residual_mean_m": 0.059578854637125624
+    },
+    {
+      "motion_id": "cmu:85_14",
+      "source_sha256": "ed06ba19a6e2ad73591e91d283685929b3a801adb60e94c92cd5d61db1598276",
+      "categories": [
+        "06_multiple_backflips"
+      ],
+      "output_dirs": [
+        "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "5afb71e2cc07c41ca27ee329cdfebf646fec4a78333f84e881742df3a6102a2e",
+      "report_sha256": "49197eb1c256aabab84ce25abc1988af4897eb47d202a6f7ca8bba5f4ac75855",
+      "frames": 1485,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 88.04498146322949,
+      "peak_joint": "right_shoulder_roll_joint",
+      "peak_output_pair": [
+        1303,
+        1304
+      ],
+      "peak_source_pair": [
+        2606,
+        2608
+      ],
+      "max_joint_velocity_rad_s": 92.20048898342935,
+      "max_joint_acceleration_rad_s2": 5170.821864315678,
+      "joint_large_step_intervals": 3,
+      "joint_large_step_intervals_after_first_three": 3,
+      "max_root_step_m": 0.05347073323400743,
+      "root_peak_output_pair": [
+        633,
+        634
+      ],
+      "root_peak_source_pair": [
+        1266,
+        1268
+      ],
+      "max_root_turn_deg": 14.106818964787108,
+      "root_turn_peak_output_pair": [
+        1303,
+        1304
+      ],
+      "root_turn_peak_source_pair": [
+        2606,
+        2608
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.6653345369377348e-16,
+      "position_residual_mean_m": 0.06499889552711285
+    },
+    {
+      "motion_id": "cmu:90_08",
+      "source_sha256": "c0ec76dee6add9474f28261d41ece61d9e1b89b3fd35bd334dcbe75da2ce9f75",
+      "categories": [
+        "05_side_flip"
+      ],
+      "output_dirs": [
+        "projects/05_side_flip/outputs/unitree_g1/cmu_90_08/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "7a8ae622cdfb1611b8173bc119c0ebb555b60ea77f65a29b7aee832a339b4950",
+      "report_sha256": "05b1588f27e55fdc358aaeb74221484b6640d08b93474cb0b324ace233f47e93",
+      "frames": 169,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 83.45790574553469,
+      "peak_joint": "right_wrist_yaw_joint",
+      "peak_output_pair": [
+        98,
+        99
+      ],
+      "peak_source_pair": [
+        196,
+        198
+      ],
+      "max_joint_velocity_rad_s": 87.3969145247207,
+      "max_joint_acceleration_rad_s2": 7541.629923403835,
+      "joint_large_step_intervals": 9,
+      "joint_large_step_intervals_after_first_three": 9,
+      "max_root_step_m": 0.07970257700074905,
+      "root_peak_output_pair": [
+        103,
+        104
+      ],
+      "root_peak_source_pair": [
+        206,
+        208
+      ],
+      "max_root_turn_deg": 29.77548218051335,
+      "root_turn_peak_output_pair": [
+        98,
+        99
+      ],
+      "root_turn_peak_source_pair": [
+        196,
+        198
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 7.771561172376096e-16,
+      "max_limit_violation_rad": 0.0,
+      "position_residual_mean_m": 0.05819670246571437
+    },
+    {
+      "motion_id": "cmu:111_21",
+      "source_sha256": "02cafd41dadafb57d70101f565ceb5eead8741c26684c14d3ce574e7d7f24b5d",
+      "categories": [
+        "07_side_roll"
+      ],
+      "output_dirs": [
+        "projects/07_side_roll/outputs/unitree_g1/cmu_111_21/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "914b9b406fe8a2cc3778fe9b32dbadf1eec585637a73f5168a3fbaf40c5f12ac",
+      "report_sha256": "921694b5b091c7d617e6a5c51a03df9d9bc26d088047152dee3988719c2ef35b",
+      "frames": 1138,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg",
+        "root_step_ge_0p10m"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 78.4384813731309,
+      "peak_joint": "left_knee_joint",
+      "peak_output_pair": [
+        1028,
+        1029
+      ],
+      "peak_source_pair": [
+        2056,
+        2058
+      ],
+      "max_joint_velocity_rad_s": 82.14058561352729,
+      "max_joint_acceleration_rad_s2": 4238.331016771976,
+      "joint_large_step_intervals": 8,
+      "joint_large_step_intervals_after_first_three": 7,
+      "max_root_step_m": 0.1610019917017882,
+      "root_peak_output_pair": [
+        1028,
+        1029
+      ],
+      "root_peak_source_pair": [
+        2056,
+        2058
+      ],
+      "max_root_turn_deg": 29.686794936555767,
+      "root_turn_peak_output_pair": [
+        1028,
+        1029
+      ],
+      "root_turn_peak_source_pair": [
+        2056,
+        2058
+      ],
+      "root_large_step_intervals": 2,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.6653345369377348e-16,
+      "position_residual_mean_m": 0.11126293596034485
+    },
+    {
+      "motion_id": "cmu:105_60",
+      "source_sha256": "af9ff3f6aa4c30100ffe4e855ccc664800231b41a1e0f5e1b67302ac8c76ac5c",
+      "categories": [
+        "03_flip_360"
+      ],
+      "output_dirs": [
+        "projects/03_flip_360/outputs/unitree_g1/cmu_105_60/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "7e13c0703b800727152f74e60ab2f6e2ff2b24a1bb1aca9b20dbd2275b9d8dba",
+      "report_sha256": "29ad02d121c2fb42b591379aeeac351774e64bb592202abe7adbda63d2da9c70",
+      "frames": 184,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 74.09859133823504,
+      "peak_joint": "right_wrist_pitch_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 77.59586339651716,
+      "max_joint_acceleration_rad_s2": 4655.7518037910295,
+      "joint_large_step_intervals": 1,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.028751361096955808,
+      "root_peak_output_pair": [
+        81,
+        82
+      ],
+      "root_peak_source_pair": [
+        162,
+        164
+      ],
+      "max_root_turn_deg": 27.754008033368727,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 8.881784197001252e-16,
+      "max_limit_violation_rad": 0.0,
+      "position_residual_mean_m": 0.08130872133282022
+    },
+    {
+      "motion_id": "cmu:105_45",
+      "source_sha256": "53552c8bb826cc5d067674291cd289a3e31526075a221571102baab55f866804",
+      "categories": [
+        "08_standing_long_jump"
+      ],
+      "output_dirs": [
+        "projects/08_standing_long_jump/outputs/unitree_g1/cmu_105_45/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "cb35d01f6c3fd46344f8383885affa481b0655abca98bf07d1a5df16212ed7ea",
+      "report_sha256": "f3a025aa9702ff55f1dac8b25997fcacd16fdc0175c7f88cbb58b1586efa2043",
+      "frames": 186,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 70.08803999636595,
+      "peak_joint": "left_shoulder_pitch_joint",
+      "peak_output_pair": [
+        121,
+        122
+      ],
+      "peak_source_pair": [
+        242,
+        244
+      ],
+      "max_joint_velocity_rad_s": 73.39602385236388,
+      "max_joint_acceleration_rad_s2": 4471.425377666867,
+      "joint_large_step_intervals": 3,
+      "joint_large_step_intervals_after_first_three": 3,
+      "max_root_step_m": 0.04471079940579824,
+      "root_peak_output_pair": [
+        74,
+        75
+      ],
+      "root_peak_source_pair": [
+        148,
+        150
+      ],
+      "max_root_turn_deg": 9.418051222453231,
+      "root_turn_peak_output_pair": [
+        150,
+        151
+      ],
+      "root_turn_peak_source_pair": [
+        300,
+        302
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 8.881784197001252e-16,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.07572867762051641
+    },
+    {
+      "motion_id": "cmu:77_17",
+      "source_sha256": "1d47de6787c431cbcdec671c706a873b2600137686340636b74b000a3ba4c55b",
+      "categories": [
+        "10_fall_and_get_up"
+      ],
+      "output_dirs": [
+        "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_77_17/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "4b96e179a31eb39588fdace078794b0a221159d6ce688b57d35ae80a2715b42f",
+      "report_sha256": "f310f040abb1583a94b0c51488c74a805aa940df22a22906fc0cab5143211da0",
+      "frames": 360,
+      "fps": 60,
+      "timing_status": "unverified_fps_conflict",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 69.48567383125621,
+      "peak_joint": "right_wrist_yaw_joint",
+      "peak_output_pair": [
+        114,
+        115
+      ],
+      "peak_source_pair": [
+        228,
+        230
+      ],
+      "max_joint_velocity_rad_s": 72.76522747933629,
+      "max_joint_acceleration_rad_s2": 8423.20813834339,
+      "joint_large_step_intervals": 2,
+      "joint_large_step_intervals_after_first_three": 2,
+      "max_root_step_m": 0.015991032195253826,
+      "root_peak_output_pair": [
+        329,
+        330
+      ],
+      "root_peak_source_pair": [
+        658,
+        660
+      ],
+      "max_root_turn_deg": 5.435737902127832,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 9.992007221626409e-16,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.05790021883909482
+    },
+    {
+      "motion_id": "cmu:77_18",
+      "source_sha256": "1d58165b1b3afb2e93f571727484d1d975b1f3a1ced24c40b76f12024e8dfb1b",
+      "categories": [
+        "10_fall_and_get_up"
+      ],
+      "output_dirs": [
+        "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_77_18/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "4d7fe779ed48c2ad490f1701f74e2c5cec255dc7009a00e91f875a758bffc8af",
+      "report_sha256": "fa839a1983fb8c931db6cfac25285938849204ced2d4592b8c745a9c05ddf3c2",
+      "frames": 427,
+      "fps": 60,
+      "timing_status": "unverified_fps_conflict",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg",
+        "root_turn_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 68.29943002727181,
+      "peak_joint": "right_shoulder_yaw_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 71.52299587268243,
+      "max_joint_acceleration_rad_s2": 3934.7809946916245,
+      "joint_large_step_intervals": 1,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.08631374300542308,
+      "root_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_peak_source_pair": [
+        0,
+        2
+      ],
+      "max_root_turn_deg": 42.417625106758315,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 1,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 2.220446049250313e-16,
+      "position_residual_mean_m": 0.20701363302988465
+    },
+    {
+      "motion_id": "cmu:75_08",
+      "source_sha256": "048f403365fc1fe95d8f17521e281a0a0ec17cf9a91ed23c49a1a18dac766002",
+      "categories": [
+        "03_flip_360"
+      ],
+      "output_dirs": [
+        "projects/03_flip_360/outputs/unitree_g1/cmu_75_08/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "93935cce44c15a0d6507652aaf48ac81a21ec7bed994bd4f5492c4dab6891f15",
+      "report_sha256": "a482d7b22d2e4f853a0a3f4a6b21073a7f63a457bbaa31365d08a5065b5510ed",
+      "frames": 558,
+      "fps": 60,
+      "timing_status": "unverified_fps_conflict",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg",
+        "root_step_ge_0p10m",
+        "root_turn_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 66.86957654215348,
+      "peak_joint": "left_hip_yaw_joint",
+      "peak_output_pair": [
+        243,
+        244
+      ],
+      "peak_source_pair": [
+        486,
+        488
+      ],
+      "max_joint_velocity_rad_s": 70.02565680449683,
+      "max_joint_acceleration_rad_s2": 6608.104995006562,
+      "joint_large_step_intervals": 5,
+      "joint_large_step_intervals_after_first_three": 5,
+      "max_root_step_m": 0.10736826104092659,
+      "root_peak_output_pair": [
+        244,
+        245
+      ],
+      "root_peak_source_pair": [
+        488,
+        490
+      ],
+      "max_root_turn_deg": 46.91872331607435,
+      "root_turn_peak_output_pair": [
+        243,
+        244
+      ],
+      "root_turn_peak_source_pair": [
+        486,
+        488
+      ],
+      "root_large_step_intervals": 1,
+      "root_large_turn_intervals": 4,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 0.0,
+      "position_residual_mean_m": 0.0591954751167657
+    },
+    {
+      "motion_id": "cmu:143_05",
+      "source_sha256": "b9050108772a351f7a7bd3478a4c6106e5373bceff096db90d80d9ea32cda44b",
+      "categories": [
+        "08_standing_long_jump"
+      ],
+      "output_dirs": [
+        "projects/08_standing_long_jump/outputs/unitree_g1/cmu_143_05/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "6ce7117d3f9ebf72c608152f2a71e876786b6ce3f40b83ab43a1dcfbf165f607",
+      "report_sha256": "a0aa3294d4bfb91a08785aff0f6398ba70be36ca8840c038f932d5b37c1f1e3d",
+      "frames": 169,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg",
+        "root_step_ge_0p10m"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 60.715129646837894,
+      "peak_joint": "left_shoulder_yaw_joint",
+      "peak_output_pair": [
+        123,
+        124
+      ],
+      "peak_source_pair": [
+        246,
+        248
+      ],
+      "max_joint_velocity_rad_s": 63.580735086751126,
+      "max_joint_acceleration_rad_s2": 4369.110985328965,
+      "joint_large_step_intervals": 3,
+      "joint_large_step_intervals_after_first_three": 3,
+      "max_root_step_m": 0.10268092651185814,
+      "root_peak_output_pair": [
+        108,
+        109
+      ],
+      "root_peak_source_pair": [
+        216,
+        218
+      ],
+      "max_root_turn_deg": 7.301225377435793,
+      "root_turn_peak_output_pair": [
+        84,
+        85
+      ],
+      "root_turn_peak_source_pair": [
+        168,
+        170
+      ],
+      "root_large_step_intervals": 2,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 9.992007221626409e-16,
+      "max_limit_violation_rad": 0.0,
+      "position_residual_mean_m": 0.0629442831905483
+    },
+    {
+      "motion_id": "cmu:49_04",
+      "source_sha256": "072022d6a2e2cd1dac7c94e0365b9bab4ebaeab3f0a53be002bbbe86fee84092",
+      "categories": [
+        "09_running_jump"
+      ],
+      "output_dirs": [
+        "projects/09_running_jump/outputs/unitree_g1/cmu_49_04/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "f150b7168c616fe669929e0ca4826cc37b0549200e64136b3fac1949016f4dd1",
+      "report_sha256": "8f8d94ff66cf323b833f5d0d96b11f3d870c627861844eaa0299f0c1c6b28cd4",
+      "frames": 126,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 56.10230053614835,
+      "peak_joint": "right_shoulder_pitch_joint",
+      "peak_output_pair": [
+        117,
+        118
+      ],
+      "peak_source_pair": [
+        234,
+        236
+      ],
+      "max_joint_velocity_rad_s": 58.75019173795033,
+      "max_joint_acceleration_rad_s2": 3374.401608722333,
+      "joint_large_step_intervals": 1,
+      "joint_large_step_intervals_after_first_three": 1,
+      "max_root_step_m": 0.050473074946912194,
+      "root_peak_output_pair": [
+        63,
+        64
+      ],
+      "root_peak_source_pair": [
+        126,
+        128
+      ],
+      "max_root_turn_deg": 6.427537384374798,
+      "root_turn_peak_output_pair": [
+        110,
+        111
+      ],
+      "root_turn_peak_source_pair": [
+        220,
+        222
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 6.661338147750939e-16,
+      "max_limit_violation_rad": 0.0,
+      "position_residual_mean_m": 0.06303804443781283
+    },
+    {
+      "motion_id": "cmu:91_45",
+      "source_sha256": "86d838d5cd028eae4b70f4398bd2c3e5ad1ea3e7b801005590cdeb0e2533e1a2",
+      "categories": [
+        "08_standing_long_jump"
+      ],
+      "output_dirs": [
+        "projects/08_standing_long_jump/outputs/unitree_g1/cmu_91_45/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "f3b8c63c7907c6ccfedee9ef09f7f3dd8d4cc9580ffaa4d1b32b2f2aca200c81",
+      "report_sha256": "cea02a3f2fb9c2fac01ba98d81101d2857c44d4c247d4d99f281cc1e080d1acd",
+      "frames": 186,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 55.33957378502102,
+      "peak_joint": "right_shoulder_pitch_joint",
+      "peak_output_pair": [
+        117,
+        118
+      ],
+      "peak_source_pair": [
+        234,
+        236
+      ],
+      "max_joint_velocity_rad_s": 57.95146615193765,
+      "max_joint_acceleration_rad_s2": 2883.403361153059,
+      "joint_large_step_intervals": 4,
+      "joint_large_step_intervals_after_first_three": 4,
+      "max_root_step_m": 0.04348910904950299,
+      "root_peak_output_pair": [
+        74,
+        75
+      ],
+      "root_peak_source_pair": [
+        148,
+        150
+      ],
+      "max_root_turn_deg": 9.700118368925352,
+      "root_turn_peak_output_pair": [
+        149,
+        150
+      ],
+      "root_turn_peak_source_pair": [
+        298,
+        300
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.07478689697801866
+    },
+    {
+      "motion_id": "cmu:49_05",
+      "source_sha256": "0eae19f284da07ceff7f96852419c9d176b90e483d0e1d31d5ed982b090786c3",
+      "categories": [
+        "09_running_jump"
+      ],
+      "output_dirs": [
+        "projects/09_running_jump/outputs/unitree_g1/cmu_49_05/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "04bf43d1532a93de1a0b87bc118c6803d23c7cc7a85326f64d4096331b6e22fc",
+      "report_sha256": "562a4fba56ce99407cf14ab8e6db5faefc24a69b144457216b95097825443a7c",
+      "frames": 82,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 52.53313208832644,
+      "peak_joint": "left_shoulder_pitch_joint",
+      "peak_output_pair": [
+        62,
+        63
+      ],
+      "peak_source_pair": [
+        124,
+        126
+      ],
+      "max_joint_velocity_rad_s": 55.01256727958305,
+      "max_joint_acceleration_rad_s2": 3364.348674792435,
+      "joint_large_step_intervals": 3,
+      "joint_large_step_intervals_after_first_three": 3,
+      "max_root_step_m": 0.05294501387719996,
+      "root_peak_output_pair": [
+        50,
+        51
+      ],
+      "root_peak_source_pair": [
+        100,
+        102
+      ],
+      "max_root_turn_deg": 8.060759357908006,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.0672361848782566
+    },
+    {
+      "motion_id": "cmu:90_35",
+      "source_sha256": "d7128302daee1b4b71d2fbc35fc57bbe6ca54ae75715259e739f5f90c847d89c",
+      "categories": [
+        "07_side_roll"
+      ],
+      "output_dirs": [
+        "projects/07_side_roll/outputs/unitree_g1/cmu_90_35/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "15f8e9a252d7ae0d89b4dcd961a45be99cb86f1677d3f8c673b26b87629de37a",
+      "report_sha256": "fadb34f1f0c3fe9f35aa1c7e46c31d694fe376e76ec14c76d432ca7c8dc1d46b",
+      "frames": 348,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg",
+        "root_turn_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 52.31710039114151,
+      "peak_joint": "left_shoulder_yaw_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 54.78633941530995,
+      "max_joint_acceleration_rad_s2": 1966.7645972207986,
+      "joint_large_step_intervals": 2,
+      "joint_large_step_intervals_after_first_three": 1,
+      "max_root_step_m": 0.056997973691578475,
+      "root_peak_output_pair": [
+        7,
+        8
+      ],
+      "root_peak_source_pair": [
+        14,
+        16
+      ],
+      "max_root_turn_deg": 30.98667521436095,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 1,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 2.220446049250313e-16,
+      "position_residual_mean_m": 0.2293339926615674
+    },
+    {
+      "motion_id": "cmu:91_61",
+      "source_sha256": "e0f07b4263960583043441f358878fc5ee56cf32acadf41b252148bae0677589",
+      "categories": [
+        "03_flip_360"
+      ],
+      "output_dirs": [
+        "projects/03_flip_360/outputs/unitree_g1/cmu_91_61/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "6b2a3cd408fd2d4366bf2cb21122c3809c1905d82eecbf48b4101114fb0de022",
+      "report_sha256": "5f1822cd0b2eedb48072af0d0bf56014537399d2802c500c978233af473fb9bb",
+      "frames": 181,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 52.26830252602169,
+      "peak_joint": "right_elbow_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 54.73523841045286,
+      "max_joint_acceleration_rad_s2": 3046.370891828321,
+      "joint_large_step_intervals": 1,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.03339531936408907,
+      "root_peak_output_pair": [
+        52,
+        53
+      ],
+      "root_peak_source_pair": [
+        104,
+        106
+      ],
+      "max_root_turn_deg": 20.734153959223686,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.1320829096480555
+    },
+    {
+      "motion_id": "cmu:91_60",
+      "source_sha256": "c48ee07493a416c41cf56e0fac4a306da1621f02835763c3a3fa131fc48685c2",
+      "categories": [
+        "03_flip_360"
+      ],
+      "output_dirs": [
+        "projects/03_flip_360/outputs/unitree_g1/cmu_91_60/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "f385c9180151023e6ff9e8d636b6598bd64720479c609b9f4933aeae94b2bdd4",
+      "report_sha256": "a7f32192f1210f093df02afbe9a78f03e4eedeca1f954db8b6469797e43de7b5",
+      "frames": 184,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 50.37442055573787,
+      "peak_joint": "right_elbow_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 52.751969848916254,
+      "max_joint_acceleration_rad_s2": 2745.278536271876,
+      "joint_large_step_intervals": 1,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.02863794528737545,
+      "root_peak_output_pair": [
+        82,
+        83
+      ],
+      "root_peak_source_pair": [
+        164,
+        166
+      ],
+      "max_root_turn_deg": 19.23695919935765,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 9.992007221626409e-16,
+      "max_limit_violation_rad": 0.0,
+      "position_residual_mean_m": 0.13242752521836496
+    },
+    {
+      "motion_id": "cmu:91_41",
+      "source_sha256": "0bef9f8f004df0a4bcce6bb92ed1679077dc79e8d6f34944ec556f3d9b35a51f",
+      "categories": [
+        "08_standing_long_jump"
+      ],
+      "output_dirs": [
+        "projects/08_standing_long_jump/outputs/unitree_g1/cmu_91_41/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "409e51d13c3cfba610652f438abd60f2ae81fe0faec6bedb4d268e18183964de",
+      "report_sha256": "b2f17102310fd3af5f790abdff0de9df2dbfb78049a8313d83570045110a3732",
+      "frames": 252,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 48.66310539338025,
+      "peak_joint": "right_elbow_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 50.95988480156974,
+      "max_joint_acceleration_rad_s2": 2595.672381469915,
+      "joint_large_step_intervals": 1,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.044639117507467,
+      "root_peak_output_pair": [
+        159,
+        160
+      ],
+      "root_peak_source_pair": [
+        318,
+        320
+      ],
+      "max_root_turn_deg": 20.770769249256503,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.1319981174308682
+    },
+    {
+      "motion_id": "cmu:105_41",
+      "source_sha256": "c57de35f75068c8adb053fc7de5dfd4b155122834e337e89a17df23584428b42",
+      "categories": [
+        "08_standing_long_jump"
+      ],
+      "output_dirs": [
+        "projects/08_standing_long_jump/outputs/unitree_g1/cmu_105_41/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "784b7344a718563bc927181e6649bf7a1dfb6191f481adddea81e574cd6ca5b6",
+      "report_sha256": "8d598b886630dd603843ccce2eb8aa76382b890d29d1fa69fa2f9005caf0e59a",
+      "frames": 252,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 48.469672564645826,
+      "peak_joint": "right_elbow_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 50.75732241699803,
+      "max_joint_acceleration_rad_s2": 2555.721630576992,
+      "joint_large_step_intervals": 1,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.04576109922434985,
+      "root_peak_output_pair": [
+        159,
+        160
+      ],
+      "root_peak_source_pair": [
+        318,
+        320
+      ],
+      "max_root_turn_deg": 20.66008409051354,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 8.881784197001252e-16,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.1333739917109634
+    },
+    {
+      "motion_id": "cmu:90_16",
+      "source_sha256": "9e7dc9db52362948f9d52aa69c8b990764087dc7481722b37c66ba886928c827",
+      "categories": [
+        "10_fall_and_get_up"
+      ],
+      "output_dirs": [
+        "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_90_16/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "47b5ab21188465d054b1028d935727492a1e939b77db58f225e6e72ba6d8f7dd",
+      "report_sha256": "c3dd4d2e96b146bea80a0ec713911f6910042f439dfdfa376165c9e2c162c4b8",
+      "frames": 362,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 48.060073964829456,
+      "peak_joint": "left_wrist_roll_joint",
+      "peak_output_pair": [
+        198,
+        199
+      ],
+      "peak_source_pair": [
+        396,
+        398
+      ],
+      "max_joint_velocity_rad_s": 50.32839176629561,
+      "max_joint_acceleration_rad_s2": 3116.141772677796,
+      "joint_large_step_intervals": 6,
+      "joint_large_step_intervals_after_first_three": 6,
+      "max_root_step_m": 0.06764940639363004,
+      "root_peak_output_pair": [
+        221,
+        222
+      ],
+      "root_peak_source_pair": [
+        442,
+        444
+      ],
+      "max_root_turn_deg": 8.215395868084514,
+      "root_turn_peak_output_pair": [
+        187,
+        188
+      ],
+      "root_turn_peak_source_pair": [
+        374,
+        376
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 9.992007221626409e-16,
+      "max_limit_violation_rad": 1.6653345369377348e-16,
+      "position_residual_mean_m": 0.07234263390984003
+    },
+    {
+      "motion_id": "cmu:139_17",
+      "source_sha256": "afc26b6a5f880fd1ae542fc27bfc36d6fd6685aa80312bb222dbe64233f1a2f8",
+      "categories": [
+        "10_fall_and_get_up"
+      ],
+      "output_dirs": [
+        "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_139_17/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "e18de9aee29c11cbad8ba846361a4444c9bd5f8a4ac219c7e1f3799c9378f3d2",
+      "report_sha256": "d5097ca7d3983a4b5ce51b335af0f4a3f90b5e49950101440b2ffc05ba73775a",
+      "frames": 360,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 47.00047899691525,
+      "peak_joint": "right_wrist_yaw_joint",
+      "peak_output_pair": [
+        115,
+        116
+      ],
+      "peak_source_pair": [
+        230,
+        232
+      ],
+      "max_joint_velocity_rad_s": 49.218786510636946,
+      "max_joint_acceleration_rad_s2": 5853.316727629161,
+      "joint_large_step_intervals": 2,
+      "joint_large_step_intervals_after_first_three": 2,
+      "max_root_step_m": 0.016094847614225388,
+      "root_peak_output_pair": [
+        329,
+        330
+      ],
+      "root_peak_source_pair": [
+        658,
+        660
+      ],
+      "max_root_turn_deg": 4.973070090209504,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.058408836267334015
+    },
+    {
+      "motion_id": "cmu:105_39",
+      "source_sha256": "b58a974aabbdbf55c5bdf8a525198bd5a5b684a8b9455b6d00eb82918fe312d0",
+      "categories": [
+        "08_standing_long_jump"
+      ],
+      "output_dirs": [
+        "projects/08_standing_long_jump/outputs/unitree_g1/cmu_105_39/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "9aea2acc8984f59c771141caa40e6c2fdb433231ff77732ecdae480524f41090",
+      "report_sha256": "41c4e198bf413af3a4e33d7ac52725cb908b8242739b2e4347df6cf1dd55da1e",
+      "frames": 223,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 45.95443159328058,
+      "peak_joint": "right_elbow_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 48.12336823111499,
+      "max_joint_acceleration_rad_s2": 1838.7456433649597,
+      "joint_large_step_intervals": 1,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.04014363307126951,
+      "root_peak_output_pair": [
+        80,
+        81
+      ],
+      "root_peak_source_pair": [
+        160,
+        162
+      ],
+      "max_root_turn_deg": 17.001448874999145,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.1331017307130771
+    },
+    {
+      "motion_id": "cmu:91_39",
+      "source_sha256": "9a4ff98270afbed3666f30ef8dd2a7f6d3410b6303dc612b9850000b2e7cc1e7",
+      "categories": [
+        "08_standing_long_jump"
+      ],
+      "output_dirs": [
+        "projects/08_standing_long_jump/outputs/unitree_g1/cmu_91_39/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "3bacb2de919293a6682cf86ad3731c1b475e15540ce5553c4e2c190057c79f93",
+      "report_sha256": "b4c27f61992b5cc664679658bdc310ca11ac97e70bd23471d316e7cf41ab9094",
+      "frames": 223,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 45.8456978327617,
+      "peak_joint": "right_elbow_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 48.009502503367216,
+      "max_joint_acceleration_rad_s2": 1839.9201459540202,
+      "joint_large_step_intervals": 1,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.04022205118460486,
+      "root_peak_output_pair": [
+        81,
+        82
+      ],
+      "root_peak_source_pair": [
+        162,
+        164
+      ],
+      "max_root_turn_deg": 16.78024682886593,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.13178950888940033
+    },
+    {
+      "motion_id": "cmu:111_08",
+      "source_sha256": "383b3a7af7098d057d35dc8cd38c3ba48d7b638ad71a0a0be2f7ba4681f4b9a2",
+      "categories": [
+        "10_fall_and_get_up"
+      ],
+      "output_dirs": [
+        "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_111_08/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "8fd869f552586faf3eeecabe08b75a35de0040c0295e6b9d96563c339844db84",
+      "report_sha256": "798cf655318208dc6be1e28b365f1c8d04d3e2013b4a155c0649c5099aade8fd",
+      "frames": 767,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg",
+        "root_turn_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 44.66709667123439,
+      "peak_joint": "right_hip_pitch_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 46.77527425317835,
+      "max_joint_acceleration_rad_s2": 2542.317879404931,
+      "joint_large_step_intervals": 1,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.03326221232047866,
+      "root_peak_output_pair": [
+        503,
+        504
+      ],
+      "root_peak_source_pair": [
+        1006,
+        1008
+      ],
+      "max_root_turn_deg": 31.339129444216503,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 1,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.07518233233428061
+    },
+    {
+      "motion_id": "cmu:139_18",
+      "source_sha256": "2effa99bf4e5e128198889735c88c7e7543ef572991fb301811ebcf315f2dd22",
+      "categories": [
+        "10_fall_and_get_up"
+      ],
+      "output_dirs": [
+        "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_139_18/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "0d81933b08fa56be5538c673a67714f94b8a83386955a04b4ac073b080ee1e92",
+      "report_sha256": "73a02523d6f31ae57d0731d2da79765a21e1922a32783395aa36c33dcc6e17e9",
+      "frames": 427,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg",
+        "root_step_ge_0p10m",
+        "root_turn_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 43.79440066748133,
+      "peak_joint": "waist_yaw_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 45.861389135109086,
+      "max_joint_acceleration_rad_s2": 2717.8900747888574,
+      "joint_large_step_intervals": 3,
+      "joint_large_step_intervals_after_first_three": 2,
+      "max_root_step_m": 0.11956670303825741,
+      "root_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_peak_source_pair": [
+        0,
+        2
+      ],
+      "max_root_turn_deg": 41.363858234555515,
+      "root_turn_peak_output_pair": [
+        146,
+        147
+      ],
+      "root_turn_peak_source_pair": [
+        292,
+        294
+      ],
+      "root_large_step_intervals": 2,
+      "root_large_turn_intervals": 2,
+      "max_quaternion_norm_error": 9.992007221626409e-16,
+      "max_limit_violation_rad": 2.111061658816027e-09,
+      "position_residual_mean_m": 0.19591719607178895
+    },
+    {
+      "motion_id": "cmu:105_61",
+      "source_sha256": "7929064380ed2873b3873f8384ded0db971b54ca2403e1ec5e0bdefa1d6bae2a",
+      "categories": [
+        "03_flip_360"
+      ],
+      "output_dirs": [
+        "projects/03_flip_360/outputs/unitree_g1/cmu_105_61/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "437ce7ee2d5685f72715e6350b74338d8a25d4cf164ca23a97ab5247d755ee2f",
+      "report_sha256": "afc0f4abf873b80d0a4d30fe5813b7f56677355ea55cc384bfe19b4c74ad5c60",
+      "frames": 181,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 41.48885050587679,
+      "peak_joint": "left_elbow_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 43.447022651715905,
+      "max_joint_acceleration_rad_s2": 2492.6773907230163,
+      "joint_large_step_intervals": 1,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.039434781599921705,
+      "root_peak_output_pair": [
+        52,
+        53
+      ],
+      "root_peak_source_pair": [
+        104,
+        106
+      ],
+      "max_root_turn_deg": 24.603979282187296,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 9.992007221626409e-16,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.07302049046099089
+    },
+    {
+      "motion_id": "cmu:91_40",
+      "source_sha256": "92fb84dfeabe46a0d1c52ec801fb30890491fa3ed3ef1d3b0f7cbcd6fd6ef0c5",
+      "categories": [
+        "08_standing_long_jump"
+      ],
+      "output_dirs": [
+        "projects/08_standing_long_jump/outputs/unitree_g1/cmu_91_40/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "b4b8b42963ec1fc8f54f5dc06309df1281377bd9a540a3611fd3dbe8b54e4a03",
+      "report_sha256": "4deb84a3c5b504f4d6bb9dfdf9142d9f59d8eaf9b95343e86f756dbd5a61d360",
+      "frames": 235,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 41.10980427326688,
+      "peak_joint": "right_shoulder_yaw_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 43.05008636513651,
+      "max_joint_acceleration_rad_s2": 2506.8713673930715,
+      "joint_large_step_intervals": 1,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.044902285493306646,
+      "root_peak_output_pair": [
+        105,
+        106
+      ],
+      "root_peak_source_pair": [
+        210,
+        212
+      ],
+      "max_root_turn_deg": 24.501163271638976,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 9.992007221626409e-16,
+      "max_limit_violation_rad": 2.220446049250313e-16,
+      "position_residual_mean_m": 0.07003520416300542
+    },
+    {
+      "motion_id": "cmu:91_53",
+      "source_sha256": "59dda940190883783971797b72f25a10c525a10ac28743406c316739c6628656",
+      "categories": [
+        "04_flip_180"
+      ],
+      "output_dirs": [
+        "projects/04_flip_180/outputs/unitree_g1/cmu_91_53/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "1d1c53f9866c6713eecd81186c9dc9dc8c441b9ea91a0bf9d7f0f77bf121de4e",
+      "report_sha256": "20bdde665a5f75416efdeda2ee4f8bc442bc4c99da9c8d24d2a4a56ad1b4ee97",
+      "frames": 278,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg",
+        "root_turn_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 39.740516178247276,
+      "peak_joint": "left_elbow_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 41.61617122514932,
+      "max_joint_acceleration_rad_s2": 2372.3746727704147,
+      "joint_large_step_intervals": 1,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.03194296770292689,
+      "root_peak_output_pair": [
+        167,
+        168
+      ],
+      "root_peak_source_pair": [
+        334,
+        336
+      ],
+      "max_root_turn_deg": 30.45263940776278,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 1,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.07167829174291097
+    },
+    {
+      "motion_id": "cmu:75_02",
+      "source_sha256": "5054650b4b279c99d844d971d9402e46472407529c4ca9e1ce6e8b4ffef85332",
+      "categories": [
+        "09_running_jump"
+      ],
+      "output_dirs": [
+        "projects/09_running_jump/outputs/unitree_g1/cmu_75_02/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "e957dda870956009e614d8490d4fa9336b4260a23f9462792520d670ca962785",
+      "report_sha256": "fd25f66d81fdfb8f0997d8564bc59437b7b42730b995c9a3b9dd712d7890b62a",
+      "frames": 120,
+      "fps": 60,
+      "timing_status": "unverified_fps_conflict",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg",
+        "root_step_ge_0p10m"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 37.935090475791604,
+      "peak_joint": "left_ankle_pitch_joint",
+      "peak_output_pair": [
+        47,
+        48
+      ],
+      "peak_source_pair": [
+        94,
+        96
+      ],
+      "max_joint_velocity_rad_s": 39.725533850670224,
+      "max_joint_acceleration_rad_s2": 2054.501282539514,
+      "joint_large_step_intervals": 2,
+      "joint_large_step_intervals_after_first_three": 2,
+      "max_root_step_m": 0.10872601297530894,
+      "root_peak_output_pair": [
+        31,
+        32
+      ],
+      "root_peak_source_pair": [
+        62,
+        64
+      ],
+      "max_root_turn_deg": 5.348543804063525,
+      "root_turn_peak_output_pair": [
+        35,
+        36
+      ],
+      "root_turn_peak_source_pair": [
+        70,
+        72
+      ],
+      "root_large_step_intervals": 3,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 8.881784197001252e-16,
+      "max_limit_violation_rad": 0.0,
+      "position_residual_mean_m": 0.05740905614644774
+    },
+    {
+      "motion_id": "cmu:75_03",
+      "source_sha256": "da66f3f4c41747eadd9ce1b94a96eea8e689da820cbee089519163cc242442b8",
+      "categories": [
+        "09_running_jump"
+      ],
+      "output_dirs": [
+        "projects/09_running_jump/outputs/unitree_g1/cmu_75_03/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "eedbce22ccdbafcfdd004bd1967cb22097e9789722349649ec49f40f7ff418a4",
+      "report_sha256": "df9c04219bcf8218427cbe7828cf1b3f126f0273d6ff02f3cfbc4b240ec51830",
+      "frames": 104,
+      "fps": 60,
+      "timing_status": "unverified_fps_conflict",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg",
+        "root_step_ge_0p10m"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 35.43110573354153,
+      "peak_joint": "right_ankle_pitch_joint",
+      "peak_output_pair": [
+        60,
+        61
+      ],
+      "peak_source_pair": [
+        120,
+        122
+      ],
+      "max_joint_velocity_rad_s": 37.10336716035255,
+      "max_joint_acceleration_rad_s2": 2251.6540924459864,
+      "joint_large_step_intervals": 2,
+      "joint_large_step_intervals_after_first_three": 2,
+      "max_root_step_m": 0.10100910648289965,
+      "root_peak_output_pair": [
+        43,
+        44
+      ],
+      "root_peak_source_pair": [
+        86,
+        88
+      ],
+      "max_root_turn_deg": 4.833084295562126,
+      "root_turn_peak_output_pair": [
+        37,
+        38
+      ],
+      "root_turn_peak_source_pair": [
+        74,
+        76
+      ],
+      "root_large_step_intervals": 2,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 9.992007221626409e-16,
+      "max_limit_violation_rad": 0.0,
+      "position_residual_mean_m": 0.05703745232888602
+    },
+    {
+      "motion_id": "cmu:83_65",
+      "source_sha256": "0f10dd12bfc187bfdb3d0ba0843107f93ee4b3978613db73964c70059c5bbfe4",
+      "categories": [
+        "03_flip_360"
+      ],
+      "output_dirs": [
+        "projects/03_flip_360/outputs/unitree_g1/cmu_83_65/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "cf1235ae6ec8fd8900181883231ace1d365cbf7993d2a084aad034bc6c241a4f",
+      "report_sha256": "ea0f04c861568d5fc67d65d0d5e75179d251245cdee661738c08ff9e6c5ac38a",
+      "frames": 201,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 34.224352872391194,
+      "peak_joint": "left_elbow_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 35.839658519256304,
+      "max_joint_acceleration_rad_s2": 2134.72582162598,
+      "joint_large_step_intervals": 1,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.04327195483743511,
+      "root_peak_output_pair": [
+        83,
+        84
+      ],
+      "root_peak_source_pair": [
+        166,
+        168
+      ],
+      "max_root_turn_deg": 16.663014848973674,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 5.551115123125783e-17,
+      "position_residual_mean_m": 0.06043036258802421
+    },
+    {
+      "motion_id": "cmu:90_33",
+      "source_sha256": "0c685325f0d367f085797096f538986127307386be7232fedd580f6ecde6e663",
+      "categories": [
+        "07_side_roll"
+      ],
+      "output_dirs": [
+        "projects/07_side_roll/outputs/unitree_g1/cmu_90_33/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "7bcfefadee051f7aedbc224a0f5ea5217a11f9c7bdf54d9a033d6af4f9c59119",
+      "report_sha256": "e4363c97983f753301f5498244cd70e493d0e2c7dcae3cd5e9e5c562cb131ff9",
+      "frames": 448,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg",
+        "root_turn_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 33.97147202054782,
+      "peak_joint": "left_hip_pitch_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 35.57484231046141,
+      "max_joint_acceleration_rad_s2": 1816.5405055213455,
+      "joint_large_step_intervals": 2,
+      "joint_large_step_intervals_after_first_three": 1,
+      "max_root_step_m": 0.05403985881483978,
+      "root_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_peak_source_pair": [
+        0,
+        2
+      ],
+      "max_root_turn_deg": 44.608525270489544,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 2,
+      "max_quaternion_norm_error": 9.992007221626409e-16,
+      "max_limit_violation_rad": 2.220446049250313e-16,
+      "position_residual_mean_m": 0.2002897480131125
+    },
+    {
+      "motion_id": "cmu:111_07",
+      "source_sha256": "d67df065a0fbb83017fb23eb199b6101c0519d17333a9db8af9193e18a7737d2",
+      "categories": [
+        "10_fall_and_get_up"
+      ],
+      "output_dirs": [
+        "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_111_07/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "e1b9ac016c8b0478c17a4ca4d928f4f6ff4927a140e975c773c74c300d859b25",
+      "report_sha256": "c1d121d827be0cf439cec32e2270996b858d9f2c9f48150868619953a201d210",
+      "frames": 987,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 33.80524236862963,
+      "peak_joint": "left_wrist_roll_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 35.40076702603642,
+      "max_joint_acceleration_rad_s2": 2109.148757548121,
+      "joint_large_step_intervals": 1,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.01779290489484671,
+      "root_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_peak_source_pair": [
+        0,
+        2
+      ],
+      "max_root_turn_deg": 22.248883660115425,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.06972905300572235
+    },
+    {
+      "motion_id": "cmu:83_57",
+      "source_sha256": "3155fb6954e263904605edcb84dfe4f5cfb30397e99ddf12ee33bcecd9c9c01b",
+      "categories": [
+        "04_flip_180"
+      ],
+      "output_dirs": [
+        "projects/04_flip_180/outputs/unitree_g1/cmu_83_57/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "caa676bfe73c54b487ee0c21ee23417d654ca2c5827ffc129f53708c8ea74516",
+      "report_sha256": "aec6699f3b2c1f8556bb5ffc2025e54d4606580bbcda7c8d49296e8649081592",
+      "frames": 205,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 31.90763248484875,
+      "peak_joint": "right_elbow_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 33.41359460261462,
+      "max_joint_acceleration_rad_s2": 1938.24440339287,
+      "joint_large_step_intervals": 1,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.04266851807353332,
+      "root_peak_output_pair": [
+        95,
+        96
+      ],
+      "root_peak_source_pair": [
+        190,
+        192
+      ],
+      "max_root_turn_deg": 12.6050753280966,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 0.0,
+      "position_residual_mean_m": 0.05683919619726861
+    },
+    {
+      "motion_id": "cmu:75_01",
+      "source_sha256": "a68d3da05e290d7f77b188cbd2e69b354aad96ddee53a2b00a7bfc372675157f",
+      "categories": [
+        "09_running_jump"
+      ],
+      "output_dirs": [
+        "projects/09_running_jump/outputs/unitree_g1/cmu_75_01/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "5984119635873b9d9c2cd66ed22fd3f8c0d57f5a594c353fe9c87b2a45494810",
+      "report_sha256": "604779ccc0f1ebb02495f0bddfef80e76df0af095ef32aa1f745ea8ef1a2fd40",
+      "frames": 189,
+      "fps": 60,
+      "timing_status": "unverified_fps_conflict",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 31.136482194231824,
+      "peak_joint": "left_ankle_pitch_joint",
+      "peak_output_pair": [
+        81,
+        82
+      ],
+      "peak_source_pair": [
+        162,
+        164
+      ],
+      "max_joint_velocity_rad_s": 32.606047906676146,
+      "max_joint_acceleration_rad_s2": 2043.1984493146213,
+      "joint_large_step_intervals": 1,
+      "joint_large_step_intervals_after_first_three": 1,
+      "max_root_step_m": 0.08625725561317824,
+      "root_peak_output_pair": [
+        59,
+        60
+      ],
+      "root_peak_source_pair": [
+        118,
+        120
+      ],
+      "max_root_turn_deg": 5.839119205530722,
+      "root_turn_peak_output_pair": [
+        57,
+        58
+      ],
+      "root_turn_peak_source_pair": [
+        114,
+        116
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 0.0,
+      "position_residual_mean_m": 0.05744760100001861
+    },
+    {
+      "motion_id": "cmu:83_54",
+      "source_sha256": "692def311ea80e861230d56d9931ee5c1a51de9c2d2ba77c5f12ab306120224d",
+      "categories": [
+        "04_flip_180"
+      ],
+      "output_dirs": [
+        "projects/04_flip_180/outputs/unitree_g1/cmu_83_54/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "3a08bf7026e7775a3024dcefdb104d216ad59fa5101c9adeaed0eff1bb9c44fb",
+      "report_sha256": "f6e6798419660a47342983472b5321e173881a87d1d26249f6f02cbcf32c6a68",
+      "frames": 210,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg",
+        "root_turn_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 31.11374848096376,
+      "peak_joint": "waist_yaw_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 32.58224121781211,
+      "max_joint_acceleration_rad_s2": 1882.8846275482035,
+      "joint_large_step_intervals": 1,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.035390818309157294,
+      "root_peak_output_pair": [
+        128,
+        129
+      ],
+      "root_peak_source_pair": [
+        256,
+        258
+      ],
+      "max_root_turn_deg": 54.83437947712886,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 1,
+      "max_quaternion_norm_error": 9.992007221626409e-16,
+      "max_limit_violation_rad": 2.220446049250313e-16,
+      "position_residual_mean_m": 0.2236320030552002
+    },
+    {
+      "motion_id": "cmu:75_09",
+      "source_sha256": "73945fd8c8e2ab044087954ae849824a0d8eccb3950af0f2145861d2be40226a",
+      "categories": [
+        "03_flip_360"
+      ],
+      "output_dirs": [
+        "projects/03_flip_360/outputs/unitree_g1/cmu_75_09/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "a16b0c1da501053c97ee9fc054e61c3ee5831f8f5424952e310b6f4c02842dfa",
+      "report_sha256": "618b3010f5875a9ea82b0aec64cd9161a8025218b81bd9c1fe5dcc0c24fb2f7b",
+      "frames": 186,
+      "fps": 60,
+      "timing_status": "unverified_fps_conflict",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg",
+        "root_turn_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 30.692819825266003,
+      "peak_joint": "right_wrist_yaw_joint",
+      "peak_output_pair": [
+        80,
+        81
+      ],
+      "peak_source_pair": [
+        160,
+        162
+      ],
+      "max_joint_velocity_rad_s": 32.14144576033663,
+      "max_joint_acceleration_rad_s2": 2315.3126267526595,
+      "joint_large_step_intervals": 1,
+      "joint_large_step_intervals_after_first_three": 1,
+      "max_root_step_m": 0.06974331166869334,
+      "root_peak_output_pair": [
+        83,
+        84
+      ],
+      "root_peak_source_pair": [
+        166,
+        168
+      ],
+      "max_root_turn_deg": 31.720645217273525,
+      "root_turn_peak_output_pair": [
+        85,
+        86
+      ],
+      "root_turn_peak_source_pair": [
+        170,
+        172
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 1,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 0.0,
+      "position_residual_mean_m": 0.05824909183418334
+    },
+    {
+      "motion_id": "cmu:90_19",
+      "source_sha256": "12e5de8586cb1d2f22585ff38732d27b322c7cffec493c28eba23dab934ecadc",
+      "categories": [
+        "01_run_up_backflip",
+        "02_standing_backflip"
+      ],
+      "output_dirs": [
+        "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261212_projects_v1",
+        "projects/02_standing_backflip/outputs/unitree_g1/cmu_90_19/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "29f2754fcdee89f733031d1a0ce22206983087a787a53414f30efd3cd38853cf",
+      "report_sha256": "9c7109490525bdee4e0e5ae24d06953a8868fc49236f345eb855136780b29410",
+      "frames": 520,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [
+        "joint_step_ge_30deg"
+      ],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 30.057004043143802,
+      "peak_joint": "left_shoulder_pitch_joint",
+      "peak_output_pair": [
+        346,
+        347
+      ],
+      "peak_source_pair": [
+        692,
+        694
+      ],
+      "max_joint_velocity_rad_s": 31.47562103028654,
+      "max_joint_acceleration_rad_s2": 1495.3575407958187,
+      "joint_large_step_intervals": 1,
+      "joint_large_step_intervals_after_first_three": 1,
+      "max_root_step_m": 0.045472930026433545,
+      "root_peak_output_pair": [
+        326,
+        327
+      ],
+      "root_peak_source_pair": [
+        652,
+        654
+      ],
+      "max_root_turn_deg": 10.401569829227116,
+      "root_turn_peak_output_pair": [
+        348,
+        349
+      ],
+      "root_turn_peak_source_pair": [
+        696,
+        698
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.07417347872037211
+    },
+    {
+      "motion_id": "cmu:127_24",
+      "source_sha256": "e7ae486197fba92e4d69770bf7c6adf12873f32b06065d7afd40a2b0ea31b68d",
+      "categories": [
+        "07_side_roll"
+      ],
+      "output_dirs": [
+        "projects/07_side_roll/outputs/unitree_g1/cmu_127_24/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "e09e4b29f1f550b455ed72edc27ef8d9bbaba9d656b1253e94ed8dc962bbaa66",
+      "report_sha256": "88b2e9d001bc340b18ba1a7dfdef582364305253695193f3e03fa95194e054db",
+      "frames": 170,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 29.12245985758851,
+      "peak_joint": "left_knee_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 30.496968647687904,
+      "max_joint_acceleration_rad_s2": 1702.5927256620823,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.06042657824242081,
+      "root_peak_output_pair": [
+        58,
+        59
+      ],
+      "root_peak_source_pair": [
+        116,
+        118
+      ],
+      "max_root_turn_deg": 13.39147214824518,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 9.992007221626409e-16,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.05491386649246527
+    },
+    {
+      "motion_id": "cmu:90_18",
+      "source_sha256": "23b6e2e92efbfc9d339c02f6a0e9fba0057bc7fadef2c53d209671d53e534c31",
+      "categories": [
+        "10_fall_and_get_up"
+      ],
+      "output_dirs": [
+        "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_90_18/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "265e9b9f66900320280623aebf2cab1dcb60cdaa29d0271ff0c92d3eebf8d190",
+      "report_sha256": "88e6a0d86a994f8fc77ca96d4fb8f062e013f9e476978f9601b1d47a35f221f0",
+      "frames": 197,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 28.297470382445148,
+      "peak_joint": "left_wrist_roll_joint",
+      "peak_output_pair": [
+        66,
+        67
+      ],
+      "peak_source_pair": [
+        132,
+        134
+      ],
+      "max_joint_velocity_rad_s": 29.633041689554915,
+      "max_joint_acceleration_rad_s2": 2377.635476245512,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.05294299803414188,
+      "root_peak_output_pair": [
+        60,
+        61
+      ],
+      "root_peak_source_pair": [
+        120,
+        122
+      ],
+      "max_root_turn_deg": 6.574768923844827,
+      "root_turn_peak_output_pair": [
+        65,
+        66
+      ],
+      "root_turn_peak_source_pair": [
+        130,
+        132
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 5.551115123125783e-17,
+      "position_residual_mean_m": 0.06765471672568715
+    },
+    {
+      "motion_id": "cmu:105_40",
+      "source_sha256": "85d070d7550b3d7210305e2e7d2dd4173043f15d30ee477ee387ae2accbf8add",
+      "categories": [
+        "08_standing_long_jump"
+      ],
+      "output_dirs": [
+        "projects/08_standing_long_jump/outputs/unitree_g1/cmu_105_40/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "7fe6bfbe0bf748d6ee1d885048b2c05da917f281bbc47a4af60feee2c16f72ad",
+      "report_sha256": "49de6ec8f91f24ecfd4dd127a0027c293d764fe099d11fb108539cbe5abe4d9c",
+      "frames": 235,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 28.25189994221158,
+      "peak_joint": "right_ankle_pitch_joint",
+      "peak_output_pair": [
+        134,
+        135
+      ],
+      "peak_source_pair": [
+        268,
+        270
+      ],
+      "max_joint_velocity_rad_s": 29.58532043613537,
+      "max_joint_acceleration_rad_s2": 1532.0112899301873,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.04614577903521657,
+      "root_peak_output_pair": [
+        105,
+        106
+      ],
+      "root_peak_source_pair": [
+        210,
+        212
+      ],
+      "max_root_turn_deg": 14.328101133143264,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 9.992007221626409e-16,
+      "max_limit_violation_rad": 2.220446049250313e-16,
+      "position_residual_mean_m": 0.0705057778845907
+    },
+    {
+      "motion_id": "cmu:90_36",
+      "source_sha256": "6a045a5fc2babae4889dacd9363947e561814a7bac84d234a1984d14722a9a9f",
+      "categories": [
+        "07_side_roll"
+      ],
+      "output_dirs": [
+        "projects/07_side_roll/outputs/unitree_g1/cmu_90_36/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "fb8e05544938d33cc8c40d332d0187dbaaa92786ec32bd77448a5c2622b145c3",
+      "report_sha256": "769f45d83c2e217da99b0f51fe6e6f5f6c90bb1c7c7270c203bdeee80269f177",
+      "frames": 329,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 27.67541330097985,
+      "peak_joint": "left_elbow_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 28.98162503713985,
+      "max_joint_acceleration_rad_s2": 1684.9445417038567,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.04023967076388427,
+      "root_peak_output_pair": [
+        202,
+        203
+      ],
+      "root_peak_source_pair": [
+        404,
+        406
+      ],
+      "max_root_turn_deg": 11.490250281793415,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 2.220446049250313e-16,
+      "position_residual_mean_m": 0.0649522124419238
+    },
+    {
+      "motion_id": "cmu:75_06",
+      "source_sha256": "4f1bd2072d8760a426049e8a5100e7cc59b3b05eb0f28f6281aa83e12aff4fdc",
+      "categories": [
+        "04_flip_180"
+      ],
+      "output_dirs": [
+        "projects/04_flip_180/outputs/unitree_g1/cmu_75_06/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "4b7e4b8b6c98c165e85663829fd4445b9acaed5f28821020ddb8c4b2e970421a",
+      "report_sha256": "f4833def9d44d5140dc315e2cbc12779af6bfc3316e7e0b0c476237688d0e9aa",
+      "frames": 365,
+      "fps": 60,
+      "timing_status": "unverified_fps_conflict",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 27.31301086031413,
+      "peak_joint": "left_ankle_pitch_joint",
+      "peak_output_pair": [
+        97,
+        98
+      ],
+      "peak_source_pair": [
+        194,
+        196
+      ],
+      "max_joint_velocity_rad_s": 28.602118088727135,
+      "max_joint_acceleration_rad_s2": 1557.3296769581877,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.05466039489153136,
+      "root_peak_output_pair": [
+        82,
+        83
+      ],
+      "root_peak_source_pair": [
+        164,
+        166
+      ],
+      "max_root_turn_deg": 16.547716275672393,
+      "root_turn_peak_output_pair": [
+        84,
+        85
+      ],
+      "root_turn_peak_source_pair": [
+        168,
+        170
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 9.992007221626409e-16,
+      "max_limit_violation_rad": 0.0,
+      "position_residual_mean_m": 0.058427115944157365
+    },
+    {
+      "motion_id": "cmu:105_42",
+      "source_sha256": "5f7abea9e2a4779a628c3dd14e6991a3b2837f820281d934fa630c93677d8b02",
+      "categories": [
+        "08_standing_long_jump"
+      ],
+      "output_dirs": [
+        "projects/08_standing_long_jump/outputs/unitree_g1/cmu_105_42/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "3688e483d7bdb86b563d29cc43d38a88156e3c17d5d1cb18c799ca3be61e820e",
+      "report_sha256": "1437200ad75811b22bee94ff1594a79df55b328780db4bc8e782b43556961d48",
+      "frames": 280,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 26.714112207907664,
+      "peak_joint": "right_ankle_pitch_joint",
+      "peak_output_pair": [
+        161,
+        162
+      ],
+      "peak_source_pair": [
+        322,
+        324
+      ],
+      "max_joint_velocity_rad_s": 27.974952886511396,
+      "max_joint_acceleration_rad_s2": 1617.2431787331604,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.044711260432742546,
+      "root_peak_output_pair": [
+        135,
+        136
+      ],
+      "root_peak_source_pair": [
+        270,
+        272
+      ],
+      "max_root_turn_deg": 8.248109986838884,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 9.992007221626409e-16,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.07146182079224553
+    },
+    {
+      "motion_id": "cmu:83_64",
+      "source_sha256": "e31a606e8216859216afb0a9644757bf175f1afcba6e3459cdfbcec93fc08322",
+      "categories": [
+        "03_flip_360"
+      ],
+      "output_dirs": [
+        "projects/03_flip_360/outputs/unitree_g1/cmu_83_64/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "b59a6e325cb754ecff2b3248b50edc00350a9339f2eb0beeee1b9e62b8642426",
+      "report_sha256": "0d48c587bb33b3a02cbe72873283818dd121d40b92eb60ee5c9befc46e113075",
+      "frames": 289,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 26.53355614888573,
+      "peak_joint": "left_ankle_pitch_joint",
+      "peak_output_pair": [
+        204,
+        205
+      ],
+      "peak_source_pair": [
+        408,
+        410
+      ],
+      "max_joint_velocity_rad_s": 27.785875023650664,
+      "max_joint_acceleration_rad_s2": 1587.6876924953228,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.043584884576801555,
+      "root_peak_output_pair": [
+        168,
+        169
+      ],
+      "root_peak_source_pair": [
+        336,
+        338
+      ],
+      "max_root_turn_deg": 14.874211665800756,
+      "root_turn_peak_output_pair": [
+        170,
+        171
+      ],
+      "root_turn_peak_source_pair": [
+        340,
+        342
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 5.551115123125783e-17,
+      "position_residual_mean_m": 0.06084626032311471
+    },
+    {
+      "motion_id": "cmu:111_06",
+      "source_sha256": "372beeca6893f59be2c8cd292796a682bcb575c927f035f3e2454adb5eb4fc00",
+      "categories": [
+        "10_fall_and_get_up"
+      ],
+      "output_dirs": [
+        "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_111_06/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "91de18aa38e625509ed2fb961081a385560614a08930948c7df5a6fd55b82920",
+      "report_sha256": "0203d20598fbdb4adf1b429585b8b53934ccf9c81ac1abafc45f87a0404579de",
+      "frames": 762,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 26.39023452733202,
+      "peak_joint": "left_wrist_roll_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 27.635788972525994,
+      "max_joint_acceleration_rad_s2": 1598.0753931632585,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.025201658133987136,
+      "root_peak_output_pair": [
+        88,
+        89
+      ],
+      "root_peak_source_pair": [
+        176,
+        178
+      ],
+      "max_root_turn_deg": 6.992959039805924,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.06973067639021115
+    },
+    {
+      "motion_id": "cmu:91_42",
+      "source_sha256": "c30dc7b796e6b394d7a9896d5796911a5023866ae122db51264046a623c107a3",
+      "categories": [
+        "08_standing_long_jump"
+      ],
+      "output_dirs": [
+        "projects/08_standing_long_jump/outputs/unitree_g1/cmu_91_42/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "e81d6b960f0e06a1270229b51a267db5a85347c7b7b73b0ca18767ef80e2f589",
+      "report_sha256": "637325a4a7a190d76e44008c145d16bba1ae6f0d7a8648f1f892278471e9fef0",
+      "frames": 280,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 26.262042935348656,
+      "peak_joint": "right_ankle_pitch_joint",
+      "peak_output_pair": [
+        161,
+        162
+      ],
+      "peak_source_pair": [
+        322,
+        324
+      ],
+      "max_joint_velocity_rad_s": 27.501547051316386,
+      "max_joint_acceleration_rad_s2": 1635.7555444493078,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.04377573987694739,
+      "root_peak_output_pair": [
+        135,
+        136
+      ],
+      "root_peak_source_pair": [
+        270,
+        272
+      ],
+      "max_root_turn_deg": 8.311286761281176,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 2.220446049250313e-16,
+      "position_residual_mean_m": 0.07114146019645859
+    },
+    {
+      "motion_id": "cmu:127_23",
+      "source_sha256": "ed613f506b9bec156442b5da1e9fbbde10cedcbd115923b2a785f1e631522235",
+      "categories": [
+        "07_side_roll"
+      ],
+      "output_dirs": [
+        "projects/07_side_roll/outputs/unitree_g1/cmu_127_23/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "04571f4baba996886d476d199533d5e111a9bd52037c08ec312adb955eea6b37",
+      "report_sha256": "7d02dab8fe55adcff64a4608831554d10db8fb0872d3135620523b9bc5ddb173",
+      "frames": 175,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 26.00896605984577,
+      "peak_joint": "right_wrist_roll_joint",
+      "peak_output_pair": [
+        52,
+        53
+      ],
+      "peak_source_pair": [
+        104,
+        106
+      ],
+      "max_joint_velocity_rad_s": 27.236525567026007,
+      "max_joint_acceleration_rad_s2": 1252.4547734132414,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.058402146303689235,
+      "root_peak_output_pair": [
+        53,
+        54
+      ],
+      "root_peak_source_pair": [
+        106,
+        108
+      ],
+      "max_root_turn_deg": 11.358602210397246,
+      "root_turn_peak_output_pair": [
+        64,
+        65
+      ],
+      "root_turn_peak_source_pair": [
+        128,
+        130
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.050427804621780946
+    },
+    {
+      "motion_id": "cmu:91_54",
+      "source_sha256": "ff30de96ed72008425f37838d2110f189e0e3d6134e1e8b72b11f09107a70de5",
+      "categories": [
+        "04_flip_180"
+      ],
+      "output_dirs": [
+        "projects/04_flip_180/outputs/unitree_g1/cmu_91_54/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "a4c8f48d013e68fff4ac2d4687e12a1044ac7548fbf349f816ce6827662816fe",
+      "report_sha256": "6966754811deca7a52858bb14ddbe7b1ecc4ef1c690999af04b38c7ea28f2b7e",
+      "frames": 339,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 25.781380312532768,
+      "peak_joint": "left_knee_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 26.99819832975249,
+      "max_joint_acceleration_rad_s2": 1123.0938859794887,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.04535787288519642,
+      "root_peak_output_pair": [
+        220,
+        221
+      ],
+      "root_peak_source_pair": [
+        440,
+        442
+      ],
+      "max_root_turn_deg": 9.895845600470148,
+      "root_turn_peak_output_pair": [
+        221,
+        222
+      ],
+      "root_turn_peak_source_pair": [
+        442,
+        444
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.07563320885525641
+    },
+    {
+      "motion_id": "cmu:91_55",
+      "source_sha256": "2b35098d47a8684eb98e57bb38411d2c00f9b26bb4bbe3884d37acac1e6fd368",
+      "categories": [
+        "04_flip_180"
+      ],
+      "output_dirs": [
+        "projects/04_flip_180/outputs/unitree_g1/cmu_91_55/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "ce480337d03a7d9f2fd308d1ba6787c52e811a85f7c7429909a300b34ed17cef",
+      "report_sha256": "47fb6df2d1c607492e3b258de353fe50bf94847bfc98ad8edc89e55ea2d1e799",
+      "frames": 234,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 25.52824366216473,
+      "peak_joint": "left_knee_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 26.733114249368974,
+      "max_joint_acceleration_rad_s2": 1304.84234173329,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.045388553767978825,
+      "root_peak_output_pair": [
+        131,
+        132
+      ],
+      "root_peak_source_pair": [
+        262,
+        264
+      ],
+      "max_root_turn_deg": 9.309977248050167,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 9.992007221626409e-16,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.07494332725022608
+    },
+    {
+      "motion_id": "cmu:105_55",
+      "source_sha256": "9369bba966a44fec74c1014650b740e13048e5abe9e738c0a4b37f999682cf0f",
+      "categories": [
+        "04_flip_180"
+      ],
+      "output_dirs": [
+        "projects/04_flip_180/outputs/unitree_g1/cmu_105_55/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "639b686d01d1b569c77a1cab782d6738a4fa4fd29dcb64bafd6bbb4b72aee130",
+      "report_sha256": "0bf42fb338d222e9019fe5be3b485bbc4870edbb9b31b61d4c20860670303a18",
+      "frames": 234,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 25.024914899170632,
+      "peak_joint": "left_ankle_pitch_joint",
+      "peak_output_pair": [
+        162,
+        163
+      ],
+      "peak_source_pair": [
+        324,
+        326
+      ],
+      "max_joint_velocity_rad_s": 26.20602960131483,
+      "max_joint_acceleration_rad_s2": 1320.1827281032115,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.04823784628315976,
+      "root_peak_output_pair": [
+        131,
+        132
+      ],
+      "root_peak_source_pair": [
+        262,
+        264
+      ],
+      "max_root_turn_deg": 8.71666410681835,
+      "root_turn_peak_output_pair": [
+        123,
+        124
+      ],
+      "root_turn_peak_source_pair": [
+        246,
+        248
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.07581808736221168
+    },
+    {
+      "motion_id": "cmu:105_59",
+      "source_sha256": "b85c51c2ec73a45cef79ae8c2de5746c58492a5681edb34d33778eca92c77b46",
+      "categories": [
+        "03_flip_360"
+      ],
+      "output_dirs": [
+        "projects/03_flip_360/outputs/unitree_g1/cmu_105_59/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "ac4d05643a8f457e853d3a4d353b6a38adb3c21af3c456cd0f13c5e77bf7c735",
+      "report_sha256": "24bf91b8b817b1122f9458cd6d5bf1970ae506ce0423bbd380ccb537a05b0960",
+      "frames": 156,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 24.571759502494082,
+      "peak_joint": "left_knee_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 25.731486379603535,
+      "max_joint_acceleration_rad_s2": 1182.294232629833,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.03691008358416973,
+      "root_peak_output_pair": [
+        46,
+        47
+      ],
+      "root_peak_source_pair": [
+        92,
+        94
+      ],
+      "max_root_turn_deg": 15.102730971279076,
+      "root_turn_peak_output_pair": [
+        48,
+        49
+      ],
+      "root_turn_peak_source_pair": [
+        96,
+        98
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.07294518482230913
+    },
+    {
+      "motion_id": "cmu:83_62",
+      "source_sha256": "82b9fcbc50a9b32b21a18e897b3b2c41b362cafbae22cb8520f5fe1dd9f0601f",
+      "categories": [
+        "03_flip_360"
+      ],
+      "output_dirs": [
+        "projects/03_flip_360/outputs/unitree_g1/cmu_83_62/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "80bd33f21a56325c2a1e7ec051adccbccf61a5ca9cb5a5bcf43d634792113feb",
+      "report_sha256": "c839551468e48637e55864688a3f0cf2e9f9338ebc8353ad9d265d06b1c29dc0",
+      "frames": 237,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 24.3103349385995,
+      "peak_joint": "right_ankle_pitch_joint",
+      "peak_output_pair": [
+        140,
+        141
+      ],
+      "peak_source_pair": [
+        280,
+        282
+      ],
+      "max_joint_velocity_rad_s": 25.45772321647058,
+      "max_joint_acceleration_rad_s2": 1389.606352723013,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.0414753109632893,
+      "root_peak_output_pair": [
+        103,
+        104
+      ],
+      "root_peak_source_pair": [
+        206,
+        208
+      ],
+      "max_root_turn_deg": 13.578980465030504,
+      "root_turn_peak_output_pair": [
+        106,
+        107
+      ],
+      "root_turn_peak_source_pair": [
+        212,
+        214
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 9.992007221626409e-16,
+      "max_limit_violation_rad": 5.551115123125783e-17,
+      "position_residual_mean_m": 0.06180718268052798
+    },
+    {
+      "motion_id": "cmu:140_01",
+      "source_sha256": "931d8ea94b16ae190f4c2fce8f7d31ee85e5116d656515d957503bba28eb9338",
+      "categories": [
+        "10_fall_and_get_up"
+      ],
+      "output_dirs": [
+        "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_140_01/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "0308bddd685c6f084e758bf5b4b7df728d00b0cbce64a0fdaa9c92b0ab51559a",
+      "report_sha256": "af735843188b8725651120cdd76092bdf1a89acad9d3cb855ab28179d82ba252",
+      "frames": 415,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 24.20210307769476,
+      "peak_joint": "left_hip_roll_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 25.344383076769592,
+      "max_joint_acceleration_rad_s2": 865.690225125636,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.01187330110288582,
+      "root_peak_output_pair": [
+        213,
+        214
+      ],
+      "root_peak_source_pair": [
+        426,
+        428
+      ],
+      "max_root_turn_deg": 17.189702327453578,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 5.551115123125783e-17,
+      "position_residual_mean_m": 0.05235435328330551
+    },
+    {
+      "motion_id": "cmu:105_53",
+      "source_sha256": "3f6f34a525bc225ca26a10032c934f3e45e4d350ba01df52e4345e28c9fe75c9",
+      "categories": [
+        "04_flip_180"
+      ],
+      "output_dirs": [
+        "projects/04_flip_180/outputs/unitree_g1/cmu_105_53/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "816c29850757ed06ce16f8d5e2a11dc75e7d1a33013ada3258f392fffb3d82c2",
+      "report_sha256": "294ec462db92e0f5e70651cbbb6b64b6d222f05a38b8d3fdf2894c103fe3b941",
+      "frames": 278,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 23.727441801539072,
+      "peak_joint": "right_knee_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 24.847318950731506,
+      "max_joint_acceleration_rad_s2": 1037.4402034006669,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.03326111028838526,
+      "root_peak_output_pair": [
+        166,
+        167
+      ],
+      "root_peak_source_pair": [
+        332,
+        334
+      ],
+      "max_root_turn_deg": 10.984722108983364,
+      "root_turn_peak_output_pair": [
+        169,
+        170
+      ],
+      "root_turn_peak_source_pair": [
+        338,
+        340
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.07322372800888463
+    },
+    {
+      "motion_id": "cmu:91_59",
+      "source_sha256": "33a5013ae6cea1b48a3dfd873b5d47cb402e5e88bcda40c0daa3ad00bfdd9604",
+      "categories": [
+        "03_flip_360"
+      ],
+      "output_dirs": [
+        "projects/03_flip_360/outputs/unitree_g1/cmu_91_59/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "daf9112440a043e571b5e064cb20c80745b1dbc2e4003c3f08c3ebf493aa9aab",
+      "report_sha256": "a0743008cec0d5639b969c7b932166ee8dec14d980415489a2d81172a8e58c59",
+      "frames": 156,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 23.573022435553707,
+      "peak_joint": "left_knee_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 24.6856113688143,
+      "max_joint_acceleration_rad_s2": 1273.5083905615152,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.03458198928330454,
+      "root_peak_output_pair": [
+        46,
+        47
+      ],
+      "root_peak_source_pair": [
+        92,
+        94
+      ],
+      "max_root_turn_deg": 14.919571333355783,
+      "root_turn_peak_output_pair": [
+        48,
+        49
+      ],
+      "root_turn_peak_source_pair": [
+        96,
+        98
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 9.992007221626409e-16,
+      "max_limit_violation_rad": 2.841859603197605e-08,
+      "position_residual_mean_m": 0.07233753247941467
+    },
+    {
+      "motion_id": "cmu:83_61",
+      "source_sha256": "68d13ff50abb38e4e7ca0d6745706c4448f87f82831f247ca70dbfb3d0591147",
+      "categories": [
+        "03_flip_360"
+      ],
+      "output_dirs": [
+        "projects/03_flip_360/outputs/unitree_g1/cmu_83_61/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "8ccdce4f23f2dd1faaa15466491ad96bcad29dd824bd0733d267a3e685306a70",
+      "report_sha256": "79ea178a7b568771deebdaaf674a5c22e060b3b417a33d6144840f8913b59a33",
+      "frames": 252,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 23.48511377639709,
+      "peak_joint": "right_ankle_pitch_joint",
+      "peak_output_pair": [
+        138,
+        139
+      ],
+      "peak_source_pair": [
+        276,
+        278
+      ],
+      "max_joint_velocity_rad_s": 24.593553636215947,
+      "max_joint_acceleration_rad_s2": 912.3342127769683,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.03613962153221093,
+      "root_peak_output_pair": [
+        107,
+        108
+      ],
+      "root_peak_source_pair": [
+        214,
+        216
+      ],
+      "max_root_turn_deg": 14.179661245532234,
+      "root_turn_peak_output_pair": [
+        109,
+        110
+      ],
+      "root_turn_peak_source_pair": [
+        218,
+        220
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 8.881784197001252e-16,
+      "max_limit_violation_rad": 0.0,
+      "position_residual_mean_m": 0.059418198622469255
+    },
+    {
+      "motion_id": "cmu:83_47",
+      "source_sha256": "97a5443387b2a10151dcfac6a45e76412fb7df12889a1304b7bbe7c2977a0c65",
+      "categories": [
+        "08_standing_long_jump"
+      ],
+      "output_dirs": [
+        "projects/08_standing_long_jump/outputs/unitree_g1/cmu_83_47/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "6a4f5ef23f768de7e27e3f6a079f2172c0187565ffee6a259785281157e67710",
+      "report_sha256": "1e1f2926ca41056e5eea0f4eb4d0c2f3e65dbe21c41eb3f808893232a2589015",
+      "frames": 311,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 23.321296404239728,
+      "peak_joint": "right_ankle_pitch_joint",
+      "peak_output_pair": [
+        179,
+        180
+      ],
+      "peak_source_pair": [
+        358,
+        360
+      ],
+      "max_joint_velocity_rad_s": 24.42200448524995,
+      "max_joint_acceleration_rad_s2": 1311.539720183199,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.052366135949267895,
+      "root_peak_output_pair": [
+        145,
+        146
+      ],
+      "root_peak_source_pair": [
+        290,
+        292
+      ],
+      "max_root_turn_deg": 3.171086817942348,
+      "root_turn_peak_output_pair": [
+        153,
+        154
+      ],
+      "root_turn_peak_source_pair": [
+        306,
+        308
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 9.992007221626409e-16,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.056803350919589435
+    },
+    {
+      "motion_id": "cmu:140_09",
+      "source_sha256": "03aebb491946277f5f7c921d95afa2067744d9debf2a1e7022534c3dbe6080eb",
+      "categories": [
+        "10_fall_and_get_up"
+      ],
+      "output_dirs": [
+        "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_140_09/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "e9edcbf0eaab02511effc6301551f2dbc3feaf35ea1bed2e2a2be862ebbea5c6",
+      "report_sha256": "a7adcf867dfc38120b9c285eafec779a6288e3be24819f9eaa1c7cff19e90436",
+      "frames": 408,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 22.34386522419172,
+      "peak_joint": "left_elbow_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 23.39844094704039,
+      "max_joint_acceleration_rad_s2": 1354.5502212178021,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.011518160277108499,
+      "root_peak_output_pair": [
+        203,
+        204
+      ],
+      "root_peak_source_pair": [
+        406,
+        408
+      ],
+      "max_root_turn_deg": 8.129307463882807,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.2212453270876722e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.051423949598055047
+    },
+    {
+      "motion_id": "cmu:13_13",
+      "source_sha256": "e6540d290b2bd2e1a23a961ed0761ee81ad141fc375095cdf35fc07d24c6f5ff",
+      "categories": [
+        "08_standing_long_jump"
+      ],
+      "output_dirs": [
+        "projects/08_standing_long_jump/outputs/unitree_g1/cmu_13_13/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "5ddc7708c672aac7c0df3e53da63482fff224eed1aaac781a2fce863a66f1978",
+      "report_sha256": "123789e7b8115823ba8ddf0ceea954adcf85fc131eddb1ed1dba51ab38f92405",
+      "frames": 220,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 22.279168042672147,
+      "peak_joint": "left_ankle_pitch_joint",
+      "peak_output_pair": [
+        133,
+        134
+      ],
+      "peak_source_pair": [
+        266,
+        268
+      ],
+      "max_joint_velocity_rad_s": 23.330690216983854,
+      "max_joint_acceleration_rad_s2": 1753.6667103774362,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.04660123346857511,
+      "root_peak_output_pair": [
+        99,
+        100
+      ],
+      "root_peak_source_pair": [
+        198,
+        200
+      ],
+      "max_root_turn_deg": 5.02616958591365,
+      "root_turn_peak_output_pair": [
+        99,
+        100
+      ],
+      "root_turn_peak_source_pair": [
+        198,
+        200
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 0.0,
+      "position_residual_mean_m": 0.05529873724211732
+    },
+    {
+      "motion_id": "cmu:90_34",
+      "source_sha256": "77bbd7110afa543fbe7f3478c1f3eb240bf7bdf7aeb81fdf600f0fec8fd88e3a",
+      "categories": [
+        "07_side_roll"
+      ],
+      "output_dirs": [
+        "projects/07_side_roll/outputs/unitree_g1/cmu_90_34/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "1cb72956d3a7d3ae9b64b3761abe2cc6fc09d7f6ee5b28bd040482ab98466a8d",
+      "report_sha256": "3ddbeeb23a2692bdddc663297c1ac4b0d625a292049f955683f63d4de3386b81",
+      "frames": 420,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 22.202995061216814,
+      "peak_joint": "right_wrist_yaw_joint",
+      "peak_output_pair": [
+        199,
+        200
+      ],
+      "peak_source_pair": [
+        398,
+        400
+      ],
+      "max_joint_velocity_rad_s": 23.250922057336485,
+      "max_joint_acceleration_rad_s2": 1453.2307675632464,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.0416274660084418,
+      "root_peak_output_pair": [
+        194,
+        195
+      ],
+      "root_peak_source_pair": [
+        388,
+        390
+      ],
+      "max_root_turn_deg": 8.103019267961221,
+      "root_turn_peak_output_pair": [
+        207,
+        208
+      ],
+      "root_turn_peak_source_pair": [
+        414,
+        416
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 9.992007221626409e-16,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.05666712127337441
+    },
+    {
+      "motion_id": "cmu:105_54",
+      "source_sha256": "fc4ddb712a2192b8e11b008a1d6e3a8321fd5f070cd31961f8f2aaeb1d3e18f0",
+      "categories": [
+        "04_flip_180"
+      ],
+      "output_dirs": [
+        "projects/04_flip_180/outputs/unitree_g1/cmu_105_54/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "3d03df9a6171834f2adf0ca477ed2124da25427164ea35c67643ed2dbca5fa91",
+      "report_sha256": "a86a6f9eca8e8e906093f99691814ecc50ae9c47d8b2c64ae9674fdc96f6edcb",
+      "frames": 339,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 22.120863708796914,
+      "peak_joint": "right_ankle_pitch_joint",
+      "peak_output_pair": [
+        249,
+        250
+      ],
+      "peak_source_pair": [
+        498,
+        500
+      ],
+      "max_joint_velocity_rad_s": 23.164914306205898,
+      "max_joint_acceleration_rad_s2": 1018.9713951793799,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.046557026114046,
+      "root_peak_output_pair": [
+        220,
+        221
+      ],
+      "root_peak_source_pair": [
+        440,
+        442
+      ],
+      "max_root_turn_deg": 11.298523764177176,
+      "root_turn_peak_output_pair": [
+        221,
+        222
+      ],
+      "root_turn_peak_source_pair": [
+        442,
+        444
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.0765440396233386
+    },
+    {
+      "motion_id": "cmu:83_50",
+      "source_sha256": "571f75e179aa35d3a687c12f4cb58909ddfdd734aa9e7fe46f78cf7bbea98091",
+      "categories": [
+        "08_standing_long_jump"
+      ],
+      "output_dirs": [
+        "projects/08_standing_long_jump/outputs/unitree_g1/cmu_83_50/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "08a1b0d8a97128ebb361debd4ed23859b0a8470502f1eaa0e5c8c6f9dc616cb1",
+      "report_sha256": "13d360bed02548e550daa87226e1a3db8c9659c0aee67c6ba116786136c6d5d9",
+      "frames": 264,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 21.413747056736796,
+      "peak_joint": "right_ankle_pitch_joint",
+      "peak_output_pair": [
+        174,
+        175
+      ],
+      "peak_source_pair": [
+        348,
+        350
+      ],
+      "max_joint_velocity_rad_s": 22.424423479758204,
+      "max_joint_acceleration_rad_s2": 1048.5116278215912,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.04902348073153456,
+      "root_peak_output_pair": [
+        145,
+        146
+      ],
+      "root_peak_source_pair": [
+        290,
+        292
+      ],
+      "max_root_turn_deg": 3.9220530108116987,
+      "root_turn_peak_output_pair": [
+        148,
+        149
+      ],
+      "root_turn_peak_source_pair": [
+        296,
+        298
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.0573488313366074
+    },
+    {
+      "motion_id": "cmu:141_04",
+      "source_sha256": "d946ed402b881be413d26c2430df045cfd1b34f8174c9b11746584335fb068d1",
+      "categories": [
+        "08_standing_long_jump"
+      ],
+      "output_dirs": [
+        "projects/08_standing_long_jump/outputs/unitree_g1/cmu_141_04/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "a5c7756432ff0bfebea71426e5855acb66be85d3d7defc845299fc7a068f9b5f",
+      "report_sha256": "6c7488e729f4dead88e9f9f030f49cd64a526592310a372193b800e6987cbe22",
+      "frames": 274,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 20.838706718026536,
+      "peak_joint": "right_shoulder_pitch_joint",
+      "peak_output_pair": [
+        189,
+        190
+      ],
+      "peak_source_pair": [
+        378,
+        380
+      ],
+      "max_joint_velocity_rad_s": 21.822242645221554,
+      "max_joint_acceleration_rad_s2": 908.3033135711806,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.06806407575306163,
+      "root_peak_output_pair": [
+        195,
+        196
+      ],
+      "root_peak_source_pair": [
+        390,
+        392
+      ],
+      "max_root_turn_deg": 5.512253688401677,
+      "root_turn_peak_output_pair": [
+        194,
+        195
+      ],
+      "root_turn_peak_source_pair": [
+        388,
+        390
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 0.0,
+      "position_residual_mean_m": 0.051306203953031065
+    },
+    {
+      "motion_id": "cmu:13_19",
+      "source_sha256": "29fb02e5bc79fa23287363c19483e60429d2b9aae5092388c82e41007f75122d",
+      "categories": [
+        "08_standing_long_jump"
+      ],
+      "output_dirs": [
+        "projects/08_standing_long_jump/outputs/unitree_g1/cmu_13_19/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "c5dd9fc1701dec916c3f1cbaa1c5cbba13a6f4984e661910d65693f11454de71",
+      "report_sha256": "1241757849a5554381d3a0e0074b877bf6d4e70a237eb14834277a9931e5e859",
+      "frames": 213,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 20.43347504384573,
+      "peak_joint": "left_ankle_pitch_joint",
+      "peak_output_pair": [
+        155,
+        156
+      ],
+      "peak_source_pair": [
+        310,
+        312
+      ],
+      "max_joint_velocity_rad_s": 21.397885028352114,
+      "max_joint_acceleration_rad_s2": 1382.003957109462,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.04143935248996916,
+      "root_peak_output_pair": [
+        126,
+        127
+      ],
+      "root_peak_source_pair": [
+        252,
+        254
+      ],
+      "max_root_turn_deg": 4.32400592628588,
+      "root_turn_peak_output_pair": [
+        125,
+        126
+      ],
+      "root_turn_peak_source_pair": [
+        250,
+        252
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 0.0,
+      "position_residual_mean_m": 0.0551366017408917
+    },
+    {
+      "motion_id": "cmu:83_56",
+      "source_sha256": "12b3472e6a9757f399e2e4bff5fb8aa6a6e995219cee72f9e493f9996e715a85",
+      "categories": [
+        "04_flip_180"
+      ],
+      "output_dirs": [
+        "projects/04_flip_180/outputs/unitree_g1/cmu_83_56/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "06b43a9bc68c8f3f3a5a36e9e3d3ca0c34b19b0e267f78bb99af5743a5658d97",
+      "report_sha256": "a10f24ed5f3c3e2e2d78ad7dcb4851dcbe111cd288c485d19d2a6f8cde30847b",
+      "frames": 251,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 20.125177127136745,
+      "peak_joint": "left_ankle_pitch_joint",
+      "peak_output_pair": [
+        164,
+        165
+      ],
+      "peak_source_pair": [
+        328,
+        330
+      ],
+      "max_joint_velocity_rad_s": 21.075036204935454,
+      "max_joint_acceleration_rad_s2": 1210.3538937141902,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.03740958757448146,
+      "root_peak_output_pair": [
+        130,
+        131
+      ],
+      "root_peak_source_pair": [
+        260,
+        262
+      ],
+      "max_root_turn_deg": 8.894233094569508,
+      "root_turn_peak_output_pair": [
+        134,
+        135
+      ],
+      "root_turn_peak_source_pair": [
+        268,
+        270
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 9.992007221626409e-16,
+      "max_limit_violation_rad": 0.0,
+      "position_residual_mean_m": 0.06035837001331348
+    },
+    {
+      "motion_id": "cmu:13_11",
+      "source_sha256": "ab6e9705a122511f19f152ee7e2dd456dceea9e4edaf29989714c0caa304d71a",
+      "categories": [
+        "08_standing_long_jump"
+      ],
+      "output_dirs": [
+        "projects/08_standing_long_jump/outputs/unitree_g1/cmu_13_11/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "c1437b4f5fb4c46074ed780f889a6b0bdfb4c14d5385a70ac4ac2c25e68749c6",
+      "report_sha256": "b65e097a14aa19f8a28761702d63bed08b474d8765f01720e35aa722eec71fa7",
+      "frames": 208,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 20.057781212956606,
+      "peak_joint": "left_ankle_pitch_joint",
+      "peak_output_pair": [
+        144,
+        145
+      ],
+      "peak_source_pair": [
+        288,
+        290
+      ],
+      "max_joint_velocity_rad_s": 21.004459368645357,
+      "max_joint_acceleration_rad_s2": 1132.2497166622968,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.03812429391087969,
+      "root_peak_output_pair": [
+        117,
+        118
+      ],
+      "root_peak_source_pair": [
+        234,
+        236
+      ],
+      "max_root_turn_deg": 3.19466914415204,
+      "root_turn_peak_output_pair": [
+        147,
+        148
+      ],
+      "root_turn_peak_source_pair": [
+        294,
+        296
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 0.0,
+      "position_residual_mean_m": 0.05496363754922609
+    },
+    {
+      "motion_id": "cmu:127_28",
+      "source_sha256": "aa77a61dd5ec6a4e50b21432d716aea20f8aabc251bac023126c346cc2a92658",
+      "categories": [
+        "09_running_jump"
+      ],
+      "output_dirs": [
+        "projects/09_running_jump/outputs/unitree_g1/cmu_127_28/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "6a9b9c894d5d03d442dee70699223a1784683e3f11cd0f83cb9168cd3a68c104",
+      "report_sha256": "f4e57b3b335b5f0eb156d45c0210bfaa64c774cb0ab0bdf283f5dbc422377b7a",
+      "frames": 109,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 19.825085719320164,
+      "peak_joint": "right_ankle_pitch_joint",
+      "peak_output_pair": [
+        105,
+        106
+      ],
+      "peak_source_pair": [
+        210,
+        212
+      ],
+      "max_joint_velocity_rad_s": 20.760781217534788,
+      "max_joint_acceleration_rad_s2": 908.9711542363331,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.055123340630748946,
+      "root_peak_output_pair": [
+        106,
+        107
+      ],
+      "root_peak_source_pair": [
+        212,
+        214
+      ],
+      "max_root_turn_deg": 6.904314612443831,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 8.881784197001252e-16,
+      "max_limit_violation_rad": 5.551115123125783e-17,
+      "position_residual_mean_m": 0.053775863248697924
+    },
+    {
+      "motion_id": "cmu:83_43",
+      "source_sha256": "f143a24becd5e9e74958839732aaffbe8115b42f0fc2f91db9e3ba45f1780f9b",
+      "categories": [
+        "08_standing_long_jump"
+      ],
+      "output_dirs": [
+        "projects/08_standing_long_jump/outputs/unitree_g1/cmu_83_43/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "37b423564be4ef0e3974b96b0d60c050d66f3ba7753a89f373fd01e579faf9d3",
+      "report_sha256": "edf808b7e63f89cec2b0dd13a84d3e6f22d85ce90f651e8bc1b5aacfb09466db",
+      "frames": 299,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 19.696095086294854,
+      "peak_joint": "right_ankle_pitch_joint",
+      "peak_output_pair": [
+        195,
+        196
+      ],
+      "peak_source_pair": [
+        390,
+        392
+      ],
+      "max_joint_velocity_rad_s": 20.625702542503387,
+      "max_joint_acceleration_rad_s2": 894.6706180151641,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.04916181359615521,
+      "root_peak_output_pair": [
+        165,
+        166
+      ],
+      "root_peak_source_pair": [
+        330,
+        332
+      ],
+      "max_root_turn_deg": 2.7749108109009413,
+      "root_turn_peak_output_pair": [
+        159,
+        160
+      ],
+      "root_turn_peak_source_pair": [
+        318,
+        320
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 8.881784197001252e-16,
+      "max_limit_violation_rad": 5.551115123125783e-17,
+      "position_residual_mean_m": 0.05896746812129816
+    },
+    {
+      "motion_id": "cmu:83_42",
+      "source_sha256": "9d5afa7c90c5e2b9bb32918887d0c9489cce1307691559e07659665925a06a45",
+      "categories": [
+        "08_standing_long_jump"
+      ],
+      "output_dirs": [
+        "projects/08_standing_long_jump/outputs/unitree_g1/cmu_83_42/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "be51b324b5f1be1402279318fd0b05aed52778644f618d246b3bb0c8fca32460",
+      "report_sha256": "a08d5121d5867d0720b00fb3f68dbb0c541e675dd94b5573a045e57238e151db",
+      "frames": 270,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 19.010383462158217,
+      "peak_joint": "left_ankle_pitch_joint",
+      "peak_output_pair": [
+        184,
+        185
+      ],
+      "peak_source_pair": [
+        368,
+        370
+      ],
+      "max_joint_velocity_rad_s": 19.907627008880453,
+      "max_joint_acceleration_rad_s2": 1145.4546740745452,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.037429623769276735,
+      "root_peak_output_pair": [
+        158,
+        159
+      ],
+      "root_peak_source_pair": [
+        316,
+        318
+      ],
+      "max_root_turn_deg": 10.831342514963657,
+      "root_turn_peak_output_pair": [
+        136,
+        137
+      ],
+      "root_turn_peak_source_pair": [
+        272,
+        274
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 0.0,
+      "position_residual_mean_m": 0.06065013301528693
+    },
+    {
+      "motion_id": "cmu:128_09",
+      "source_sha256": "67b133a946ab89ecb56c86a02ffb487c7b2e79b8a56de12eeda9381e679c620b",
+      "categories": [
+        "07_side_roll"
+      ],
+      "output_dirs": [
+        "projects/07_side_roll/outputs/unitree_g1/cmu_128_09/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "df2b0ef3061eda5ea54e45903a15fe0bd75ca6bfc4d2011fb39d8f3182fdfe13",
+      "report_sha256": "a921a94101996d436e2ab5ac159c8a03b71b66b5065bc8e12370438d1f659af3",
+      "frames": 86,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 18.603984063583994,
+      "peak_joint": "right_ankle_roll_joint",
+      "peak_output_pair": [
+        35,
+        36
+      ],
+      "peak_source_pair": [
+        70,
+        72
+      ],
+      "max_joint_velocity_rad_s": 19.482046553885755,
+      "max_joint_acceleration_rad_s2": 1454.7966891106273,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.057237164749162774,
+      "root_peak_output_pair": [
+        36,
+        37
+      ],
+      "root_peak_source_pair": [
+        72,
+        74
+      ],
+      "max_root_turn_deg": 8.922236054551814,
+      "root_turn_peak_output_pair": [
+        75,
+        76
+      ],
+      "root_turn_peak_source_pair": [
+        150,
+        152
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 8.881784197001252e-16,
+      "max_limit_violation_rad": 5.551115123125783e-17,
+      "position_residual_mean_m": 0.06065724424460873
+    },
+    {
+      "motion_id": "cmu:114_11",
+      "source_sha256": "d29874df528d25b18e178ac10e580f0d5931b2cfeeaa66fe1b52559086661e7d",
+      "categories": [
+        "10_fall_and_get_up"
+      ],
+      "output_dirs": [
+        "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_114_11/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "987f9d9c24017c1da20f00b5fe101413425b7273f18162529557be4e9f92357a",
+      "report_sha256": "e679af49bdccec9e397ccedf963b53b1a48444cea4f82569b4d05574fc11c173",
+      "frames": 1741,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 18.171349315181704,
+      "peak_joint": "right_shoulder_pitch_joint",
+      "peak_output_pair": [
+        688,
+        689
+      ],
+      "peak_source_pair": [
+        1376,
+        1378
+      ],
+      "max_joint_velocity_rad_s": 19.028992504797333,
+      "max_joint_acceleration_rad_s2": 1209.6031168029244,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.0238677289792802,
+      "root_peak_output_pair": [
+        942,
+        943
+      ],
+      "root_peak_source_pair": [
+        1884,
+        1886
+      ],
+      "max_root_turn_deg": 3.5225227565477266,
+      "root_turn_peak_output_pair": [
+        232,
+        233
+      ],
+      "root_turn_peak_source_pair": [
+        464,
+        466
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.056505967995931064
+    },
+    {
+      "motion_id": "cmu:01_01",
+      "source_sha256": "da1103f238b686088f85197a3d46f323cf5590aa8cb46d3f1d8f89f7d057072b",
+      "categories": [
+        "08_standing_long_jump"
+      ],
+      "output_dirs": [
+        "projects/08_standing_long_jump/outputs/unitree_g1/cmu_01_01/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "453d38965f37329f56d8b00047c32aa276a8be969f3d4d22ccbb4e57bd7788dd",
+      "report_sha256": "a0cd94ae01e21bf170b473abd0bd406934a086cd49eb3c19f0bcc09a710f87ca",
+      "frames": 1376,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 17.880486397714378,
+      "peak_joint": "right_ankle_pitch_joint",
+      "peak_output_pair": [
+        1240,
+        1241
+      ],
+      "peak_source_pair": [
+        2480,
+        2482
+      ],
+      "max_joint_velocity_rad_s": 18.724401569891633,
+      "max_joint_acceleration_rad_s2": 1442.126413433786,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.038197400824536806,
+      "root_peak_output_pair": [
+        1214,
+        1215
+      ],
+      "root_peak_source_pair": [
+        2428,
+        2430
+      ],
+      "max_root_turn_deg": 4.575543896340028,
+      "root_turn_peak_output_pair": [
+        637,
+        638
+      ],
+      "root_turn_peak_source_pair": [
+        1274,
+        1276
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.059623635676693605
+    },
+    {
+      "motion_id": "cmu:90_13",
+      "source_sha256": "a085353fcf5900e05920304b094dda36cfc7d40336fb0c22dcbd58da7bd3c5ee",
+      "categories": [
+        "01_run_up_backflip",
+        "02_standing_backflip",
+        "10_fall_and_get_up"
+      ],
+      "output_dirs": [
+        "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_13/run_20261212_projects_v1",
+        "projects/02_standing_backflip/outputs/unitree_g1/cmu_90_13/run_20261212_projects_v1",
+        "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_90_13/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "86ec9162748059207e4d0207425ecf05437930dc02342bf0b05e7a6a4b8b208d",
+      "report_sha256": "3e394c959bab91e8777f1eac7498cb433153c3912b9255e9ff9edfae29914c7d",
+      "frames": 465,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 17.710041584621827,
+      "peak_joint": "right_shoulder_pitch_joint",
+      "peak_output_pair": [
+        267,
+        268
+      ],
+      "peak_source_pair": [
+        534,
+        536
+      ],
+      "max_joint_velocity_rad_s": 18.545912179005956,
+      "max_joint_acceleration_rad_s2": 513.908893106361,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.06759384719305185,
+      "root_peak_output_pair": [
+        297,
+        298
+      ],
+      "root_peak_source_pair": [
+        594,
+        596
+      ],
+      "max_root_turn_deg": 12.877995164644302,
+      "root_turn_peak_output_pair": [
+        276,
+        277
+      ],
+      "root_turn_peak_source_pair": [
+        552,
+        554
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 5.551115123125783e-17,
+      "position_residual_mean_m": 0.06025063406799266
+    },
+    {
+      "motion_id": "cmu:127_26",
+      "source_sha256": "2cb36a1069ea6b258cdd52320f4e33c40636f40355702a4fb0f43f830523bc30",
+      "categories": [
+        "09_running_jump"
+      ],
+      "output_dirs": [
+        "projects/09_running_jump/outputs/unitree_g1/cmu_127_26/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "672f81b49abbc401c98ec368043455b77fd989adb13f1c7de0d69232d53fc43d",
+      "report_sha256": "664c96f3770e7e130285868398b5f0b8882a93ecc614d26168116b1119bbf5d7",
+      "frames": 123,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 17.4188598802932,
+      "peak_joint": "left_hip_pitch_joint",
+      "peak_output_pair": [
+        25,
+        26
+      ],
+      "peak_source_pair": [
+        50,
+        52
+      ],
+      "max_joint_velocity_rad_s": 18.240987411279704,
+      "max_joint_acceleration_rad_s2": 978.1801545903645,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.0540059925790903,
+      "root_peak_output_pair": [
+        15,
+        16
+      ],
+      "root_peak_source_pair": [
+        30,
+        32
+      ],
+      "max_root_turn_deg": 8.173519421082682,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 0.0,
+      "position_residual_mean_m": 0.052627478868490264
+    },
+    {
+      "motion_id": "cmu:90_01",
+      "source_sha256": "368cd4f5d028ba5d303aeb3d424178cf0cd61a032dc68dae6a68056092f50658",
+      "categories": [
+        "01_run_up_backflip",
+        "02_standing_backflip"
+      ],
+      "output_dirs": [
+        "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_01/run_20261212_projects_v1",
+        "projects/02_standing_backflip/outputs/unitree_g1/cmu_90_01/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "ffb46891b258fe91e35d7f3457a5ad034cad3b8a8ed740727de53d628da71fd8",
+      "report_sha256": "c28da878dfa94c9f1ec298febf2fe4d3eb3462b570ddf5e0573b5c661cd15643",
+      "frames": 395,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 16.95627391239662,
+      "peak_joint": "left_hip_roll_joint",
+      "peak_output_pair": [
+        194,
+        195
+      ],
+      "peak_source_pair": [
+        388,
+        390
+      ],
+      "max_joint_velocity_rad_s": 17.75656851848056,
+      "max_joint_acceleration_rad_s2": 1062.0087689925526,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.02760787061209112,
+      "root_peak_output_pair": [
+        260,
+        261
+      ],
+      "root_peak_source_pair": [
+        520,
+        522
+      ],
+      "max_root_turn_deg": 6.827914329348642,
+      "root_turn_peak_output_pair": [
+        194,
+        195
+      ],
+      "root_turn_peak_source_pair": [
+        388,
+        390
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 2.220446049250313e-16,
+      "position_residual_mean_m": 0.06054216735176497
+    },
+    {
+      "motion_id": "cmu:13_32",
+      "source_sha256": "cdff705e762c4230004fde140623a32dd505655d770c7ddc9b19faf35d5aaf4b",
+      "categories": [
+        "08_standing_long_jump"
+      ],
+      "output_dirs": [
+        "projects/08_standing_long_jump/outputs/unitree_g1/cmu_13_32/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "6792885cf2e75a233ba31264b8dc69cd3e8ebd03a581275ca2bbd02ab1e4d0e8",
+      "report_sha256": "45815ea7af98b00df4aba898bfab3fc0607a8d151bf1ef2f7a1ef2cd07e9c3da",
+      "frames": 168,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 16.923364065096845,
+      "peak_joint": "left_ankle_pitch_joint",
+      "peak_output_pair": [
+        114,
+        115
+      ],
+      "peak_source_pair": [
+        228,
+        230
+      ],
+      "max_joint_velocity_rad_s": 17.722105406977743,
+      "max_joint_acceleration_rad_s2": 1064.6317245810812,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.03854255625787021,
+      "root_peak_output_pair": [
+        85,
+        86
+      ],
+      "root_peak_source_pair": [
+        170,
+        172
+      ],
+      "max_root_turn_deg": 2.591031608790415,
+      "root_turn_peak_output_pair": [
+        88,
+        89
+      ],
+      "root_turn_peak_source_pair": [
+        176,
+        178
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 0.0,
+      "position_residual_mean_m": 0.05508960652263943
+    },
+    {
+      "motion_id": "cmu:127_25",
+      "source_sha256": "f6797a096b5ae2d35b17a7cbcf637f1a8792fc03a8a9a7fa9eb9e2b8c45de74c",
+      "categories": [
+        "09_running_jump"
+      ],
+      "output_dirs": [
+        "projects/09_running_jump/outputs/unitree_g1/cmu_127_25/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "6ce84c844c5a025c7746b5bc99b332528f11e38e70806609bf1e151ac5cdb8d7",
+      "report_sha256": "b21db42ecd9dd3e976f0a5c2013f30359761e0f192f29b64042be0de8a1429a3",
+      "frames": 115,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 16.186366910056545,
+      "peak_joint": "right_knee_joint",
+      "peak_output_pair": [
+        20,
+        21
+      ],
+      "peak_source_pair": [
+        40,
+        42
+      ],
+      "max_joint_velocity_rad_s": 16.950323790980857,
+      "max_joint_acceleration_rad_s2": 436.0180699225244,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.05540931594539261,
+      "root_peak_output_pair": [
+        14,
+        15
+      ],
+      "root_peak_source_pair": [
+        28,
+        30
+      ],
+      "max_root_turn_deg": 4.505198313889789,
+      "root_turn_peak_output_pair": [
+        26,
+        27
+      ],
+      "root_turn_peak_source_pair": [
+        52,
+        54
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.2212453270876722e-15,
+      "max_limit_violation_rad": 5.551115123125783e-17,
+      "position_residual_mean_m": 0.052423912483848374
+    },
+    {
+      "motion_id": "cmu:90_12",
+      "source_sha256": "cc6c94fad59ce06add2f7dc8d0e97efb0b31b109b58455d2b6deb90f2f4cf014",
+      "categories": [
+        "01_run_up_backflip",
+        "02_standing_backflip",
+        "10_fall_and_get_up"
+      ],
+      "output_dirs": [
+        "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_12/run_20261212_projects_v1",
+        "projects/02_standing_backflip/outputs/unitree_g1/cmu_90_12/run_20261212_projects_v1",
+        "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_90_12/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "a105ab2f3c20323d470de9bb19a698d3fc3326393e759202108bb3b2a4760533",
+      "report_sha256": "3c39ef25ae0719071e88aa522d5ae593d506bf7afde29300ed15affe535271cd",
+      "frames": 413,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 16.164033665878105,
+      "peak_joint": "right_shoulder_pitch_joint",
+      "peak_output_pair": [
+        225,
+        226
+      ],
+      "peak_source_pair": [
+        450,
+        452
+      ],
+      "max_joint_velocity_rad_s": 16.926936472366975,
+      "max_joint_acceleration_rad_s2": 598.2025819378728,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.0614421031829889,
+      "root_peak_output_pair": [
+        280,
+        281
+      ],
+      "root_peak_source_pair": [
+        560,
+        562
+      ],
+      "max_root_turn_deg": 9.471586907474425,
+      "root_turn_peak_output_pair": [
+        259,
+        260
+      ],
+      "root_turn_peak_source_pair": [
+        518,
+        520
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 5.551115123125783e-17,
+      "position_residual_mean_m": 0.06140007139510723
+    },
+    {
+      "motion_id": "cmu:127_21",
+      "source_sha256": "b38b46f7dd0021a2d9526014addff1f0de170c06c78af5076182412e21275058",
+      "categories": [
+        "09_running_jump"
+      ],
+      "output_dirs": [
+        "projects/09_running_jump/outputs/unitree_g1/cmu_127_21/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "169c6bff52588fe6c72904fcba2b4951414e921e801f2bbc1f4e530ec10c667a",
+      "report_sha256": "cafe97bc7b483284f0b090c6c8aaf06aaae551e2b4ef6d63bf5a5e694d08b1c0",
+      "frames": 178,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 16.123367035197038,
+      "peak_joint": "left_knee_joint",
+      "peak_output_pair": [
+        72,
+        73
+      ],
+      "peak_source_pair": [
+        144,
+        146
+      ],
+      "max_joint_velocity_rad_s": 16.884350476302345,
+      "max_joint_acceleration_rad_s2": 825.5711423454757,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.051774693056668354,
+      "root_peak_output_pair": [
+        21,
+        22
+      ],
+      "root_peak_source_pair": [
+        42,
+        44
+      ],
+      "max_root_turn_deg": 4.467388864209544,
+      "root_turn_peak_output_pair": [
+        32,
+        33
+      ],
+      "root_turn_peak_source_pair": [
+        64,
+        66
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 8.881784197001252e-16,
+      "max_limit_violation_rad": 5.551115123125783e-17,
+      "position_residual_mean_m": 0.0546957099072289
+    },
+    {
+      "motion_id": "cmu:128_10",
+      "source_sha256": "fec7cd6f5ce87b7e01fe8d8cd8a5023f34fd12540e481bd286ae9326277947ce",
+      "categories": [
+        "07_side_roll"
+      ],
+      "output_dirs": [
+        "projects/07_side_roll/outputs/unitree_g1/cmu_128_10/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "d4d800ce470d53e3a3ef0bf58e34a4a68f0251546d29738d88f7a485bbc48f58",
+      "report_sha256": "6a7491836226898acb2cc2dc9624b60217fd9f1ff542b8a52fdc298c399c44be",
+      "frames": 214,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 15.601259323584042,
+      "peak_joint": "right_wrist_yaw_joint",
+      "peak_output_pair": [
+        116,
+        117
+      ],
+      "peak_source_pair": [
+        232,
+        234
+      ],
+      "max_joint_velocity_rad_s": 16.337600559240354,
+      "max_joint_acceleration_rad_s2": 706.2444674736632,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.04702106522114212,
+      "root_peak_output_pair": [
+        58,
+        59
+      ],
+      "root_peak_source_pair": [
+        116,
+        118
+      ],
+      "max_root_turn_deg": 7.100039626103795,
+      "root_turn_peak_output_pair": [
+        72,
+        73
+      ],
+      "root_turn_peak_source_pair": [
+        144,
+        146
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.05814633845707475
+    },
+    {
+      "motion_id": "cmu:127_22",
+      "source_sha256": "fc307bcd1fda4baee9e927445fdfe9c01c7f8b3b13936e0d0349874df39eea90",
+      "categories": [
+        "09_running_jump"
+      ],
+      "output_dirs": [
+        "projects/09_running_jump/outputs/unitree_g1/cmu_127_22/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "6b966e73c3b5b3d3998d4cccf1890c487457072f6ed2c6d1559cf7e8a57ab3a2",
+      "report_sha256": "6e73d96903e82d24c2cad57d68372879d4c68b95eab612134b7097246e717a59",
+      "frames": 180,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 14.7801188844522,
+      "peak_joint": "left_knee_joint",
+      "peak_output_pair": [
+        27,
+        28
+      ],
+      "peak_source_pair": [
+        54,
+        56
+      ],
+      "max_joint_velocity_rad_s": 15.477704302192937,
+      "max_joint_acceleration_rad_s2": 420.25383249382224,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.05131180712834552,
+      "root_peak_output_pair": [
+        22,
+        23
+      ],
+      "root_peak_source_pair": [
+        44,
+        46
+      ],
+      "max_root_turn_deg": 4.945081225844108,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 0.0,
+      "position_residual_mean_m": 0.05385105055435246
+    },
+    {
+      "motion_id": "cmu:77_16",
+      "source_sha256": "f1f51a20c2d622c6b53c72f16ebf432cae90b789b7dff169ad9ddeba46b6785a",
+      "categories": [
+        "10_fall_and_get_up"
+      ],
+      "output_dirs": [
+        "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_77_16/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "49b1d0c3629c5e3dfd391fc4821332e27c6bacc4285ad4077fc2855b82eccdeb",
+      "report_sha256": "4c0cd65c0b65829b410f6fec5bc41311bac730a2018bb6fd299811592863fe78",
+      "frames": 327,
+      "fps": 60,
+      "timing_status": "unverified_fps_conflict",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 14.288612177742879,
+      "peak_joint": "right_shoulder_pitch_joint",
+      "peak_output_pair": [
+        66,
+        67
+      ],
+      "peak_source_pair": [
+        132,
+        134
+      ],
+      "max_joint_velocity_rad_s": 14.96299968253028,
+      "max_joint_acceleration_rad_s2": 589.8415494670871,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.023552439866166,
+      "root_peak_output_pair": [
+        212,
+        213
+      ],
+      "root_peak_source_pair": [
+        424,
+        426
+      ],
+      "max_root_turn_deg": 3.4955856784728385,
+      "root_turn_peak_output_pair": [
+        0,
+        1
+      ],
+      "root_turn_peak_source_pair": [
+        0,
+        2
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.05337390844735815
+    },
+    {
+      "motion_id": "cmu:139_16",
+      "source_sha256": "f9086e4bab080c976da9c2cd2bb14b7166e4203928fd9977b5594800f4025b71",
+      "categories": [
+        "10_fall_and_get_up"
+      ],
+      "output_dirs": [
+        "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_139_16/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "51ad735a398b451b217d38a4995d278f761c7d64f89fa85498b61ff90e4c146f",
+      "report_sha256": "1c2c7777855db795477a635d353a1f779bb2d5e9f8bc871eec1b9c8d021f4f31",
+      "frames": 327,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 13.393882278917916,
+      "peak_joint": "right_shoulder_pitch_joint",
+      "peak_output_pair": [
+        65,
+        66
+      ],
+      "peak_source_pair": [
+        130,
+        132
+      ],
+      "max_joint_velocity_rad_s": 14.02604072349821,
+      "max_joint_acceleration_rad_s2": 628.2126021758878,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.02359812705533498,
+      "root_peak_output_pair": [
+        212,
+        213
+      ],
+      "root_peak_source_pair": [
+        424,
+        426
+      ],
+      "max_root_turn_deg": 3.5025800782756926,
+      "root_turn_peak_output_pair": [
+        148,
+        149
+      ],
+      "root_turn_peak_source_pair": [
+        296,
+        298
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 0.0,
+      "position_residual_mean_m": 0.05517849457650424
+    },
+    {
+      "motion_id": "cmu:128_11",
+      "source_sha256": "271400a7ac19d70c19f73816c3a3666810527faf90fd277798d6c836e1992d8c",
+      "categories": [
+        "07_side_roll"
+      ],
+      "output_dirs": [
+        "projects/07_side_roll/outputs/unitree_g1/cmu_128_11/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "279b8f8172107402d4a0353571b094cf42bad9e2219a305ce78422044fd37c69",
+      "report_sha256": "9c39b058ed569993464ad2a9d7915c2bf93031a4512e2183147153284559d93d",
+      "frames": 189,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 11.730227435898597,
+      "peak_joint": "right_shoulder_pitch_joint",
+      "peak_output_pair": [
+        44,
+        45
+      ],
+      "peak_source_pair": [
+        88,
+        90
+      ],
+      "max_joint_velocity_rad_s": 12.283865445852118,
+      "max_joint_acceleration_rad_s2": 499.4865618864715,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.04769748935143559,
+      "root_peak_output_pair": [
+        53,
+        54
+      ],
+      "root_peak_source_pair": [
+        106,
+        108
+      ],
+      "max_root_turn_deg": 9.836472269622373,
+      "root_turn_peak_output_pair": [
+        62,
+        63
+      ],
+      "root_turn_peak_source_pair": [
+        124,
+        126
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.0530309867643215
+    },
+    {
+      "motion_id": "cmu:140_04",
+      "source_sha256": "70bfe876ba4f4391419b9bb23c2346c01284f7655ab318d8ba662177fee77fae",
+      "categories": [
+        "10_fall_and_get_up"
+      ],
+      "output_dirs": [
+        "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_140_04/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "4440ea91ad7bea4273a7553e53f125e4f91eb2bc60e534b324ec0ed592458722",
+      "report_sha256": "6523658061cddda2fa7220dbfec2cada4e5c3c76ced2651677ed890b829b4182",
+      "frames": 552,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 11.40440931713627,
+      "peak_joint": "left_wrist_roll_joint",
+      "peak_output_pair": [
+        139,
+        140
+      ],
+      "peak_source_pair": [
+        278,
+        280
+      ],
+      "max_joint_velocity_rad_s": 11.942669509748807,
+      "max_joint_acceleration_rad_s2": 672.1603282835489,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.01773332403703987,
+      "root_peak_output_pair": [
+        365,
+        366
+      ],
+      "root_peak_source_pair": [
+        730,
+        732
+      ],
+      "max_root_turn_deg": 4.243783637245272,
+      "root_turn_peak_output_pair": [
+        130,
+        131
+      ],
+      "root_turn_peak_source_pair": [
+        260,
+        262
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.04991334156734467
+    },
+    {
+      "motion_id": "cmu:113_08",
+      "source_sha256": "b20f25f2c243167367020fac203c323c551ae105a078093666b55e9acf7d6a89",
+      "categories": [
+        "10_fall_and_get_up"
+      ],
+      "output_dirs": [
+        "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_113_08/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "b075b980bc042b455c5a7ceb5d2495949dcd4eab8d2ac9631d707efefafea3f7",
+      "report_sha256": "dc43e0bd3a20c973d13c1f15db16731a64d5fd81c2455822f6f412998f6a0b55",
+      "frames": 923,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 11.202309536748286,
+      "peak_joint": "right_wrist_yaw_joint",
+      "peak_output_pair": [
+        770,
+        771
+      ],
+      "peak_source_pair": [
+        1540,
+        1542
+      ],
+      "max_joint_velocity_rad_s": 11.731031114629765,
+      "max_joint_acceleration_rad_s2": 660.9921651548959,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.013817355171627403,
+      "root_peak_output_pair": [
+        733,
+        734
+      ],
+      "root_peak_source_pair": [
+        1466,
+        1468
+      ],
+      "max_root_turn_deg": 2.8630323091309586,
+      "root_turn_peak_output_pair": [
+        713,
+        714
+      ],
+      "root_turn_peak_source_pair": [
+        1426,
+        1428
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 2.220446049250313e-16,
+      "position_residual_mean_m": 0.06520163063155521
+    },
+    {
+      "motion_id": "cmu:140_08",
+      "source_sha256": "c0fa1119e221e0c1ecc81a9f019b226d6e18fbecae1800572c578a0353b28d5b",
+      "categories": [
+        "10_fall_and_get_up"
+      ],
+      "output_dirs": [
+        "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_140_08/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "201234608a8189772d48556057069986f76f62ce191b63186af3faf3257b6cb1",
+      "report_sha256": "dc7e0ff11bd3d5603dcb664bf55a86f3192d9bcd874383889b2799f5eb45aa08",
+      "frames": 449,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 10.668716421814624,
+      "peak_joint": "left_shoulder_pitch_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 11.172253711335204,
+      "max_joint_acceleration_rad_s2": 486.80906400724183,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.012051293341210903,
+      "root_peak_output_pair": [
+        259,
+        260
+      ],
+      "root_peak_source_pair": [
+        518,
+        520
+      ],
+      "max_root_turn_deg": 3.6071517328962943,
+      "root_turn_peak_output_pair": [
+        263,
+        264
+      ],
+      "root_turn_peak_source_pair": [
+        526,
+        528
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.1102230246251565e-16,
+      "position_residual_mean_m": 0.052057000841002746
+    },
+    {
+      "motion_id": "cmu:140_02",
+      "source_sha256": "c7ff1b97fb421f1f910f5d7ae60f230d120e2f23cca2d9e1ba497074a79e6646",
+      "categories": [
+        "10_fall_and_get_up"
+      ],
+      "output_dirs": [
+        "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_140_02/run_20261212_projects_v1"
+      ],
+      "trace_sha256": "f27a3d49bc7f5aec240505281c873aa90ba824f9f1f7154c8e6c12edcb54bf25",
+      "report_sha256": "37620fb7c30ae0aba4d04d1e7822e1b15b23e3972b35a0cea30cafa57b93b5d1",
+      "frames": 469,
+      "fps": 60,
+      "timing_status": "metadata_agree_not_independently_verified",
+      "basic_errors": [],
+      "review_triggers": [],
+      "quality_status": "pending_review",
+      "max_joint_step_deg": 9.58003034293246,
+      "peak_joint": "right_hip_roll_joint",
+      "peak_output_pair": [
+        0,
+        1
+      ],
+      "peak_source_pair": [
+        0,
+        2
+      ],
+      "max_joint_velocity_rad_s": 10.032184315507974,
+      "max_joint_acceleration_rad_s2": 668.0987259921665,
+      "joint_large_step_intervals": 0,
+      "joint_large_step_intervals_after_first_three": 0,
+      "max_root_step_m": 0.014720220652655693,
+      "root_peak_output_pair": [
+        237,
+        238
+      ],
+      "root_peak_source_pair": [
+        474,
+        476
+      ],
+      "max_root_turn_deg": 6.113446268706505,
+      "root_turn_peak_output_pair": [
+        128,
+        129
+      ],
+      "root_turn_peak_source_pair": [
+        256,
+        258
+      ],
+      "root_large_step_intervals": 0,
+      "root_large_turn_intervals": 0,
+      "max_quaternion_norm_error": 1.1102230246251565e-15,
+      "max_limit_violation_rad": 1.6653345369377348e-16,
+      "position_residual_mean_m": 0.05178143102805882
+    }
+  ]
+}

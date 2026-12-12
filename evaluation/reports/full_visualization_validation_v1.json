@@ -1,0 +1,37 @@
+{
+  "status": "passed_coverage_integrity_and_playback_checks",
+  "created_at_utc": "2026-12-12T08:59:31.020810+00:00",
+  "classified_videos": 97,
+  "unique_motions": 89,
+  "unique_frames": 31120,
+  "video_fps": 60,
+  "coverage_check": "Renderer decoded every unique video and checked exact saved frame count and FPS; gallery verified every category file hash",
+  "human_fk_max_difference_m": 0.0,
+  "robot_fk_max_difference_m": 0.0,
+  "browser_ui_checks": {
+    "browser": "Chrome, native window controls; local file page",
+    "loaded_all_categories": true,
+    "classified_results_displayed": 97,
+    "peak_seek": {
+      "motion": "cmu:90_08",
+      "output_frame": 99,
+      "source_frame": 198
+    },
+    "previous_frame": {
+      "output_frame": 98,
+      "source_frame": 196
+    },
+    "category_filter": {
+      "category": "09_running_jump",
+      "results": 10
+    },
+    "slow_playback_rate": 0.25,
+    "video_playback_observed": "cmu:127_21 advances from frame 0 to 6 and 14 with rendered motion"
+  },
+  "index_and_quality_labels_unchanged": true,
+  "quality_status": "pending_review",
+  "limitations": [
+    "UI playback is not controlled physics or quality acceptance",
+    "Continuous-list playback is implemented but not manually exercised in this check"
+  ]
+}

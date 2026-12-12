@@ -1,0 +1,57 @@
+{
+  "status": "INPUT_REVIEW_BLOCKED_BY_UNVERIFIED_LOCAL_FIDELITY",
+  "motion": "cmu:88_05",
+  "confirmed": {
+    "clock_60fps": true,
+    "native_samples": 149,
+    "field_layout_consistent": true,
+    "pinned_upstream_body_fk_matches_adapter": true,
+    "wrist_discontinuity_exists_in_source": true
+  },
+  "candidate_metrics": {
+    "source_local_wrist_max_deg": 130.4238530616217,
+    "candidate_local_wrist_max_deg": 26.666344835087322,
+    "marker_window_source_indices": [
+      32,
+      69
+    ],
+    "marker_labels": [
+      "LELB",
+      "LFRM",
+      "LIWR",
+      "LOWR",
+      "LFIN"
+    ],
+    "source_marker_mean_m": 0.025825401805509456,
+    "candidate_marker_mean_m": 0.021526094013729444,
+    "source_marker_p95_m": 0.06714611183344593,
+    "candidate_marker_p95_m": 0.06195474188223267,
+    "source_marker_max_m": 0.1232471792865161,
+    "candidate_marker_max_m": 0.1532570176100877,
+    "candidate_worst_frame": 53,
+    "candidate_worst_marker": "LOWR"
+  },
+  "source_arm_c3d_quality": "Fourth components zero for all named left arm markers: processed coordinates, not original-camera accuracy evidence",
+  "decision": "Keep timing_60fps_v1 as default. Local refit saved as UNACCEPTED; no robot IK on it, no output/ledger promotion.",
+  "candidate": "projects/01_run_up_backflip/derived/cmu_88_05/input_left_arm_UNACCEPTED_v1/88_05_stageii.npz",
+  "modeling_limit": "Stored latent marker positions + nearest-vertex skinning is approximate, not the original MoSh attachment or independent ground truth",
+  "gmr_commit": "25f56db79ac411258b377b6d4ccba0c8ff3372ac",
+  "versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "torch": "2.15.0+cpu",
+    "smplx": "0.1.28",
+    "mujoco": "4.1.0"
+  },
+  "evidence_hashes": {
+    "evaluation\\diagnostics\\cmu88_input_audit_v1\\report.json": "fcab45f69b9c1566783edb771d5a5e9165fa1a440cc35d6e0c4746a5c827c18b",
+    "evaluation\\diagnostics\\cmu88_input_refit_v2\\report.json": "70ebd78867e729e63e5f101653a46988577d7ecaaa02fc4643e131b9c43310e7",
+    "evaluation\\diagnostics\\cmu88_input_left_arm_v3\\report.json": "3dc0ccb16398b7ef99cd38c9e5c3b67a70deb830303f1ebdcc0a63ab08ad679f",
+    "evaluation\\diagnostics\\cmu88_input_refit_v2\\input_review.png": "2e635ce1611f11e9aea9a2275eb146e5651808bc088a5435fef2f7cfb7f78df3",
+    "scripts\\audit_cmu88_input.py": "c43cdaf18f3e1a7414c46b2267479710ab6454228475d205ba4949b74883a9d7",
+    "scripts\\refine_cmu88_input.py": "55cd028b2df1ab3c7fc0eaa52d60cc0fb29300428b8a6c3f1b39d9b9d51aaf00",
+    "scripts\\refit_cmu88_left_arm.py": "977f060d753b8b0a83d027941341922bb7d879281abb749d2a1e417ba44b3202",
+    "scripts\\export_cmu88_input_candidate.py": "79f998e7a76de5c1bd746e7a8508939ef69088954f0773580384af00ea77446b"
+  },
+  "c3d_residual_reference": "https://www.c3d.org/HTML/Documents/3ddatafloatingpointformat.htm"
+}

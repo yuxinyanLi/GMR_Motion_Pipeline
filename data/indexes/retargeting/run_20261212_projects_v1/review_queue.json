@@ -1,0 +1,1159 @@
+[
+  {
+    "motion_id": "cmu:88_05",
+    "output_dir": "projects/01_run_up_backflip/outputs/unitree_g1/cmu_88_05/run_20261212_projects_v1",
+    "timing_status": "unverified_fps_conflict",
+    "peak_joint": "left_shoulder_roll_joint",
+    "max_joint_velocity_rad_s": 134.32925014982447,
+    "source_frame_pair": [
+      60,
+      62
+    ],
+    "position_residual_mean_m": 0.08089324311680207,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:75_15",
+    "output_dir": "projects/08_standing_long_jump/outputs/unitree_g1/cmu_75_15/run_20261212_projects_v1",
+    "timing_status": "unverified_fps_conflict",
+    "peak_joint": "right_wrist_roll_joint",
+    "max_joint_velocity_rad_s": 99.9116081041934,
+    "source_frame_pair": [
+      132,
+      134
+    ],
+    "position_residual_mean_m": 0.059578854637125624,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:85_14",
+    "output_dir": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_shoulder_roll_joint",
+    "max_joint_velocity_rad_s": 92.20048898342935,
+    "source_frame_pair": [
+      2606,
+      2608
+    ],
+    "position_residual_mean_m": 0.06499889552711285,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:90_08",
+    "output_dir": "projects/05_side_flip/outputs/unitree_g1/cmu_90_08/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_wrist_yaw_joint",
+    "max_joint_velocity_rad_s": 87.3969145247207,
+    "source_frame_pair": [
+      196,
+      198
+    ],
+    "position_residual_mean_m": 0.05819670246571437,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:111_21",
+    "output_dir": "projects/07_side_roll/outputs/unitree_g1/cmu_111_21/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_knee_joint",
+    "max_joint_velocity_rad_s": 82.14058561352729,
+    "source_frame_pair": [
+      2056,
+      2058
+    ],
+    "position_residual_mean_m": 0.11126293596034485,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:105_60",
+    "output_dir": "projects/03_flip_360/outputs/unitree_g1/cmu_105_60/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_wrist_pitch_joint",
+    "max_joint_velocity_rad_s": 77.59586339651716,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.08130872133282022,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:105_45",
+    "output_dir": "projects/08_standing_long_jump/outputs/unitree_g1/cmu_105_45/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_shoulder_pitch_joint",
+    "max_joint_velocity_rad_s": 73.39602385236388,
+    "source_frame_pair": [
+      242,
+      244
+    ],
+    "position_residual_mean_m": 0.07572867762051641,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:77_17",
+    "output_dir": "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_77_17/run_20261212_projects_v1",
+    "timing_status": "unverified_fps_conflict",
+    "peak_joint": "right_wrist_yaw_joint",
+    "max_joint_velocity_rad_s": 72.76522747933629,
+    "source_frame_pair": [
+      228,
+      230
+    ],
+    "position_residual_mean_m": 0.05790021883909482,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:77_18",
+    "output_dir": "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_77_18/run_20261212_projects_v1",
+    "timing_status": "unverified_fps_conflict",
+    "peak_joint": "right_shoulder_yaw_joint",
+    "max_joint_velocity_rad_s": 71.52299587268243,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.20701363302988465,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:75_08",
+    "output_dir": "projects/03_flip_360/outputs/unitree_g1/cmu_75_08/run_20261212_projects_v1",
+    "timing_status": "unverified_fps_conflict",
+    "peak_joint": "left_hip_yaw_joint",
+    "max_joint_velocity_rad_s": 70.02565680449683,
+    "source_frame_pair": [
+      486,
+      488
+    ],
+    "position_residual_mean_m": 0.0591954751167657,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:143_05",
+    "output_dir": "projects/08_standing_long_jump/outputs/unitree_g1/cmu_143_05/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_shoulder_yaw_joint",
+    "max_joint_velocity_rad_s": 63.580735086751126,
+    "source_frame_pair": [
+      246,
+      248
+    ],
+    "position_residual_mean_m": 0.0629442831905483,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:49_04",
+    "output_dir": "projects/09_running_jump/outputs/unitree_g1/cmu_49_04/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_shoulder_pitch_joint",
+    "max_joint_velocity_rad_s": 58.75019173795033,
+    "source_frame_pair": [
+      234,
+      236
+    ],
+    "position_residual_mean_m": 0.06303804443781283,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:91_45",
+    "output_dir": "projects/08_standing_long_jump/outputs/unitree_g1/cmu_91_45/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_shoulder_pitch_joint",
+    "max_joint_velocity_rad_s": 57.95146615193765,
+    "source_frame_pair": [
+      234,
+      236
+    ],
+    "position_residual_mean_m": 0.07478689697801866,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:49_05",
+    "output_dir": "projects/09_running_jump/outputs/unitree_g1/cmu_49_05/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_shoulder_pitch_joint",
+    "max_joint_velocity_rad_s": 55.01256727958305,
+    "source_frame_pair": [
+      124,
+      126
+    ],
+    "position_residual_mean_m": 0.0672361848782566,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:90_35",
+    "output_dir": "projects/07_side_roll/outputs/unitree_g1/cmu_90_35/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_shoulder_yaw_joint",
+    "max_joint_velocity_rad_s": 54.78633941530995,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.2293339926615674,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:91_61",
+    "output_dir": "projects/03_flip_360/outputs/unitree_g1/cmu_91_61/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_elbow_joint",
+    "max_joint_velocity_rad_s": 54.73523841045286,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.1320829096480555,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:91_60",
+    "output_dir": "projects/03_flip_360/outputs/unitree_g1/cmu_91_60/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_elbow_joint",
+    "max_joint_velocity_rad_s": 52.751969848916254,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.13242752521836496,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:91_41",
+    "output_dir": "projects/08_standing_long_jump/outputs/unitree_g1/cmu_91_41/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_elbow_joint",
+    "max_joint_velocity_rad_s": 50.95988480156974,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.1319981174308682,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:105_41",
+    "output_dir": "projects/08_standing_long_jump/outputs/unitree_g1/cmu_105_41/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_elbow_joint",
+    "max_joint_velocity_rad_s": 50.75732241699803,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.1333739917109634,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:90_16",
+    "output_dir": "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_90_16/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_wrist_roll_joint",
+    "max_joint_velocity_rad_s": 50.32839176629561,
+    "source_frame_pair": [
+      396,
+      398
+    ],
+    "position_residual_mean_m": 0.07234263390984003,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:139_17",
+    "output_dir": "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_139_17/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_wrist_yaw_joint",
+    "max_joint_velocity_rad_s": 49.218786510636946,
+    "source_frame_pair": [
+      230,
+      232
+    ],
+    "position_residual_mean_m": 0.058408836267334015,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:105_39",
+    "output_dir": "projects/08_standing_long_jump/outputs/unitree_g1/cmu_105_39/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_elbow_joint",
+    "max_joint_velocity_rad_s": 48.12336823111499,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.1331017307130771,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:91_39",
+    "output_dir": "projects/08_standing_long_jump/outputs/unitree_g1/cmu_91_39/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_elbow_joint",
+    "max_joint_velocity_rad_s": 48.009502503367216,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.13178950888940033,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:111_08",
+    "output_dir": "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_111_08/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_hip_pitch_joint",
+    "max_joint_velocity_rad_s": 46.77527425317835,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.07518233233428061,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:139_18",
+    "output_dir": "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_139_18/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "waist_yaw_joint",
+    "max_joint_velocity_rad_s": 45.861389135109086,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.19591719607178895,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:105_61",
+    "output_dir": "projects/03_flip_360/outputs/unitree_g1/cmu_105_61/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_elbow_joint",
+    "max_joint_velocity_rad_s": 43.447022651715905,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.07302049046099089,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:91_40",
+    "output_dir": "projects/08_standing_long_jump/outputs/unitree_g1/cmu_91_40/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_shoulder_yaw_joint",
+    "max_joint_velocity_rad_s": 43.05008636513651,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.07003520416300542,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:91_53",
+    "output_dir": "projects/04_flip_180/outputs/unitree_g1/cmu_91_53/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_elbow_joint",
+    "max_joint_velocity_rad_s": 41.61617122514932,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.07167829174291097,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:75_02",
+    "output_dir": "projects/09_running_jump/outputs/unitree_g1/cmu_75_02/run_20261212_projects_v1",
+    "timing_status": "unverified_fps_conflict",
+    "peak_joint": "left_ankle_pitch_joint",
+    "max_joint_velocity_rad_s": 39.725533850670224,
+    "source_frame_pair": [
+      94,
+      96
+    ],
+    "position_residual_mean_m": 0.05740905614644774,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:75_03",
+    "output_dir": "projects/09_running_jump/outputs/unitree_g1/cmu_75_03/run_20261212_projects_v1",
+    "timing_status": "unverified_fps_conflict",
+    "peak_joint": "right_ankle_pitch_joint",
+    "max_joint_velocity_rad_s": 37.10336716035255,
+    "source_frame_pair": [
+      120,
+      122
+    ],
+    "position_residual_mean_m": 0.05703745232888602,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:83_65",
+    "output_dir": "projects/03_flip_360/outputs/unitree_g1/cmu_83_65/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_elbow_joint",
+    "max_joint_velocity_rad_s": 35.839658519256304,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.06043036258802421,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:90_33",
+    "output_dir": "projects/07_side_roll/outputs/unitree_g1/cmu_90_33/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_hip_pitch_joint",
+    "max_joint_velocity_rad_s": 35.57484231046141,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.2002897480131125,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:111_07",
+    "output_dir": "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_111_07/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_wrist_roll_joint",
+    "max_joint_velocity_rad_s": 35.40076702603642,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.06972905300572235,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:83_57",
+    "output_dir": "projects/04_flip_180/outputs/unitree_g1/cmu_83_57/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_elbow_joint",
+    "max_joint_velocity_rad_s": 33.41359460261462,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.05683919619726861,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:75_01",
+    "output_dir": "projects/09_running_jump/outputs/unitree_g1/cmu_75_01/run_20261212_projects_v1",
+    "timing_status": "unverified_fps_conflict",
+    "peak_joint": "left_ankle_pitch_joint",
+    "max_joint_velocity_rad_s": 32.606047906676146,
+    "source_frame_pair": [
+      162,
+      164
+    ],
+    "position_residual_mean_m": 0.05744760100001861,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:83_54",
+    "output_dir": "projects/04_flip_180/outputs/unitree_g1/cmu_83_54/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "waist_yaw_joint",
+    "max_joint_velocity_rad_s": 32.58224121781211,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.2236320030552002,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:75_09",
+    "output_dir": "projects/03_flip_360/outputs/unitree_g1/cmu_75_09/run_20261212_projects_v1",
+    "timing_status": "unverified_fps_conflict",
+    "peak_joint": "right_wrist_yaw_joint",
+    "max_joint_velocity_rad_s": 32.14144576033663,
+    "source_frame_pair": [
+      160,
+      162
+    ],
+    "position_residual_mean_m": 0.05824909183418334,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:90_19",
+    "output_dir": "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_shoulder_pitch_joint",
+    "max_joint_velocity_rad_s": 31.47562103028654,
+    "source_frame_pair": [
+      692,
+      694
+    ],
+    "position_residual_mean_m": 0.07417347872037211,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:127_24",
+    "output_dir": "projects/07_side_roll/outputs/unitree_g1/cmu_127_24/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_knee_joint",
+    "max_joint_velocity_rad_s": 30.496968647687904,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.05491386649246527,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:90_18",
+    "output_dir": "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_90_18/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_wrist_roll_joint",
+    "max_joint_velocity_rad_s": 29.633041689554915,
+    "source_frame_pair": [
+      132,
+      134
+    ],
+    "position_residual_mean_m": 0.06765471672568715,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:105_40",
+    "output_dir": "projects/08_standing_long_jump/outputs/unitree_g1/cmu_105_40/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_ankle_pitch_joint",
+    "max_joint_velocity_rad_s": 29.58532043613537,
+    "source_frame_pair": [
+      268,
+      270
+    ],
+    "position_residual_mean_m": 0.0705057778845907,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:90_36",
+    "output_dir": "projects/07_side_roll/outputs/unitree_g1/cmu_90_36/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_elbow_joint",
+    "max_joint_velocity_rad_s": 28.98162503713985,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.0649522124419238,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:75_06",
+    "output_dir": "projects/04_flip_180/outputs/unitree_g1/cmu_75_06/run_20261212_projects_v1",
+    "timing_status": "unverified_fps_conflict",
+    "peak_joint": "left_ankle_pitch_joint",
+    "max_joint_velocity_rad_s": 28.602118088727135,
+    "source_frame_pair": [
+      194,
+      196
+    ],
+    "position_residual_mean_m": 0.058427115944157365,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:105_42",
+    "output_dir": "projects/08_standing_long_jump/outputs/unitree_g1/cmu_105_42/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_ankle_pitch_joint",
+    "max_joint_velocity_rad_s": 27.974952886511396,
+    "source_frame_pair": [
+      322,
+      324
+    ],
+    "position_residual_mean_m": 0.07146182079224553,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:83_64",
+    "output_dir": "projects/03_flip_360/outputs/unitree_g1/cmu_83_64/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_ankle_pitch_joint",
+    "max_joint_velocity_rad_s": 27.785875023650664,
+    "source_frame_pair": [
+      408,
+      410
+    ],
+    "position_residual_mean_m": 0.06084626032311471,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:111_06",
+    "output_dir": "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_111_06/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_wrist_roll_joint",
+    "max_joint_velocity_rad_s": 27.635788972525994,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.06973067639021115,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:91_42",
+    "output_dir": "projects/08_standing_long_jump/outputs/unitree_g1/cmu_91_42/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_ankle_pitch_joint",
+    "max_joint_velocity_rad_s": 27.501547051316386,
+    "source_frame_pair": [
+      322,
+      324
+    ],
+    "position_residual_mean_m": 0.07114146019645859,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:127_23",
+    "output_dir": "projects/07_side_roll/outputs/unitree_g1/cmu_127_23/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_wrist_roll_joint",
+    "max_joint_velocity_rad_s": 27.236525567026007,
+    "source_frame_pair": [
+      104,
+      106
+    ],
+    "position_residual_mean_m": 0.050427804621780946,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:91_54",
+    "output_dir": "projects/04_flip_180/outputs/unitree_g1/cmu_91_54/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_knee_joint",
+    "max_joint_velocity_rad_s": 26.99819832975249,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.07563320885525641,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:91_55",
+    "output_dir": "projects/04_flip_180/outputs/unitree_g1/cmu_91_55/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_knee_joint",
+    "max_joint_velocity_rad_s": 26.733114249368974,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.07494332725022608,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:105_55",
+    "output_dir": "projects/04_flip_180/outputs/unitree_g1/cmu_105_55/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_ankle_pitch_joint",
+    "max_joint_velocity_rad_s": 26.20602960131483,
+    "source_frame_pair": [
+      324,
+      326
+    ],
+    "position_residual_mean_m": 0.07581808736221168,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:105_59",
+    "output_dir": "projects/03_flip_360/outputs/unitree_g1/cmu_105_59/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_knee_joint",
+    "max_joint_velocity_rad_s": 25.731486379603535,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.07294518482230913,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:83_62",
+    "output_dir": "projects/03_flip_360/outputs/unitree_g1/cmu_83_62/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_ankle_pitch_joint",
+    "max_joint_velocity_rad_s": 25.45772321647058,
+    "source_frame_pair": [
+      280,
+      282
+    ],
+    "position_residual_mean_m": 0.06180718268052798,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:140_01",
+    "output_dir": "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_140_01/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_hip_roll_joint",
+    "max_joint_velocity_rad_s": 25.344383076769592,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.05235435328330551,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:105_53",
+    "output_dir": "projects/04_flip_180/outputs/unitree_g1/cmu_105_53/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_knee_joint",
+    "max_joint_velocity_rad_s": 24.847318950731506,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.07322372800888463,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:91_59",
+    "output_dir": "projects/03_flip_360/outputs/unitree_g1/cmu_91_59/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_knee_joint",
+    "max_joint_velocity_rad_s": 24.6856113688143,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.07233753247941467,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:83_61",
+    "output_dir": "projects/03_flip_360/outputs/unitree_g1/cmu_83_61/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_ankle_pitch_joint",
+    "max_joint_velocity_rad_s": 24.593553636215947,
+    "source_frame_pair": [
+      276,
+      278
+    ],
+    "position_residual_mean_m": 0.059418198622469255,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:83_47",
+    "output_dir": "projects/08_standing_long_jump/outputs/unitree_g1/cmu_83_47/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_ankle_pitch_joint",
+    "max_joint_velocity_rad_s": 24.42200448524995,
+    "source_frame_pair": [
+      358,
+      360
+    ],
+    "position_residual_mean_m": 0.056803350919589435,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:140_09",
+    "output_dir": "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_140_09/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_elbow_joint",
+    "max_joint_velocity_rad_s": 23.39844094704039,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.051423949598055047,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:13_13",
+    "output_dir": "projects/08_standing_long_jump/outputs/unitree_g1/cmu_13_13/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_ankle_pitch_joint",
+    "max_joint_velocity_rad_s": 23.330690216983854,
+    "source_frame_pair": [
+      266,
+      268
+    ],
+    "position_residual_mean_m": 0.05529873724211732,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:90_34",
+    "output_dir": "projects/07_side_roll/outputs/unitree_g1/cmu_90_34/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_wrist_yaw_joint",
+    "max_joint_velocity_rad_s": 23.250922057336485,
+    "source_frame_pair": [
+      398,
+      400
+    ],
+    "position_residual_mean_m": 0.05666712127337441,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:105_54",
+    "output_dir": "projects/04_flip_180/outputs/unitree_g1/cmu_105_54/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_ankle_pitch_joint",
+    "max_joint_velocity_rad_s": 23.164914306205898,
+    "source_frame_pair": [
+      498,
+      500
+    ],
+    "position_residual_mean_m": 0.0765440396233386,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:83_50",
+    "output_dir": "projects/08_standing_long_jump/outputs/unitree_g1/cmu_83_50/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_ankle_pitch_joint",
+    "max_joint_velocity_rad_s": 22.424423479758204,
+    "source_frame_pair": [
+      348,
+      350
+    ],
+    "position_residual_mean_m": 0.0573488313366074,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:141_04",
+    "output_dir": "projects/08_standing_long_jump/outputs/unitree_g1/cmu_141_04/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_shoulder_pitch_joint",
+    "max_joint_velocity_rad_s": 21.822242645221554,
+    "source_frame_pair": [
+      378,
+      380
+    ],
+    "position_residual_mean_m": 0.051306203953031065,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:13_19",
+    "output_dir": "projects/08_standing_long_jump/outputs/unitree_g1/cmu_13_19/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_ankle_pitch_joint",
+    "max_joint_velocity_rad_s": 21.397885028352114,
+    "source_frame_pair": [
+      310,
+      312
+    ],
+    "position_residual_mean_m": 0.0551366017408917,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:83_56",
+    "output_dir": "projects/04_flip_180/outputs/unitree_g1/cmu_83_56/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_ankle_pitch_joint",
+    "max_joint_velocity_rad_s": 21.075036204935454,
+    "source_frame_pair": [
+      328,
+      330
+    ],
+    "position_residual_mean_m": 0.06035837001331348,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:13_11",
+    "output_dir": "projects/08_standing_long_jump/outputs/unitree_g1/cmu_13_11/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_ankle_pitch_joint",
+    "max_joint_velocity_rad_s": 21.004459368645357,
+    "source_frame_pair": [
+      288,
+      290
+    ],
+    "position_residual_mean_m": 0.05496363754922609,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:127_28",
+    "output_dir": "projects/09_running_jump/outputs/unitree_g1/cmu_127_28/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_ankle_pitch_joint",
+    "max_joint_velocity_rad_s": 20.760781217534788,
+    "source_frame_pair": [
+      210,
+      212
+    ],
+    "position_residual_mean_m": 0.053775863248697924,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:83_43",
+    "output_dir": "projects/08_standing_long_jump/outputs/unitree_g1/cmu_83_43/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_ankle_pitch_joint",
+    "max_joint_velocity_rad_s": 20.625702542503387,
+    "source_frame_pair": [
+      390,
+      392
+    ],
+    "position_residual_mean_m": 0.05896746812129816,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:83_42",
+    "output_dir": "projects/08_standing_long_jump/outputs/unitree_g1/cmu_83_42/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_ankle_pitch_joint",
+    "max_joint_velocity_rad_s": 19.907627008880453,
+    "source_frame_pair": [
+      368,
+      370
+    ],
+    "position_residual_mean_m": 0.06065013301528693,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:128_09",
+    "output_dir": "projects/07_side_roll/outputs/unitree_g1/cmu_128_09/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_ankle_roll_joint",
+    "max_joint_velocity_rad_s": 19.482046553885755,
+    "source_frame_pair": [
+      70,
+      72
+    ],
+    "position_residual_mean_m": 0.06065724424460873,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:114_11",
+    "output_dir": "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_114_11/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_shoulder_pitch_joint",
+    "max_joint_velocity_rad_s": 19.028992504797333,
+    "source_frame_pair": [
+      1376,
+      1378
+    ],
+    "position_residual_mean_m": 0.056505967995931064,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:01_01",
+    "output_dir": "projects/08_standing_long_jump/outputs/unitree_g1/cmu_01_01/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_ankle_pitch_joint",
+    "max_joint_velocity_rad_s": 18.724401569891633,
+    "source_frame_pair": [
+      2480,
+      2482
+    ],
+    "position_residual_mean_m": 0.059623635676693605,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:90_13",
+    "output_dir": "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_13/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_shoulder_pitch_joint",
+    "max_joint_velocity_rad_s": 18.545912179005956,
+    "source_frame_pair": [
+      534,
+      536
+    ],
+    "position_residual_mean_m": 0.06025063406799266,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:127_26",
+    "output_dir": "projects/09_running_jump/outputs/unitree_g1/cmu_127_26/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_hip_pitch_joint",
+    "max_joint_velocity_rad_s": 18.240987411279704,
+    "source_frame_pair": [
+      50,
+      52
+    ],
+    "position_residual_mean_m": 0.052627478868490264,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:90_01",
+    "output_dir": "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_01/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_hip_roll_joint",
+    "max_joint_velocity_rad_s": 17.75656851848056,
+    "source_frame_pair": [
+      388,
+      390
+    ],
+    "position_residual_mean_m": 0.06054216735176497,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:13_32",
+    "output_dir": "projects/08_standing_long_jump/outputs/unitree_g1/cmu_13_32/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_ankle_pitch_joint",
+    "max_joint_velocity_rad_s": 17.722105406977743,
+    "source_frame_pair": [
+      228,
+      230
+    ],
+    "position_residual_mean_m": 0.05508960652263943,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:127_25",
+    "output_dir": "projects/09_running_jump/outputs/unitree_g1/cmu_127_25/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_knee_joint",
+    "max_joint_velocity_rad_s": 16.950323790980857,
+    "source_frame_pair": [
+      40,
+      42
+    ],
+    "position_residual_mean_m": 0.052423912483848374,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:90_12",
+    "output_dir": "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_12/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_shoulder_pitch_joint",
+    "max_joint_velocity_rad_s": 16.926936472366975,
+    "source_frame_pair": [
+      450,
+      452
+    ],
+    "position_residual_mean_m": 0.06140007139510723,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:127_21",
+    "output_dir": "projects/09_running_jump/outputs/unitree_g1/cmu_127_21/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_knee_joint",
+    "max_joint_velocity_rad_s": 16.884350476302345,
+    "source_frame_pair": [
+      144,
+      146
+    ],
+    "position_residual_mean_m": 0.0546957099072289,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:128_10",
+    "output_dir": "projects/07_side_roll/outputs/unitree_g1/cmu_128_10/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_wrist_yaw_joint",
+    "max_joint_velocity_rad_s": 16.337600559240354,
+    "source_frame_pair": [
+      232,
+      234
+    ],
+    "position_residual_mean_m": 0.05814633845707475,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:127_22",
+    "output_dir": "projects/09_running_jump/outputs/unitree_g1/cmu_127_22/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_knee_joint",
+    "max_joint_velocity_rad_s": 15.477704302192937,
+    "source_frame_pair": [
+      54,
+      56
+    ],
+    "position_residual_mean_m": 0.05385105055435246,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:77_16",
+    "output_dir": "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_77_16/run_20261212_projects_v1",
+    "timing_status": "unverified_fps_conflict",
+    "peak_joint": "right_shoulder_pitch_joint",
+    "max_joint_velocity_rad_s": 14.96299968253028,
+    "source_frame_pair": [
+      132,
+      134
+    ],
+    "position_residual_mean_m": 0.05337390844735815,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:139_16",
+    "output_dir": "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_139_16/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_shoulder_pitch_joint",
+    "max_joint_velocity_rad_s": 14.02604072349821,
+    "source_frame_pair": [
+      130,
+      132
+    ],
+    "position_residual_mean_m": 0.05517849457650424,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:128_11",
+    "output_dir": "projects/07_side_roll/outputs/unitree_g1/cmu_128_11/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_shoulder_pitch_joint",
+    "max_joint_velocity_rad_s": 12.283865445852118,
+    "source_frame_pair": [
+      88,
+      90
+    ],
+    "position_residual_mean_m": 0.0530309867643215,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:140_04",
+    "output_dir": "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_140_04/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_wrist_roll_joint",
+    "max_joint_velocity_rad_s": 11.942669509748807,
+    "source_frame_pair": [
+      278,
+      280
+    ],
+    "position_residual_mean_m": 0.04991334156734467,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:113_08",
+    "output_dir": "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_113_08/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_wrist_yaw_joint",
+    "max_joint_velocity_rad_s": 11.731031114629765,
+    "source_frame_pair": [
+      1540,
+      1542
+    ],
+    "position_residual_mean_m": 0.06520163063155521,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:140_08",
+    "output_dir": "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_140_08/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "left_shoulder_pitch_joint",
+    "max_joint_velocity_rad_s": 11.172253711335204,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.052057000841002746,
+    "quality_status": "pending_review"
+  },
+  {
+    "motion_id": "cmu:140_02",
+    "output_dir": "projects/10_fall_and_get_up/outputs/unitree_g1/cmu_140_02/run_20261212_projects_v1",
+    "timing_status": "metadata_agree_not_independently_verified",
+    "peak_joint": "right_hip_roll_joint",
+    "max_joint_velocity_rad_s": 10.032184315507974,
+    "source_frame_pair": [
+      0,
+      2
+    ],
+    "position_residual_mean_m": 0.05178143102805882,
+    "quality_status": "pending_review"
+  }
+]

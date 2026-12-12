@@ -16,6 +16,16 @@
 
 完整能力验收、边界与阶段路线见 [项目宗旨与研究路线](docs/项目宗旨与研究路线.md)。后续工程与实验遵循本宗旨。
 
+学习从 [第 1 课：动作数据怎样让人体走起来](docs/学习01_动作参数与人体FK.md) 开始：先看简单行走与单帧关节位置，理解 FK，再逐步解释已有 GMR 实验。工程结果作为教材，学习按用户掌握的节奏推进。
+
+随后阅读 [第 2 课：可视化流程与训练参考动作判断](docs/学习02_可视化原理与训练参考动作判断.md)，区分逐帧指定姿态、数值/几何筛查和受控动力学跟踪各自能支持的结论。
+
+当前重点学习质量验收与问题诊断，持续记录在[本批动作排查记录](docs/质量排查/run_20261212_projects_v1/排查记录.md)。每次围绕一个现象补充证据、原因假设、验证过程与结论。
+
+当前按[逐组排查进度](docs/质量排查/run_20261212_projects_v1/逐组排查进度.md)先分析和处理十类数据问题，暂不新增可视化；第一组未解决前不推进第二组。
+
+十类结果的[整体筛查与完整可视化](docs/质量排查/run_20261212_projects_v1/整体筛查与完整可视化.md)提供全部动作的逐帧网格播放入口与复查位置。数值触发条件用于排查，当前尚未批准动作质量或训练适用性。
+
 ## 2. Main Objectives
 
 - Acquire and inspect human motion datasets.
@@ -132,10 +142,18 @@ SuperMimic is a downstream motion learning and control project.
 
 ## 10. Project Status
 
-Current Stage: G1 Kinematics and Single-Motion Baseline Experiments.
+Current Stage: G1 Kinematics, Baseline Diagnosis and Classified Candidate Retargeting.
 
 Data preparation is complete; see [the data guide](docs/CMU_数据准备使用说明.md). The complete CMU library is on D:, with full candidate copies in `projects/<category>/motions/`. Formal research starts with a simple G1 walking control baseline; the ten difficult motion categories remain the research targets. Each experiment records data/model/configuration hashes, time sampling, FK/IK diagnostics, outputs and limitations in `experiments/`.
 
 The first baseline is complete: [Experiment 0001 — G1 walking and wrist diagnosis](experiments/0001_g1_walk_baseline/README.md). It has finite outputs and passes sampled joint limits, but a wrist velocity peak also appears alongside substantial source-human wrist rotation. It is a diagnostic baseline, not an accepted robot motion or dynamics result.
 
+[Experiment 0002 — right-wrist orientation cost control](experiments/0002_right_wrist_weight/README.md) reproduced that baseline exactly. Scaling only the right-wrist orientation costs by 0.1 reduced its yaw velocity peak by 62.39%, while increasing mean orientation error from 1.24° to 8.17°. This records a tracking/smoothness tradeoff on one clip, not a general parameter recommendation.
+
 G1, K1 and all three SMPL-X body models have passed loading checks; see [model setup](docs/模型配置说明.md). This does not establish motion quality or physical feasibility. K1 remains deferred. Locally installed SMPL-X weights came from the user's download and are excluded from Git.
+
+[Experiment 0003](experiments/0003_projects_g1/README.md) applies the original G1 mapping to the complete candidates in the ten `projects/` categories. Classified robot exports live in `projects/<category>/outputs/unitree_g1/<motion>/<batch>/`, with a central run index, source/version hashes and separate label, timing and quality status. See [output formats and workflow](docs/动作重定向输出与索引.md). Full robot motion exports remain local, subject to source-data licensing.
+
+Current quality-review decisions are recorded in [the review tracker](docs/质量排查/run_20261212_projects_v1/逐组排查进度.md). The 88_05 input has a verified 60 FPS clock, but its local refit was rejected for promotion after comparison with original fit predictions; the suspect observation interval remains unresolved. Revised 88_05/90_19 robot candidates pass sampled foot nonpenetration only, with other checks pending. The separately requested 85_14 assessment rejects its current full G1 export as a training reference because of large joint steps and ground penetration. None of these results is approved for training or real-robot execution.
+
+GitHub synchronization includes code, templates, configurations, indexes, aggregate reports and review documents. Full NPZ/PKL motions, model weights, per-frame diagnostics and rendered videos remain local under the exclusions above; links to those local artifacts require the licensed local workspace.

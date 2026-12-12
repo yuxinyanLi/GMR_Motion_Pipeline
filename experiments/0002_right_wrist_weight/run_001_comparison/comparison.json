@@ -1,0 +1,81 @@
+{
+  "status": "paired_control_verified",
+  "factor": "right-wrist orientation residual costs scaled by 0.1 in both IK stages",
+  "comparison_code_sha256": "04f15ce7defc91b6ca675ed165b7a06463e4f36d40c1fcb7bf2ebc4628de88b5",
+  "input_trace_sha256": {
+    "experiments\\0002_right_wrist_weight\\run_001_baseline": "5caff6434b594eb2cb1eb7178f66a1ab960e8ec410f90574da6e23dd61915cff",
+    "experiments\\0002_right_wrist_weight\\run_001_low_weight": "1468acafdd77cad227da5f6b745858bc52812eab76a1e1670c1b8d88edc98c4c"
+  },
+  "mapping_changes": [
+    {
+      "path": "/ik_match_table1/right_wrist_yaw_link/2",
+      "baseline": 10,
+      "treatment": 1.0
+    },
+    {
+      "path": "/ik_match_table2/right_wrist_yaw_link/2",
+      "baseline": 5,
+      "treatment": 0.5
+    }
+  ],
+  "baseline_run": "experiments\\0002_right_wrist_weight\\run_001_baseline",
+  "treatment_run": "experiments\\0002_right_wrist_weight\\run_001_low_weight",
+  "reference_qpos_max_abs_difference": 0.0,
+  "identical_input_traces": true,
+  "baseline_metrics": {
+    "right_wrist_yaw_peak_rad_s": 20.120250358278216,
+    "right_wrist_all_joints_peak_rad_s": 20.120250358278216,
+    "right_wrist_body_angular_speed_peak_rad_s": 19.272399687346145,
+    "left_wrist_yaw_peak_rad_s": 4.396119724216469,
+    "all_joints_peak_rad_s": 20.120250358278216,
+    "right_wrist_position_mean_m": 0.0783664598010112,
+    "right_wrist_position_p95_m": 0.0915907683814019,
+    "right_wrist_orientation_mean_deg": 1.2432192681370007,
+    "right_wrist_orientation_p95_deg": 1.5994844668676658,
+    "right_wrist_orientation_max_deg": 1.7342107885235172,
+    "all_body_position_mean_m": 0.06048616145580454,
+    "max_joint_limit_violation_rad": 0.0,
+    "right_ankle_pitch_peak_rad_s": 8.809107272503763
+  },
+  "treatment_metrics": {
+    "right_wrist_yaw_peak_rad_s": 7.567487739227763,
+    "right_wrist_all_joints_peak_rad_s": 7.567487739227763,
+    "right_wrist_body_angular_speed_peak_rad_s": 7.4428145103605665,
+    "left_wrist_yaw_peak_rad_s": 4.898865906876751,
+    "all_joints_peak_rad_s": 8.796234715560704,
+    "right_wrist_position_mean_m": 0.07607296374803219,
+    "right_wrist_position_p95_m": 0.08899965566294833,
+    "right_wrist_orientation_mean_deg": 8.174306171265329,
+    "right_wrist_orientation_p95_deg": 11.67063194497737,
+    "right_wrist_orientation_max_deg": 27.767058781935265,
+    "all_body_position_mean_m": 0.060385036969407405,
+    "max_joint_limit_violation_rad": 0.0,
+    "right_ankle_pitch_peak_rad_s": 8.796234715560704
+  },
+  "right_wrist_yaw_peak_reduction_percent": 62.38869991936149,
+  "original_peak_event": {
+    "output_frames": [
+      49,
+      50
+    ],
+    "source_frames": [
+      196,
+      200
+    ],
+    "baseline_yaw_velocity_rad_s": -20.120250358278216,
+    "treatment_yaw_velocity_rad_s": -7.567487739227763
+  },
+  "metric_definitions": {
+    "position": "Distance from G1 wrist body origin to identical scaled/offset human target",
+    "orientation": "Geodesic rotation residual against the same human target, independent of its optimization weight",
+    "joint_velocity": "Unfiltered finite difference over output timestamps",
+    "body_angular_speed": "Geodesic difference of robot wrist body global rotations per output timestep"
+  },
+  "limitations": [
+    "One clip and one weight level; not a general conclusion",
+    "A smaller joint velocity can be accompanied by weaker orientation tracking",
+    "Single joint speed is different from physical wrist-body angular speed",
+    "No filtering, contact, collision, dynamics, K1 or RL tests",
+    "Changing a task cost also changes its error-dependent LM contribution in Mink"
+  ]
+}

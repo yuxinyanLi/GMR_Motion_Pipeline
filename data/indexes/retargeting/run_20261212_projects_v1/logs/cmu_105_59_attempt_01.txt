@@ -1,0 +1,6 @@
+Human FK: 156 samples from 312 original frames
+[GMR] Robot Degrees of Freedom (DoF) names and their order:
+[GMR] Robot Body names and their IDs:
+[GMR] Robot Motor (Actuator) names and their IDs:
+G1 IK 100/156
+{"output": "C:\\Users\\tatak\\Projects\\GMR_Motion_Pipeline\\projects\\03_flip_360\\outputs\\unitree_g1\\cmu_105_59\\run_20261212_projects_v1", "frames": 156, "metrics": {"all_finite": true, "max_joint_limit_violation_rad": 1.1102230246251565e-16, "position_residual_mean_m": 0.07294518482230913, "position_residual_p95_m": 0.1339180596507759, "orientation_residual_mean_deg": 8.0419678685953, "max_joint_velocity_rad_s": 25.731486379603535, "root_quaternion_max_norm_error": 1.1102230246251565e-15}}

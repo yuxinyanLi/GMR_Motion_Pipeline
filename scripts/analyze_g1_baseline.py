@@ -27,7 +27,7 @@ def main():
           'times_s':[float(t[frame]),float(t[frame+1])],
           'velocity_rad_s':float(velocity[frame,joint]),
           'angle_step_deg':float(np.degrees(q[frame+1,joint+7]-q[frame,joint+7]))}
-    mapping=json.loads((PROJECT/'configs/retargeting/smplx_to_g1.json').read_text(encoding='utf-8'))
+    mapping=json.loads((PROJECT/report.get('ik_config_path','configs/retargeting/smplx_to_g1.json')).read_text(encoding='utf-8'))
     candidate_body=peak['joint'].removesuffix('_joint')+'_link'
     entry=mapping['ik_match_table2'].get(candidate_body)
     if entry and entry[0] in human_names:
@@ -41,7 +41,9 @@ def main():
         if j<local.shape[1]:
             with np.load(a.run/'trace.npz',allow_pickle=False) as trace:
                 parents=trace['human_parents']
-                peak['human_wrist_position_step_m']=float(np.linalg.norm(trace['human_positions_m'][frame+1,j]-trace['human_positions_m'][frame,j]))
+                peak['human_joint_position_step_m']=float(np.linalg.norm(trace['human_positions_m'][frame+1,j]-trace['human_positions_m'][frame,j]))
+                if 'wrist' in entry[0]:
+                    peak['human_wrist_position_step_m']=peak['human_joint_position_step_m']
             native=[]
             for source_index in range(int(indices[frame]),int(indices[frame+1])+1):
                 world=[]
@@ -65,16 +67,19 @@ def main():
     for relative,digest in report['input_hashes'].items():
         source=PROJECT/relative
         if source.suffix=='.pkl':continue  # Licensed body model remains referenced by hash, not duplicated.
+        target=snapshot/relative
+        if target.is_file() and hashlib.sha256(target.read_bytes()).hexdigest()==digest:
+            continue
         if hashlib.sha256(source.read_bytes()).hexdigest()!=digest:
             raise ValueError(f'Input changed since the run; cannot snapshot as original: {source}')
-        target=snapshot/relative;target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source,target)
+        target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source,target)
     for relative in ('third_party/GMR/LICENSE','third_party/GMR/assets/unitree_g1/LICENSE'):
         source=PROJECT/relative
         if source.is_file():
             target=snapshot/relative;target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source,target)
     result={'peak_joint_velocity':peak,'body_position_residuals':per_body,
         'observations':['No joint-limit violation does not imply temporal smoothness',
-            'Human target orientation also changes substantially at the wrist peak; do not attribute this event solely to IK',
+            'Compare the measured source-body rotation at the peak before assigning the event to IK or input motion',
             'A 3D human orientation angle and a single robot joint angle are different metrics, not a causal equivalence'],
         'hypotheses_not_yet_verified':['Real wrist movement versus source fitting noise needs motion review',
             'Wrist orientation costs may transmit source rotation variability',

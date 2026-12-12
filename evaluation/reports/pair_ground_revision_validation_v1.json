@@ -1,0 +1,128 @@
+{
+  "created_at_utc": "2026-12-12T11:50:17.511330+00:00",
+  "code_sha256": "b8e4e90052a63249fef3be2bc38744902e0422ad095c81d77facd5f7a42f3e28",
+  "robot_xml_sha256": "943eb0d5e24dad6cb029d3331daf85c139c8f5d8ce9c62e751e3ff69a0e44416",
+  "foot_mesh_vertex_counts": [
+    6543,
+    6547
+  ],
+  "constraint_convex_hull_vertex_count": 2483,
+  "cases": {
+    "88_05": {
+      "run": "projects\\01_run_up_backflip\\outputs\\unitree_g1\\cmu_88_05\\run_20261212_pair_ground_v2",
+      "frames": 149,
+      "fps": 60,
+      "first_last_source_indices": [
+        0,
+        148
+      ],
+      "timestamp_span_s": 2.466666666666667,
+      "all_source_samples_expected_by_stride_retained": true,
+      "npz_trace_pickle_agree": true,
+      "human_and_mapped_position_targets_byte_equal_to_parent": true,
+      "independent_full_mesh_min_clearance_m": 0.004566271576443889,
+      "left_right_min_clearance_m": [
+        0.004566271576443889,
+        0.004956836235775433
+      ],
+      "sampled_foot_penetration_frames": 0,
+      "fk_max_abs_difference_m": 0.0,
+      "max_joint_limit_violation_rad": 0.0,
+      "max_joint_step_deg": 31.238682674593683,
+      "peak_joint": "left_wrist_yaw_joint",
+      "peak_source_pair": [
+        60,
+        61
+      ],
+      "peak_review_time_s": [
+        1.0,
+        1.0166666666666666
+      ],
+      "corresponding_human_joint": "left_wrist",
+      "human_world_orientation_step_deg_at_peak": 125.17385627063635,
+      "file_hashes": {
+        "category.json": "b305f8835e5a4a288789f1d8d1fa112e4880726fe2b3cdbc4743c8184f1ec2c4",
+        "frames.csv": "8cf750d7c6fa412a5736ae339c36ead9e923780ef1964984ab53a50f50b83a18",
+        "integrity.json": "b432f9fd8188f4dadf7b272e3c25c41344c9d88ab06dad0a3ef5e05638d45e0d",
+        "mapping.json": "72c1288b83f47a29136e28be9acd7a6211ee856330f62cedadc60e0aa1694dfe",
+        "mapping_errors.csv": "c4a6fb642cf1aa848b5dfc763eee21aaebb9e6c85d22a3e596b6e60a17645fc6",
+        "profile.json": "592e0ab5594fe23dce9123468391a48dfad69481ff512e98f301076f6149f87f",
+        "report.json": "1b1b4dd5c124d55b4a85eae93e4b1e80cfe5285a2ab3c49065fe7c9204a58f4b",
+        "robot_motion.npz": "a4f73fa6e3ae65a98bde961cf82ab97664a6ea977e2a65727e1d80b2f89bc7f6",
+        "robot_motion.pkl": "a49a25db6488f8747ca39ab91065e994f04d6169d790e08956b4861c330ea5e7",
+        "trace.npz": "943c7be907321f02860bfd2541452fa50a1a922a6d744d24843d9fc43b0fa89c"
+      },
+      "quality_status": "pending_review"
+    },
+    "90_19": {
+      "run": "projects\\01_run_up_backflip\\outputs\\unitree_g1\\cmu_90_19\\run_20261212_pair_ground_v2",
+      "frames": 520,
+      "fps": 60,
+      "first_last_source_indices": [
+        0,
+        1038
+      ],
+      "timestamp_span_s": 8.65,
+      "all_source_samples_expected_by_stride_retained": true,
+      "npz_trace_pickle_agree": true,
+      "human_and_mapped_position_targets_byte_equal_to_parent": true,
+      "independent_full_mesh_min_clearance_m": 0.004674511022410448,
+      "left_right_min_clearance_m": [
+        0.004674511022410448,
+        0.004941748936052218
+      ],
+      "sampled_foot_penetration_frames": 0,
+      "fk_max_abs_difference_m": 0.0,
+      "max_joint_limit_violation_rad": 2.220446049250313e-16,
+      "max_joint_step_deg": 21.93483421247323,
+      "peak_joint": "right_shoulder_pitch_joint",
+      "peak_source_pair": [
+        844,
+        846
+      ],
+      "peak_review_time_s": [
+        7.033333333333333,
+        7.05
+      ],
+      "corresponding_human_joint": "right_shoulder",
+      "human_world_orientation_step_deg_at_peak": 1.599045721225383,
+      "file_hashes": {
+        "category.json": "b3f9161a0eca5da3c33e2979d54a1e3e45819680976469e68a03aab9002ec1b7",
+        "frames.csv": "a7ef7ca5b0645468de161db35a6653eb185dde1caf7ffe610b06e4ae9c260922",
+        "integrity.json": "0fafba3711d9e6d82c023195e784716d5bd9a47cdc357d283e2718b107b4ad81",
+        "mapping.json": "9b1d73ec69477d64fec20daba06cde38ffe7a0aa87ee916132719be47203a5ff",
+        "mapping_errors.csv": "951668ff96fba9f0551e1fc0731d332cf9d28ad66d738f9b5468cfa4fd6b3842",
+        "profile.json": "78493384ae788a2f28fb95c03dac65e48b9557e6ec583bfd9f222420db1180e0",
+        "report.json": "b86e379c4b7b52cca3d5568447645e3de821884b560f9155ebc9b37513c1dd0b",
+        "robot_motion.npz": "7c32450852383f6da6a1a17e4813f6839dde55ff31db269a4e247d333bca07f1",
+        "robot_motion.pkl": "895ca5520b410cfa205b9afecf8133b9bc080573a498165d820de319b83a74d8",
+        "trace.npz": "a02377aaa302a8ef8c1b73278db75239fe8c663bbd93bde63dc081040163d783"
+      },
+      "quality_status": "pending_review"
+    }
+  },
+  "constraint_validation": {
+    "finite_difference_step": 1e-07,
+    "jacobian_max_abs_error_by_dof": {
+      "2": 5.26355847796367e-10,
+      "10": 3.010547366955052e-10
+    },
+    "penetrating_pose_requires_recovery": true,
+    "positive_root_z_recovery_satisfies_inequalities": true
+  },
+  "environment": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "mujoco": "4.1.0",
+    "mink": "1.4.0",
+    "daqp": "0.12.0"
+  },
+  "scope": "Full sampled foot meshes, export integrity, source timing retention, FK, joint limits; no dynamics",
+  "limitations": [
+    "5 mm is the linearized target; exact minima are measured after nonlinear FK",
+    "No support/contact-phase, sliding, whole-body self-collision or continuous-time approval",
+    "Large source wrist rotation is not proof that the human fit is correct",
+    "No new videos; existing videos belong to earlier versions",
+    "No motion outside 88_05 and 90_19 was examined or changed"
+  ]
+}

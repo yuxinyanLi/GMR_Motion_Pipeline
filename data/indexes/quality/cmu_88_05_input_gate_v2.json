@@ -1,0 +1,22 @@
+{
+  "motion_id": "cmu:88_05",
+  "status": "input_gate_failed",
+  "source_sha256": "d77dbeec8f856d3205bc51fba996d4d7575023a77cb2b80642880d8044f2999e",
+  "time_verified_fps": 60,
+  "suspect_source_frames_inclusive": [
+    51,
+    60
+  ],
+  "boundary_source_frames": [
+    50,
+    61
+  ],
+  "previous_refit_decision": "rejected_for_input_promotion",
+  "approved_for_training_reference": false,
+  "approved_as_verified_full_clip_input": false,
+  "frames_outside_window_automatically_approved": false,
+  "source_and_all_prior_files_preserved": true,
+  "evidence": "evaluation\\reports\\cmu88_observation_gap_v1.json",
+  "evidence_sha256": "d7b3c9b5b5c2f695e8a257765e2f6406d0d8abea10266381fd1bbfa9447d838f",
+  "execution_note": "This records a manual quality decision; existing GMR scripts do not automatically consume this file. No input/output batch index was rewritten."
+}

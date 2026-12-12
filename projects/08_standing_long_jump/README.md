@@ -1,6 +1,6 @@
 # 08 立定跳远 / Standing Long Jump
 
-本目录只准备候选数据，尚未运行 GMR。
+本目录保存完整人体候选数据；G1 初步重定向结果按 `outputs/unitree_g1/<动作编号>/<批次>/` 保存，均待质量审核。总索引与文件格式见[输出规范](../../docs/动作重定向输出与索引.md)。
 
 - 描述检索候选：22 条；优先候选：5 条。
 - 证据状态：`related_only`，全部 `review_status=unreviewed`。

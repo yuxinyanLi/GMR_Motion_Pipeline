@@ -1,0 +1,287 @@
+{
+  "created_at_utc": "2026-12-12T12:29:47.457046+00:00",
+  "motion_id": "cmu:85_14",
+  "question": "Is the existing full 85_14 G1 export ready to be admitted as a training reference?",
+  "status": "NOT_ACCEPTED_AS_TRAINING_REFERENCE",
+  "scope": "Read-only exception explicitly requested by user; no modification or tuning of this or other motions",
+  "code_sha256": "c7c828493024abafd91e7dee1ba410874b7adb58b72e397dd6a54febea1f5b94",
+  "source": "projects\\06_multiple_backflips\\motions\\85_14_stageii.npz",
+  "source_sha256": "ed06ba19a6e2ad73591e91d283685929b3a801adb60e94c92cd5d61db1598276",
+  "run": "projects\\06_multiple_backflips\\outputs\\unitree_g1\\cmu_85_14\\run_20261212_projects_v1",
+  "trace_sha256": "5afb71e2cc07c41ca27ee329cdfebf646fec4a78333f84e881742df3a6102a2e",
+  "report_sha256": "49197eb1c256aabab84ce25abc1988af4897eb47d202a6f7ca8bba5f4ac75855",
+  "input_hash_matches_current": {
+    "data\\indexes\\retargeting\\run_20261212_projects_v1\\configs\\cmu_85_14.json": true,
+    "third_party\\GMR\\assets\\unitree_g1\\g1_mocap_29dof.xml": true,
+    "configs\\retargeting\\smplx_to_g1.json": true,
+    "scripts\\run_g1_baseline.py": true,
+    "motion_pipeline\\smplx_adapter.py": true,
+    "third_party\\GMR\\general_motion_retargeting\\motion_retarget.py": true,
+    "third_party\\GMR\\general_motion_retargeting\\params.py": true,
+    "assets\\body_models\\smplx\\SMPLX_MALE.pkl": true
+  },
+  "gmr_commit": "25f56db79ac411258b377b6d4ccba0c8ff3372ac",
+  "conventions": {
+    "units": "meters and radians",
+    "world_axis": "Z up (AMASS/GMR assumption)",
+    "trace_quaternion": "wxyz",
+    "pkl_root_rot": "xyzw",
+    "human_orientation": "parent-global rotation * local rotation",
+    "joint_order": [
+      "left_hip_pitch_joint",
+      "left_hip_roll_joint",
+      "left_hip_yaw_joint",
+      "left_knee_joint",
+      "left_ankle_pitch_joint",
+      "left_ankle_roll_joint",
+      "right_hip_pitch_joint",
+      "right_hip_roll_joint",
+      "right_hip_yaw_joint",
+      "right_knee_joint",
+      "right_ankle_pitch_joint",
+      "right_ankle_roll_joint",
+      "waist_yaw_joint",
+      "waist_roll_joint",
+      "waist_pitch_joint",
+      "left_shoulder_pitch_joint",
+      "left_shoulder_roll_joint",
+      "left_shoulder_yaw_joint",
+      "left_elbow_joint",
+      "left_wrist_roll_joint",
+      "left_wrist_pitch_joint",
+      "left_wrist_yaw_joint",
+      "right_shoulder_pitch_joint",
+      "right_shoulder_roll_joint",
+      "right_shoulder_yaw_joint",
+      "right_elbow_joint",
+      "right_wrist_roll_joint",
+      "right_wrist_pitch_joint",
+      "right_wrist_yaw_joint"
+    ]
+  },
+  "time": {
+    "source_fps": 120.0,
+    "original_cmu_fps": 120.0,
+    "timing_status": "metadata_agree_not_independently_verified",
+    "timing_policy": "Use NPZ declared time without asserting original CMU time is correct",
+    "target_fps": 60,
+    "source_frames": 2969,
+    "output_frames": 1485,
+    "first_source_index": 0,
+    "last_source_index": 2968,
+    "timestamp_span_s": 24.733333333333334,
+    "stride": 2
+  },
+  "source_finite_and_layout_consistent": true,
+  "export_npz_trace_pickle_agree": true,
+  "whole_clip_sampling_preserved": true,
+  "robot_fk_max_abs_difference_m": 0.0,
+  "max_quaternion_norm_error": 1.1102230246251565e-15,
+  "max_joint_limit_violation_rad": 1.6653345369377348e-16,
+  "motion": {
+    "max_joint_step_deg": 88.04498146322949,
+    "peak_joint": "right_shoulder_roll_joint",
+    "peak_source_pair": [
+      2606,
+      2608
+    ],
+    "peak_output_pair": [
+      1303,
+      1304
+    ],
+    "peak_time_s": 21.716666666666665,
+    "mapped_human_body_at_peak": null,
+    "human_world_orientation_step_at_peak_deg": null,
+    "intervals_ge30deg": 3,
+    "intervals_ge30deg_after_first_three": 3,
+    "max_step_after_first_three_deg": 88.04498146322949,
+    "peak_after_first_three_joint": "right_shoulder_roll_joint",
+    "peak_after_first_three_source_pair": [
+      2606,
+      2608
+    ],
+    "max_joint_velocity_rad_s": 92.20048898342935,
+    "max_root_step_m": 0.05347073323400743,
+    "max_root_rotation_step_deg": 14.106818964787108
+  },
+  "geometry": {
+    "foot_mesh_min_height_m": -0.038293012959589715,
+    "left_right_min_height_m": [
+      -0.033587845114620075,
+      -0.038293012959589715
+    ],
+    "frames_foot_below_minus1mm": 617,
+    "frames_foot_below_minus1cm": 302,
+    "worst_foot_output_frame": 720,
+    "worst_foot_source_frame": 1440,
+    "worst_foot_time_s": 12.0,
+    "all_mesh_min_height_m": -0.08165460924350348,
+    "configured_self_contact_frames_below_minus1mm": 151,
+    "configured_self_contact_pairs": {
+      "left_hip_yaw_link|right_hip_yaw_link": {
+        "contact_occurrences": 64,
+        "minimum_contact_distance_m": -0.0680265000851656,
+        "first_output_frame": 58
+      },
+      "left_knee_link|right_hip_yaw_link": {
+        "contact_occurrences": 41,
+        "minimum_contact_distance_m": -0.07588723066196923,
+        "first_output_frame": 58
+      },
+      "left_hip_roll_link|pelvis": {
+        "contact_occurrences": 186,
+        "minimum_contact_distance_m": -0.008013265443963326,
+        "first_output_frame": 204
+      },
+      "pelvis|right_hip_roll_link": {
+        "contact_occurrences": 131,
+        "minimum_contact_distance_m": -0.012624300702484844,
+        "first_output_frame": 215
+      },
+      "left_knee_link|right_ankle_roll_link": {
+        "contact_occurrences": 3,
+        "minimum_contact_distance_m": -0.031138633612621827,
+        "first_output_frame": 644
+      },
+      "left_shoulder_roll_link|torso_link": {
+        "contact_occurrences": 14,
+        "minimum_contact_distance_m": -0.0077331443646315974,
+        "first_output_frame": 750
+      },
+      "left_hip_yaw_link|right_knee_link": {
+        "contact_occurrences": 65,
+        "minimum_contact_distance_m": -0.07517515714852843,
+        "first_output_frame": 842
+      },
+      "left_knee_link|right_knee_link": {
+        "contact_occurrences": 98,
+        "minimum_contact_distance_m": -0.07213909153835142,
+        "first_output_frame": 844
+      },
+      "left_knee_link|right_ankle_pitch_link": {
+        "contact_occurrences": 2,
+        "minimum_contact_distance_m": -0.011944898507651583,
+        "first_output_frame": 981
+      },
+      "left_hip_pitch_link|left_wrist_pitch_link": {
+        "contact_occurrences": 3,
+        "minimum_contact_distance_m": -0.0017628449865045813,
+        "first_output_frame": 1141
+      },
+      "right_shoulder_yaw_link|torso_link": {
+        "contact_occurrences": 15,
+        "minimum_contact_distance_m": -0.027303318902136296,
+        "first_output_frame": 1306
+      },
+      "right_hip_roll_link|right_wrist_yaw_link": {
+        "contact_occurrences": 8,
+        "minimum_contact_distance_m": -0.02793090799386332,
+        "first_output_frame": 1307
+      },
+      "right_hip_roll_link|right_wrist_pitch_link": {
+        "contact_occurrences": 4,
+        "minimum_contact_distance_m": -0.01454345532801561,
+        "first_output_frame": 1308
+      },
+      "right_elbow_link|torso_link": {
+        "contact_occurrences": 1,
+        "minimum_contact_distance_m": -0.006122020886071073,
+        "first_output_frame": 1308
+      },
+      "right_hip_yaw_link|right_wrist_yaw_link": {
+        "contact_occurrences": 2,
+        "minimum_contact_distance_m": -0.0041619145997344375,
+        "first_output_frame": 1309
+      }
+    }
+  },
+  "tracking_table2": {
+    "pelvis": {
+      "position_mean_m": 0.024547892349557503,
+      "position_p95_m": 0.04190000679647075,
+      "orientation_mean_deg": 13.362118699060058
+    },
+    "left_hip_roll_link": {
+      "position_mean_m": 0.09221506999301607,
+      "position_p95_m": 0.11304660257242576,
+      "orientation_mean_deg": 18.594605525058324
+    },
+    "left_knee_link": {
+      "position_mean_m": 0.0806025035184042,
+      "position_p95_m": 0.12223024052266165,
+      "orientation_mean_deg": 10.919385153623079
+    },
+    "left_toe_link": {
+      "position_mean_m": 0.01760896108091741,
+      "position_p95_m": 0.039812868396852774,
+      "orientation_mean_deg": 1.2083771049857037
+    },
+    "right_hip_roll_link": {
+      "position_mean_m": 0.09049638408820244,
+      "position_p95_m": 0.11499270804325304,
+      "orientation_mean_deg": 23.216365350129
+    },
+    "right_knee_link": {
+      "position_mean_m": 0.09754750630066589,
+      "position_p95_m": 0.12053099854875843,
+      "orientation_mean_deg": 9.121920414644437
+    },
+    "right_toe_link": {
+      "position_mean_m": 0.021226116388017725,
+      "position_p95_m": 0.04696859047642386,
+      "orientation_mean_deg": 1.972602849712449
+    },
+    "torso_link": {
+      "position_mean_m": 0.20572810813932893,
+      "position_p95_m": 0.24114706736869776,
+      "orientation_mean_deg": 5.458339605970412
+    },
+    "left_shoulder_yaw_link": {
+      "position_mean_m": 0.11064716684463992,
+      "position_p95_m": 0.1488462666455072,
+      "orientation_mean_deg": 12.010983916270957
+    },
+    "left_elbow_link": {
+      "position_mean_m": 0.09051976723017882,
+      "position_p95_m": 0.13520179240662053,
+      "orientation_mean_deg": 12.118837774424206
+    },
+    "left_wrist_yaw_link": {
+      "position_mean_m": 0.07966222602959755,
+      "position_p95_m": 0.13614711729811832,
+      "orientation_mean_deg": 1.5042510148884953
+    },
+    "right_shoulder_yaw_link": {
+      "position_mean_m": 0.11598342528694035,
+      "position_p95_m": 0.15049963320020363,
+      "orientation_mean_deg": 12.41526002240625
+    },
+    "right_elbow_link": {
+      "position_mean_m": 0.0787380010467284,
+      "position_p95_m": 0.12961288661459486,
+      "orientation_mean_deg": 12.437816220177076
+    },
+    "right_wrist_yaw_link": {
+      "position_mean_m": 0.07680433845844681,
+      "position_p95_m": 0.13805542841237337,
+      "orientation_mean_deg": 1.3000622428225093
+    }
+  },
+  "label_status": "unreviewed: BreakSequencewithFlips does not establish multiple consecutive backflips",
+  "review_thresholds": {
+    "joint_step_deg": 30,
+    "foot_penetration_m": 0.001,
+    "note": "Review triggers, not hardware/actuator or training admission standards"
+  },
+  "limitations": [
+    "No original C3D clock verification; declared metadata agrees at 120 Hz",
+    "No exact full-body triangle intersection test; configured collision proxies are incomplete",
+    "No foot/hand support-phase, sliding or dynamic tracking validation",
+    "No semantic approval, new visualization, filtering, cutting, IK or training"
+  ],
+  "environment": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "mujoco": "4.1.0"
+  }
+}

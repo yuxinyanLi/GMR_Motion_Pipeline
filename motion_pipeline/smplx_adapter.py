@@ -10,7 +10,7 @@ from smplx.joint_names import JOINT_NAMES
 import torch
 
 
-def load_human_frames(path, body_spec, project, frame_indices, batch_size=16):
+def load_human_frames(path, body_spec, project, frame_indices, batch_size=16, model_cache=None):
     fields = ('betas', 'root_orient', 'pose_body', 'trans')
     with np.load(path, allow_pickle=False) as data:
         gender = str(data['gender'].item())
@@ -19,10 +19,16 @@ def load_human_frames(path, body_spec, project, frame_indices, batch_size=16):
         raise ValueError('Non-finite source motion values')
     if arrays['betas'].shape != (body_spec['num_betas'],):
         raise ValueError('Source betas do not match configured body model')
-    model = smplx.create(str(project/body_spec['model_root']), model_type='smplx',
-        gender=gender, ext=body_spec['extension'], num_betas=body_spec['num_betas'],
-        use_pca=False, batch_size=1)
-    model.eval()
+    cache_key = (str((project/body_spec['model_root']).resolve()), gender,
+                 body_spec['extension'], body_spec['num_betas'])
+    model = model_cache.get(cache_key) if model_cache is not None else None
+    if model is None:
+        model = smplx.create(str(project/body_spec['model_root']), model_type='smplx',
+            gender=gender, ext=body_spec['extension'], num_betas=body_spec['num_betas'],
+            use_pca=False, batch_size=1)
+        model.eval()
+        if model_cache is not None:
+            model_cache[cache_key] = model
     parents = model.parents.cpu().numpy()
     names = JOINT_NAMES[:len(parents)]
     frames, positions, quaternions = [], [], []

@@ -1,0 +1,67 @@
+{
+  "status": "clock_verified_from_original_c3d",
+  "created_at_utc": "2026-12-12T11:01:52.039219+00:00",
+  "question": "Does the AMASS file use the original native marker sequence and an incorrect FPS declaration?",
+  "hypothesis": "Identical marker samples and frame counts plus agreeing C3D rates establish the native clock without guessing from playback",
+  "source_url": "https://mocap.cs.cmu.edu/subjects/88/88_05.c3d",
+  "c3d_path": "evaluation\\diagnostics\\group01_source_c3d_v1\\88_05.c3d",
+  "c3d_sha256": "e8cffb423c1a095a7b3ac540082bbcb2a77cd6ac3b4ee9557562dfe5cc6f47da",
+  "header_rate": 60.0,
+  "point_rate": 60.0,
+  "c3d_absolute_frame_range": [
+    122,
+    270
+  ],
+  "frames": 149,
+  "c3d_marker_count": 43,
+  "matched_marker_count": 41,
+  "matched_coordinates": 18327,
+  "max_marker_difference_m": 0.0,
+  "label_aliases": {
+    "RBAC": "RBAK",
+    "LWRA": "LIWR",
+    "LWRB": "LOWR",
+    "RWRA": "RIWR",
+    "RWRB": "ROWR"
+  },
+  "original_npz_sha256": "ad166255cae466b54b51cd56e4ad658227ce7783acd63a5bd92af5f1288260fd",
+  "original_npz_declared_fps": 120.0,
+  "corrected_fps": 60.0,
+  "corrected_timestamp_span_s": 2.466666666666667,
+  "corrected_duration_count_over_rate_s": 2.4833333333333334,
+  "derived_path": "projects\\01_run_up_backflip\\derived\\cmu_88_05\\timing_60fps_v1\\88_05_stageii.npz",
+  "derived_sha256": "d77dbeec8f856d3205bc51fba996d4d7575023a77cb2b80642880d8044f2999e",
+  "changed_entries": [
+    "mocap_frame_rate.npy",
+    "mocap_time_length.npy"
+  ],
+  "untouched_npy_hashes": {
+    "gender.npy": "6dc3d9751872501c52b2071d34774aade636acc381040d90566b8f08d4c91902",
+    "surface_model_type.npy": "006d843b171f7a13de341e29ddd08e2c9f9fb8171e6d81c19051c83b9efd9c8b",
+    "markers_latent.npy": "fdec201b268c16d3ffb80bf82f5d0783f55772f75284671c8ff01c0022cf1406",
+    "latent_labels.npy": "465735babe1d0a9b24890ebdf071395f3562b8865520115f8902b7e2f97b6387",
+    "markers_latent_vids.npy": "e26ad5f1bc721c9a7b4b424a804b03b1e622a5ea44af8b6d1bd57d56b2c297c4",
+    "trans.npy": "8587131a074d1eee0af7d53a557017ac9ba43ec34bc94086c532ff86f90df8fa",
+    "poses.npy": "81962e57e0db0597ed361cfc29bdd848f83447442f0e85fd7127135cd628930f",
+    "betas.npy": "f32989270ab5e3e687350b555932f7c0c59f34b3114257130b41d34e92449806",
+    "num_betas.npy": "c884e92485cbb0abbe5579bcf36c595b6cd6e21677c3df52d2c5932b54a9f900",
+    "root_orient.npy": "3768bdf9bf73ec276ad2f7496bbb315722135127bbaf2fa50d5c997001a5bb0f",
+    "pose_body.npy": "029164c5be9f55525ba2910ca778e1ad1e4a9b4d15b2418882e259b08ccc87c7",
+    "pose_hand.npy": "4774c24f438ad47a92b1db6eb84f3519dd1b6b7df9d7164a40d868675d7e17c1",
+    "pose_jaw.npy": "63e43a07cd3810208748ad3b9c260f48ebfa15365c66a138623c1190a33d4fdc",
+    "pose_eye.npy": "159fd0c8e054cefe5a495fae3f52e56c1c11f210d62d82695c2b1cf9e5644b8f",
+    "markers.npy": "3c3dd7a5bcba38bf3fa65eed97716f4864a352c084cecdd5684801d668104b06",
+    "labels.npy": "fa6b4220e46a0939dfc794d5486450fbc77a1de3de422a552fff9fe0c1cb09ba",
+    "markers_obs.npy": "7fc2455540bd457f267310cda757751efab4a41d5b94a9cef45a53cad893a5e6",
+    "labels_obs.npy": "1e100156c2ef0fb2cb79312c9bfbce6ba09828520d86d0032233840ec7f88535",
+    "markers_sim.npy": "2509a2a8c0065138330e4c6a14c5cea8e3382f5dae872f51133f61afe4b89478",
+    "marker_meta.npy": "2a313000c45d6733bb96845e7cb9c906998655ef4f123637274f818aac494bdb",
+    "num_markers.npy": "544e9ba0208664e7e5ad0b92d9520a795d408c200f3d63b8aaed232b11c9d618"
+  },
+  "code_sha256": "45aec33f4e24fac8daafb28568699becec6195d6e78f7e8ee637b071fb6200f6",
+  "limitations": [
+    "Clock verified for this source only; no automatic correction of other conflicted motions",
+    "Exact marker correspondence does not establish that fitted wrist orientations are physically correct",
+    "Original official NPZ remains unchanged; use the derived copy explicitly"
+  ]
+}
