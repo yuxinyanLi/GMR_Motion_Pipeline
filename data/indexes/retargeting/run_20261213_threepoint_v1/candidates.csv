@@ -1,0 +1,3 @@
+﻿motion_id,output_directory,training_eligible,default_selected,status
+cmu:90_19,projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_threepoint_root_v2,false,false,three_point_root_candidate_moment_pending
+cmu:85_14,projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261213_subframe_checkpoint_v1,false,false,geometric_candidate_root_only_plan_infeasible

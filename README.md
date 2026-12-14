@@ -1,5 +1,23 @@
 # GMR_Motion_Pipeline
 
+GitHub同步范围：代码、配置与共同诊断摘要纳入版本管理；完整动作、模型权重、视频和逐帧派生数据按已有许可隔离规则保留本地，见[本次同步范围](docs/GitHub同步范围_20261214.md)。
+
+两套当前完整动作的统一结论见[90_19 与 85_14 共同诊断日志](docs/质量排查/run_20261212_projects_v1/90_19与85_14_共同诊断日志_20261214.md)：24 项检查中9项已核验、7项仍需处理/验证、8项未验证。两条都仍有必要腰力矩超限及接触/受力风险；条件受限的试训候选不等于正式训练质量或动力学通过。
+
+**当前主线已按用户澄清修正：完整 85_14 的适中候选已另存，1237 帧 / 50 Hz，未裁剪。** [完整训练文件](projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_full_balanced_trial_v1/supermimic_reference/cmu85_14_G1_50fps.npz) · [完整 MP4](visualization/videos/CMU85_14_GMR_FULL_BALANCED_20261214_v1.mp4) · [修改与风险记录](docs/质量排查/run_20261212_projects_v1/85_14_完整动作折中与用户澄清_20261214.md)。仅作为有已知动力学风险的小规模仿真试训参考，仍有腰部超限，尚未训练。下方五段裁剪方案及视频仅为历史对照。90_19 保持不动。
+
+85_14 的五个正式试训片段已按实际训练文件逐帧导出：[打开五段播放页面](visualization/demos/cmu85-14-trial-segments-20261214-v1/index.html) · [导出与核验记录](docs/质量排查/run_20261212_projects_v1/85_14_试训片段可视化_20261214.md)。共 421 帧、50 FPS、8.42 秒；第四段末帧保留受力复查提示。
+
+2026-12-14 85_14 最新折中：已整理 **5 个独立试训片段（421 帧 / 50 Hz，总样本时长 8.42 s）**，腰部抖动指标较对应原段降低约 21%–25%。完整 85_14 仍未通过；片段获有条件的受控试训数据准入，尚未启动训练。见[修改与准入记录](docs/质量排查/run_20261212_projects_v1/85_14_腰部负荷与抖动折中_20261214.md)、[正式训练清单](projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_waist_trial_segments_v1/training_manifest.json)。90_19 保持不变。
+
+2026-12-14：90_19 与 85_14 的最终训练适配版本已导出完整 50 FPS 人体/G1 对照视频。[打开播放页面](visualization/demos/final-training-adapt-20261214-v1/index.html) · [导出记录](docs/质量排查/run_20261212_projects_v1/最终完整可视化_20261214.md)。本次可视化不改变各自的数据准入状态。
+
+2026-12-13 最新：**90_19 的完整 433 帧 / 50 Hz 训练适配版本已获有条件的受控试训数据准入；85_14 的完整 1237 帧版本仍因腰部负荷超限暂不准入。** 这只评价参考数据，策略跟踪、训练效果和实机尚未验证；本阶段未启动训练。见[整段验收与修改日志](docs/质量排查/run_20261212_projects_v1/整段训练适配与验收_20261213.md)和[最终数据索引](data/indexes/retargeting/run_20261213_training_adapt_trial_v1/manifest.json)。
+
+保留 GMR 论文基线，并依用户明确授权，在实际 G1 训练模型上单独开展连续性、接触、避碰及受力目标的训练适配扩展。扩展与论文方法分别记录。[首轮试训参考清单](data/indexes/retargeting/run_20261213_training_adapt_trial_v1/training_manifest.json)仅包含 90_19；完整 NPZ 在各自 `projects` 的版本输出目录内。
+
+论文实现及完整对照保留在[论文流程主线](docs/质量排查/run_20261212_projects_v1/论文流程主线_20261213.md)、[论文内调参](docs/质量排查/run_20261212_projects_v1/论文内调参与训练验收_20261213.md)和[90_19 人体输入修正](docs/质量排查/run_20261212_projects_v1/输入修正与首阶段验证_20261213.md)。两条原论文基线均未通过训练验收。
+
 **通过工程实践系统掌握 General Motion Retargeting**
 
 ## 1. Project Overview
@@ -22,9 +40,13 @@
 
 当前重点学习质量验收与问题诊断，持续记录在[本批动作排查记录](docs/质量排查/run_20261212_projects_v1/排查记录.md)。每次围绕一个现象补充证据、原因假设、验证过程与结论。
 
+当前同步研究 90_19 与 85_14，保留论文两阶段逐帧 IK 对照；此前[跨帧修正记录](docs/质量排查/run_20261212_projects_v1/90_19与85_14_同步修正_20261213.md)保留作历史对照。当前数据准入状态以上方最终索引为准。
+
 当前按[逐组排查进度](docs/质量排查/run_20261212_projects_v1/逐组排查进度.md)先分析和处理十类数据问题，暂不新增可视化；第一组未解决前不推进第二组。
 
-十类结果的[整体筛查与完整可视化](docs/质量排查/run_20261212_projects_v1/整体筛查与完整可视化.md)提供全部动作的逐帧网格播放入口与复查位置。数值触发条件用于排查，当前尚未批准动作质量或训练适用性。
+十类结果的[整体筛查与完整可视化](docs/质量排查/run_20261212_projects_v1/整体筛查与完整可视化.md)提供历史动作的逐帧网格播放入口与复查位置。这些旧版本未因新版本的准入而自动合格。
+
+90_19 的[早期修改日志](docs/质量排查/run_20261212_projects_v1/90_19_最终修改日志_20261213.md)和两条的[早期同步排查](docs/质量排查/run_20261212_projects_v1/90_19与85_14_同步修正_20261213.md)保留原始阶段结论；最终扩展版本、残余风险和文件哈希见[整段验收](docs/质量排查/run_20261212_projects_v1/整段训练适配与验收_20261213.md)。
 
 ## 2. Main Objectives
 
@@ -157,3 +179,5 @@ G1, K1 and all three SMPL-X body models have passed loading checks; see [model s
 Current quality-review decisions are recorded in [the review tracker](docs/质量排查/run_20261212_projects_v1/逐组排查进度.md). The 88_05 input has a verified 60 FPS clock, but its local refit was rejected for promotion after comparison with original fit predictions; the suspect observation interval remains unresolved. Revised 88_05/90_19 robot candidates pass sampled foot nonpenetration only, with other checks pending. The separately requested 85_14 assessment rejects its current full G1 export as a training reference because of large joint steps and ground penetration. None of these results is approved for training or real-robot execution.
 
 GitHub synchronization includes code, templates, configurations, indexes, aggregate reports and review documents. Full NPZ/PKL motions, model weights, per-frame diagnostics and rendered videos remain local under the exclusions above; links to those local artifacts require the licensed local workspace.
+
+The current active motion is **90_19**: diagnose its shoulder IK behavior, validate the complete reference motion, then plan training validation after admission requirements are met. The 88_05 input-anomaly case and 85_14 correction work are paused. See [the staged research plan](docs/质量排查/run_20261212_projects_v1/90_19_主线与阶段验收.md).

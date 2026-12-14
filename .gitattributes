@@ -7,3 +7,40 @@ projects/*/LICENSE.txt -text
 data/indexes/cmu/reference/** -whitespace
 projects/*/LICENSE.txt -whitespace
 experiments/**/input_snapshot/** -whitespace
+
+# Preserve byte-exact hashes of the newly published diagnosis and indexes.
+evaluation/reports/cmu90_19_cmu85_14_joint_diagnosis_20261214_v1/** -text -whitespace
+evaluation/reports/cmu90_19_cmu85_14_joint_diagnosis_validation_20261214_v1.json -text -whitespace
+docs/质量排查/run_20261212_projects_v1/90_19与85_14_共同诊断日志_20261214.md -text -whitespace
+data/indexes/retargeting/run_2026121[34]*/** -text -whitespace
+
+# Preserve archived experiment inputs and generated evidence byte for byte.
+configs/experiments/paper_tuning_20261213/** -text -whitespace
+configs/experiments/0005_training_trial_admission_v1.json -text -whitespace
+evaluation/reports/cmu85_14_clock_verified_v1.json -text -whitespace
+evaluation/reports/cmu85_14_full_balanced_validation_20261214_v1.json -text -whitespace
+evaluation/reports/cmu85_14_shoulder_paths_v1.json -text -whitespace
+evaluation/reports/cmu85_14_waist_compromise_validation_20261214.json -text -whitespace
+evaluation/reports/cmu85_native120_protocol_20261213.json -text -whitespace
+evaluation/reports/cmu90_19_clock_verified_v1.json -text -whitespace
+evaluation/reports/cmu90_19_cmu85_14_revision_20261213.json -text -whitespace
+evaluation/reports/cmu90_19_cmu85_14_threepoint_20261213.json -text -whitespace
+evaluation/reports/cmu90_19_paper_scaling_hypothesis_v1.json -text -whitespace
+evaluation/reports/cmu90_19_revision_20261213.json -text -whitespace
+evaluation/reports/cmu90_19_wrist_marker_peak_20261213.json -text -whitespace
+evaluation/reports/cmu90_19_wrist_marker_peak_20261213_v2.json -text -whitespace
+evaluation/reports/cmu90_surface_marker_validation_20261213.json -text -whitespace
+evaluation/reports/cmu_support_scale_ablation_20261213.json -text -whitespace
+evaluation/reports/force_fit_derivative_validation_20261213.json -text -whitespace
+evaluation/reports/paper_gmr_peak_followup_20261213.json -text -whitespace
+evaluation/reports/paper_gmr_protocol_20261213.json -text -whitespace
+evaluation/reports/paper_gmr_quality_20261213.json -text -whitespace
+evaluation/reports/paper_nominal_motor_speed_20261213.json -text -whitespace
+evaluation/reports/training_adapt_delivery_validation_20261213.json -text -whitespace
+evaluation/reports/training_trial_contract_review_20261213.json -text -whitespace
+motion_pipeline/temporal_ik.py -text -whitespace
+scripts/check_cmu90_19_shoulder_posture.py -text -whitespace
+scripts/optimize_training_force_fit.py -text -whitespace
+scripts/optimize_training_force_fit_fast.py -text -whitespace
+scripts/render_final_training_adapt.py -text -whitespace
+tests/test_contact_margin_refresh.py -text -whitespace

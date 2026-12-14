@@ -62,7 +62,12 @@ desktop.ini
 
 # Local teaching demos contain licensed motion/model visualizations.
 /visualization/demos/
+# Direct MP4 exports follow the same local-only visualization policy.
+/visualization/videos/
 
 # Local per-frame diagnostic excerpts derived from licensed motion data.
 /evaluation/diagnostics/
+# Shared diagnosis publishes summaries, not frame-by-frame derived motion data.
+/evaluation/reports/cmu90_19_cmu85_14_joint_diagnosis_*/cmu*_frame_flags.csv
+/evaluation/reports/cmu90_19_cmu85_14_joint_diagnosis_*/*.npz
 

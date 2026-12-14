@@ -1,0 +1,11 @@
+{
+  "cmu85_14_frame_flags.csv": "0e1c24b76dbcf1cc5dc861ec41e04e9615eb8d0d25e8d9b33a150a0c966aa1e5",
+  "cmu85_14_necessary_waist_effort.npz": "9b96ccef3ab59914606693a7a6f7b95e3e25fd9f742c06345a5ecf934c009ffb",
+  "cmu90_19_frame_flags.csv": "44936d9937669132c5fc3eb6499c7eb45b0709545b9d3449101b95e4cfdc2131",
+  "cmu90_19_necessary_waist_effort.npz": "c464de1cbca5869ea0a8f8a146996720206fb68c918a1ff138804a1476a64eba",
+  "diagnostic_events.csv": "94d61fee11004adb36782b69a796bbfdafe42199edcf66684833426cc608649d",
+  "problem_statistics.csv": "97efecd9b818f024fef7558bb278c902512d855036b890bc9020d5732d69b7d2",
+  "producer.py": "bd699e6bd56908ee7c4b674ad49d559736a8a5c23f871b9aaaf71476a32ce279",
+  "statistics_addendum.json": "1f2d5ce98190ab35df475526890ad66970ee1514bab833b59b64b9af07443080",
+  "summary.json": "3a6e8b02011d5806b8caa9b6ac1cfab121316413be0741c717c8b17d1e4f6275"
+}

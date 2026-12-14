@@ -1,0 +1,174 @@
+{
+  "status": "input_orientation_discrepancy_requires_attachment_and_fit_review",
+  "source_sha256": "12e5de8586cb1d2f22585ff38732d27b322c7cffec493c28eba23dab934ecadc",
+  "trace_sha256": "fa9d5ff7e1dcd8d60e35b462b4f775e03691a9ed52647ad4235cd6151e1f5ff1",
+  "code_sha256": "8fe924db3e18b4b5604350c7252ee97b2c903cf2be96effa5b3a2c13f3afab37",
+  "observed_labels": [
+    "LFHD",
+    "RFHD",
+    "LBHD",
+    "RBHD",
+    "C7",
+    "T10",
+    "CLAV",
+    "STRN",
+    "RBAK",
+    "LSHO",
+    "LUPA",
+    "LELB",
+    "LFRM",
+    "LIWR",
+    "LOWR",
+    "LFIN",
+    "RSHO",
+    "RUPA",
+    "RELB",
+    "RFRM",
+    "RIWR",
+    "ROWR",
+    "RFIN",
+    "LFWT",
+    "RFWT",
+    "LBWT",
+    "RBWT",
+    "LTHI",
+    "LKNE",
+    "LSHN",
+    "LANK",
+    "LHEE",
+    "LTOE",
+    "LMT5",
+    "RTHI",
+    "RKNE",
+    "RSHN",
+    "RANK",
+    "RHEE",
+    "RTOE",
+    "RMT5"
+  ],
+  "simulated_labels_before_reordering": [
+    "C7",
+    "CLAV",
+    "LANK",
+    "LBHD",
+    "LBWT",
+    "LELB",
+    "LFHD",
+    "LFIN",
+    "LFRM",
+    "LFWT",
+    "LHEE",
+    "LKNE",
+    "LMT5",
+    "LSHN",
+    "LSHO",
+    "LTHI",
+    "LTOE",
+    "LUPA",
+    "RANK",
+    "RBAK",
+    "RBHD",
+    "RBWT",
+    "RELB",
+    "RFHD",
+    "RFIN",
+    "RFRM",
+    "RFWT",
+    "RHEE",
+    "RKNE",
+    "RMT5",
+    "RSHN",
+    "RSHO",
+    "RTHI",
+    "RTOE",
+    "RUPA",
+    "STRN",
+    "T10",
+    "LIWR",
+    "LOWR",
+    "RIWR",
+    "ROWR"
+  ],
+  "marker_alignment": "markers uses labels; markers_sim uses latent_labels; aligned explicitly by label",
+  "markers": [
+    "RIWR",
+    "ROWR",
+    "RFIN"
+  ],
+  "pairs": [
+    {
+      "source_pair": [
+        778,
+        780
+      ],
+      "observed_triangle_step_deg": 7.629642029407822,
+      "original_fit_triangle_step_deg": 4.711612473099067,
+      "smplx_global_wrist_step_deg": 4.787834374606977
+    },
+    {
+      "source_pair": [
+        780,
+        782
+      ],
+      "observed_triangle_step_deg": 8.266628332105949,
+      "original_fit_triangle_step_deg": 7.026923972375966,
+      "smplx_global_wrist_step_deg": 7.176519144494872
+    },
+    {
+      "source_pair": [
+        782,
+        784
+      ],
+      "observed_triangle_step_deg": 7.723873580974437,
+      "original_fit_triangle_step_deg": 25.798199888158752,
+      "smplx_global_wrist_step_deg": 27.390479275571778
+    },
+    {
+      "source_pair": [
+        784,
+        786
+      ],
+      "observed_triangle_step_deg": 6.092260001425645,
+      "original_fit_triangle_step_deg": 12.230404906381185,
+      "smplx_global_wrist_step_deg": 12.904346889839642
+    },
+    {
+      "source_pair": [
+        786,
+        788
+      ],
+      "observed_triangle_step_deg": 5.010943044368281,
+      "original_fit_triangle_step_deg": 4.636311902048171,
+      "smplx_global_wrist_step_deg": 4.537245889048855
+    }
+  ],
+  "marker_point_errors_m_at_source782_784": {
+    "RIWR": [
+      0.012130128885091261,
+      0.010101795106788217
+    ],
+    "ROWR": [
+      0.007401258030947784,
+      0.008964726026366918
+    ],
+    "RFIN": [
+      0.019675476584720557,
+      0.01791548492536957
+    ]
+  },
+  "all_marker_euclidean_rmse_m_at_source782_784": [
+    0.014297511562852826,
+    0.01362844687613427
+  ],
+  "triangle_altitude_m_at_source782_784": [
+    0.04318672732781444,
+    0.04719311481196251
+  ],
+  "limitations": [
+    "Marker triangle is a geometric proxy, not a calibrated rigid hand coordinate frame.",
+    "Original simulated markers are supplied MoSh fit outputs, not newly generated SMPL-X vertices.",
+    "Small marker position errors can allow large orientation differences on a small lever arm.",
+    "Disagreement is an input-fit diagnostic; it does not certify the correct replacement orientation.",
+    "Earlier exploratory v1 did not compare simulated triangles; use this label-aligned v2 for the comparison."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "status": "paper_method_baselines_not_training_accepted",
+  "decisions": [
+    {
+      "motion_id": "cmu:90_19",
+      "status": "not_accepted_for_training",
+      "audit_report": "evaluation\\diagnostics\\cmu90_19_paper_method_v1\\audit\\report.json",
+      "audit_sha256": "428502537a6524990aab5c70009db306bbd648496fb1315dfe090d491ce7d006",
+      "interpolation_report": "evaluation\\diagnostics\\cmu90_19_paper_method_v1\\interpolation.json",
+      "max_joint_step_deg": 33.43360137978293,
+      "minimum_mesh_height_m": -0.03057148467991605
+    },
+    {
+      "motion_id": "cmu:85_14",
+      "status": "not_accepted_for_training",
+      "audit_report": "evaluation\\diagnostics\\cmu85_14_paper_method_v1\\audit\\report.json",
+      "audit_sha256": "06e9d80726070a3f6888286586b09b25db2c601f0f75518daae09c697d68c1d9",
+      "interpolation_report": "evaluation\\diagnostics\\cmu85_14_paper_method_v1\\interpolation.json",
+      "max_joint_step_deg": 84.40529269159688,
+      "minimum_mesh_height_m": -0.04183615033472367
+    }
+  ],
+  "doc": "docs\\\u8d28\u91cf\u6392\u67e5\\run_20261212_projects_v1\\\u8bba\u6587\u6d41\u7a0b\u4e3b\u7ebf_20261213.md",
+  "doc_sha256": "71c556a7786c4f9a0faf0d0cc37b8cbfb5e07f69f43d5831241a9184cb3229cb"
+}

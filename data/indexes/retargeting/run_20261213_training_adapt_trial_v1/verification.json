@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "bundles": [
+    {
+      "motion_id": "cmu:90_19",
+      "verified_bundle_files": 56,
+      "training_poses_equal_float32_optimized_poses": true,
+      "all_frames_dynamics_diagnostic_solved": true
+    },
+    {
+      "motion_id": "cmu:85_14",
+      "verified_bundle_files": 59,
+      "training_poses_equal_float32_optimized_poses": true,
+      "all_frames_dynamics_diagnostic_solved": true
+    }
+  ],
+  "producer_sha256": "c961e8981359372b076cc29ce84453562627a3dc0cd4b5e6874d65f6957fe305",
+  "manifest_sha256": "00149dff25a1804058547f088300fc4f9ace513b7813eec022840070290b0707",
+  "training_manifest_sha256": "3167b22b7296f48ab3a361f3ea9a89dd8d028ae2b47306e20dfccebc0fa68c85"
+}

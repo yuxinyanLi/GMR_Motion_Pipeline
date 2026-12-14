@@ -1,0 +1,306 @@
+{
+  "robot": "unitree_g1",
+  "source_motion_id": "cmu:85_14",
+  "quality_authority": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_waist_trial_segments_v1/admission.json",
+  "quality_authority_sha256": "906a34a35623da566fe4d9c27bd7f3ba34846f21deb354faa5b609da3dad58d2",
+  "scope": "conditional_controlled_trial_segments_only",
+  "full_clip_admitted": false,
+  "training_started": false,
+  "references": [
+    {
+      "clip_id": "cmu85_14_s01",
+      "source_motion_id": "cmu:85_14",
+      "source_output_frames": [
+        0,
+        55
+      ],
+      "source_times_s": [
+        0.0,
+        1.1
+      ],
+      "native_source_frame_indices_first_last": [
+        0.0,
+        132.0
+      ],
+      "frames": 56,
+      "fps": 50,
+      "timestamp_span_s": 1.1,
+      "video_equivalent_duration_s": 1.12,
+      "reference_npz": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_waist_trial_segments_v1/training_set/cmu85_14_s01_G1_50fps.npz",
+      "reference_sha256": "7482922228b8a1ddf2f388411d30f5b47c524349d83ab98e913386b1d8ab9785",
+      "checks": {
+        "actual_reference_loader": true,
+        "same_poses_as_source_subset": true,
+        "all_frames_force_diagnostic_solved": true,
+        "model_ranges": true,
+        "coupled_ankles": true,
+        "nominal_motor_speed_conservative20rad_s": true,
+        "saved_ground_within3mm": true,
+        "saved_self_within3mm": true,
+        "200hz_ground_within3mm": true,
+        "200hz_self_within3mm": true,
+        "recomputed_component_under_selected_trigger": true,
+        "recomputed_waist_within_nominal_on_foot_only_frames": true
+      },
+      "eligible_for_engineering_review": true,
+      "data_ready_for_training_trial": true,
+      "full_clip_admitted": false,
+      "force_component_max": 0.4079977315209251,
+      "foot_only_waist_effort_fraction_max": 0.6664529326852917,
+      "waist_jerk_rms_rad_s3": [
+        1539.6438077600853,
+        1667.7140731724219,
+        460.76696421809044
+      ],
+      "boundary_rates_recomputed_and_rechecked": true,
+      "time_convention": "Local trial time starts at zero; native source index and original time retained separately; no concatenation",
+      "controlled_tracking_validated": false,
+      "policy_training_completed": false,
+      "real_robot_validated": false,
+      "semantic_label_reviewed": false,
+      "review_path": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_waist_trial_segments_v1/segment_01/review.json",
+      "review_sha256": "90d27e8885a3980c9231820f578ed10e7de7337a1a47c963bf3bd632ff45f486",
+      "source_reference_npz": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_waist_trial_segments_v1/segment_01/supermimic_reference/cmu85_14_s01_G1_50fps.npz",
+      "admission_level": "conditional_controlled_trial",
+      "manual_exception": false
+    },
+    {
+      "clip_id": "cmu85_14_s02",
+      "source_motion_id": "cmu:85_14",
+      "source_output_frames": [
+        395,
+        459
+      ],
+      "source_times_s": [
+        7.9,
+        9.18
+      ],
+      "native_source_frame_indices_first_last": [
+        948.0,
+        1101.6
+      ],
+      "frames": 65,
+      "fps": 50,
+      "timestamp_span_s": 1.28,
+      "video_equivalent_duration_s": 1.3,
+      "reference_npz": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_waist_trial_segments_v1/training_set/cmu85_14_s02_G1_50fps.npz",
+      "reference_sha256": "0e071c7bbc6aee498c564cf2666e735cc526d42f57e147b30be81d0c7134d7cf",
+      "checks": {
+        "actual_reference_loader": true,
+        "same_poses_as_source_subset": true,
+        "all_frames_force_diagnostic_solved": true,
+        "model_ranges": true,
+        "coupled_ankles": true,
+        "nominal_motor_speed_conservative20rad_s": true,
+        "saved_ground_within3mm": true,
+        "saved_self_within3mm": true,
+        "200hz_ground_within3mm": true,
+        "200hz_self_within3mm": true,
+        "recomputed_component_under_selected_trigger": true,
+        "recomputed_waist_within_nominal_on_foot_only_frames": true
+      },
+      "eligible_for_engineering_review": true,
+      "data_ready_for_training_trial": true,
+      "full_clip_admitted": false,
+      "force_component_max": 0.7856992075493607,
+      "foot_only_waist_effort_fraction_max": 0.9475301877123984,
+      "waist_jerk_rms_rad_s3": [
+        2400.7336215140285,
+        2618.975440267152,
+        1346.6128779327098
+      ],
+      "boundary_rates_recomputed_and_rechecked": true,
+      "time_convention": "Local trial time starts at zero; native source index and original time retained separately; no concatenation",
+      "controlled_tracking_validated": false,
+      "policy_training_completed": false,
+      "real_robot_validated": false,
+      "semantic_label_reviewed": false,
+      "review_path": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_waist_trial_segments_v1/segment_02/review.json",
+      "review_sha256": "e8b53a3fd120fe5f79d6b03c1df76d459555639f04f203d8eb74a276dfe6fe10",
+      "source_reference_npz": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_waist_trial_segments_v1/segment_02/supermimic_reference/cmu85_14_s02_G1_50fps.npz",
+      "admission_level": "conditional_controlled_trial",
+      "manual_exception": false
+    },
+    {
+      "clip_id": "cmu85_14_s03",
+      "source_motion_id": "cmu:85_14",
+      "source_output_frames": [
+        836,
+        941
+      ],
+      "source_times_s": [
+        16.72,
+        18.82
+      ],
+      "native_source_frame_indices_first_last": [
+        2006.3999999999999,
+        2258.4
+      ],
+      "frames": 106,
+      "fps": 50,
+      "timestamp_span_s": 2.1,
+      "video_equivalent_duration_s": 2.12,
+      "reference_npz": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_waist_trial_segments_v1/training_set/cmu85_14_s03_G1_50fps.npz",
+      "reference_sha256": "83e1f0a5b1b9a5143287c6789dcd101c556ade2f739d946f4ea5c8e8266cbe7b",
+      "checks": {
+        "actual_reference_loader": true,
+        "same_poses_as_source_subset": true,
+        "all_frames_force_diagnostic_solved": true,
+        "model_ranges": true,
+        "coupled_ankles": true,
+        "nominal_motor_speed_conservative20rad_s": true,
+        "saved_ground_within3mm": true,
+        "saved_self_within3mm": true,
+        "200hz_ground_within3mm": true,
+        "200hz_self_within3mm": true,
+        "recomputed_component_under_selected_trigger": true,
+        "recomputed_waist_within_nominal_on_foot_only_frames": true
+      },
+      "eligible_for_engineering_review": true,
+      "data_ready_for_training_trial": true,
+      "full_clip_admitted": false,
+      "force_component_max": 0.8968415643485275,
+      "foot_only_waist_effort_fraction_max": 0.9896665498045703,
+      "waist_jerk_rms_rad_s3": [
+        2738.542944324772,
+        2632.8639364594155,
+        2087.50901826399
+      ],
+      "boundary_rates_recomputed_and_rechecked": true,
+      "time_convention": "Local trial time starts at zero; native source index and original time retained separately; no concatenation",
+      "controlled_tracking_validated": false,
+      "policy_training_completed": false,
+      "real_robot_validated": false,
+      "semantic_label_reviewed": false,
+      "review_path": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_waist_trial_segments_v1/segment_03/review.json",
+      "review_sha256": "a41ef0ef53ffd6c951a49043356e3c8ca25bc2d811b670c1d3a6931f668c3a62",
+      "source_reference_npz": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_waist_trial_segments_v1/segment_03/supermimic_reference/cmu85_14_s03_G1_50fps.npz",
+      "admission_level": "conditional_controlled_trial",
+      "manual_exception": false
+    },
+    {
+      "clip_id": "cmu85_14_s04",
+      "source_motion_id": "cmu:85_14",
+      "source_output_frames": [
+        988,
+        1078
+      ],
+      "source_times_s": [
+        19.76,
+        21.56
+      ],
+      "native_source_frame_indices_first_last": [
+        2371.2000000000003,
+        2587.2
+      ],
+      "frames": 91,
+      "fps": 50,
+      "timestamp_span_s": 1.8,
+      "video_equivalent_duration_s": 1.82,
+      "reference_npz": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_waist_trial_segments_v1/training_set/cmu85_14_s04_G1_50fps.npz",
+      "reference_sha256": "67672bd0081b543682932496b9182ce4db0692d32b9fccc84646d91796200e02",
+      "checks": {
+        "actual_reference_loader": true,
+        "same_poses_as_source_subset": true,
+        "all_frames_force_diagnostic_solved": true,
+        "model_ranges": true,
+        "coupled_ankles": true,
+        "nominal_motor_speed_conservative20rad_s": true,
+        "saved_ground_within3mm": true,
+        "saved_self_within3mm": true,
+        "200hz_ground_within3mm": true,
+        "200hz_self_within3mm": true,
+        "recomputed_component_under_selected_trigger": false,
+        "recomputed_waist_within_nominal_on_foot_only_frames": true
+      },
+      "eligible_for_engineering_review": false,
+      "data_ready_for_training_trial": true,
+      "full_clip_admitted": false,
+      "force_component_max": 0.904975040451658,
+      "foot_only_waist_effort_fraction_max": null,
+      "waist_jerk_rms_rad_s3": [
+        2504.9046068643374,
+        1859.333173666072,
+        2471.4543380972195
+      ],
+      "boundary_rates_recomputed_and_rechecked": true,
+      "time_convention": "Local trial time starts at zero; native source index and original time retained separately; no concatenation",
+      "controlled_tracking_validated": false,
+      "policy_training_completed": false,
+      "real_robot_validated": false,
+      "semantic_label_reviewed": false,
+      "review_path": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_waist_trial_segments_v1/segment_04/review.json",
+      "review_sha256": "5f830dea93dadf966d6d0fd892c402224aace8579663b3d0f381e62d622c5e66",
+      "source_reference_npz": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_waist_trial_segments_v1/segment_04/supermimic_reference/cmu85_14_s04_G1_50fps.npz",
+      "admission_level": "conditional_controlled_trial",
+      "manual_exception": true
+    },
+    {
+      "clip_id": "cmu85_14_s05",
+      "source_motion_id": "cmu:85_14",
+      "source_output_frames": [
+        1134,
+        1236
+      ],
+      "source_times_s": [
+        22.68,
+        24.72
+      ],
+      "native_source_frame_indices_first_last": [
+        2721.6,
+        2966.3999999999996
+      ],
+      "frames": 103,
+      "fps": 50,
+      "timestamp_span_s": 2.04,
+      "video_equivalent_duration_s": 2.06,
+      "reference_npz": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_waist_trial_segments_v1/training_set/cmu85_14_s05_G1_50fps.npz",
+      "reference_sha256": "0cb60d7af4073cf52418b127c1bd936c06b2f05d0ddf7bafe75d784754118229",
+      "checks": {
+        "actual_reference_loader": true,
+        "same_poses_as_source_subset": true,
+        "all_frames_force_diagnostic_solved": true,
+        "model_ranges": true,
+        "coupled_ankles": true,
+        "nominal_motor_speed_conservative20rad_s": true,
+        "saved_ground_within3mm": true,
+        "saved_self_within3mm": true,
+        "200hz_ground_within3mm": true,
+        "200hz_self_within3mm": true,
+        "recomputed_component_under_selected_trigger": true,
+        "recomputed_waist_within_nominal_on_foot_only_frames": true
+      },
+      "eligible_for_engineering_review": true,
+      "data_ready_for_training_trial": true,
+      "full_clip_admitted": false,
+      "force_component_max": 0.28139820998167103,
+      "foot_only_waist_effort_fraction_max": 0.4908709067117985,
+      "waist_jerk_rms_rad_s3": [
+        635.1161174461481,
+        553.1493811566484,
+        339.8881823853276
+      ],
+      "boundary_rates_recomputed_and_rechecked": true,
+      "time_convention": "Local trial time starts at zero; native source index and original time retained separately; no concatenation",
+      "controlled_tracking_validated": false,
+      "policy_training_completed": false,
+      "real_robot_validated": false,
+      "semantic_label_reviewed": false,
+      "review_path": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_waist_trial_segments_v1/segment_05/review.json",
+      "review_sha256": "32b731827df39e50e8bffb840e194b4fe94fc35b0cd270a8e7fa54e46e481107",
+      "source_reference_npz": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_waist_trial_segments_v1/segment_05/supermimic_reference/cmu85_14_s05_G1_50fps.npz",
+      "admission_level": "conditional_controlled_trial",
+      "manual_exception": false
+    }
+  ],
+  "motion_file_glob": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_waist_trial_segments_v1/training_set/*.npz",
+  "reference_loader_constructor_passed": true,
+  "clip_boundaries_preserved": true,
+  "motion_ends": [
+    56,
+    121,
+    227,
+    318,
+    421
+  ]
+}

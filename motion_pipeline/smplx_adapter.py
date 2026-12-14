@@ -4,7 +4,7 @@ FK orientations: R_world[j] = R_world[parent[j]] * R_local[j].
 Positions come from the official body's LBS/FK, not from integrating rotations.
 """
 import numpy as np
-from scipy.spatial.transform import Rotation
+from scipy.spatial.transform import Rotation,Slerp
 import smplx
 from smplx.joint_names import JOINT_NAMES
 import torch
@@ -19,6 +19,19 @@ def load_human_frames(path, body_spec, project, frame_indices, batch_size=16, mo
         raise ValueError('Non-finite source motion values')
     if arrays['betas'].shape != (body_spec['num_betas'],):
         raise ValueError('Source betas do not match configured body model')
+    # Fractional source-frame positions are sampled in rotation space before
+    # evaluating the official model, rather than interpolating world FK joints.
+    fractional=np.asarray(frame_indices,dtype=float)
+    resampled=not np.array_equal(fractional,np.round(fractional))
+    if resampled:
+        source_grid=np.arange(len(arrays['trans']),dtype=float)
+        if fractional.min()<0 or fractional.max()>source_grid[-1]:raise ValueError('Sampling beyond source time range')
+        for field in ['root_orient','pose_body']:
+            values=arrays[field].reshape(len(source_grid),-1,3)
+            arrays[field]=np.stack([Slerp(source_grid,Rotation.from_rotvec(values[:,j]))(fractional).as_rotvec() for j in range(values.shape[1])],axis=1).reshape(len(fractional),-1)
+        arrays['trans']=np.stack([np.interp(fractional,source_grid,arrays['trans'][:,j]) for j in range(3)],axis=1)
+        frame_indices=np.arange(len(fractional))
+    else:frame_indices=np.asarray(frame_indices,dtype=int)
     cache_key = (str((project/body_spec['model_root']).resolve()), gender,
                  body_spec['extension'], body_spec['num_betas'])
     model = model_cache.get(cache_key) if model_cache is not None else None

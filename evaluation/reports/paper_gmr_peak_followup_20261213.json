@@ -1,0 +1,38 @@
+[
+  {
+    "clip": "90_19",
+    "run": "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_paper_training_damp50_v1",
+    "peak_pair": [
+      391,
+      392
+    ],
+    "peak_source_pair": [
+      782,
+      784
+    ],
+    "peak_time_s": 6.516666666666667,
+    "joint": "right_wrist_yaw_joint",
+    "joint_step_deg": 23.46684098794221,
+    "stages_hitting_max10": 1040,
+    "total_stages": 1040,
+    "note": "Hitting max10 is a protocol-compliant stop, not proof of convergence or of failure."
+  },
+  {
+    "clip": "85_14",
+    "run": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261213_paper_training_damp50_v1",
+    "peak_pair": [
+      1308,
+      1309
+    ],
+    "peak_source_pair": [
+      2616,
+      2618
+    ],
+    "peak_time_s": 21.8,
+    "joint": "left_shoulder_pitch_joint",
+    "joint_step_deg": 57.55873783344816,
+    "stages_hitting_max10": 2970,
+    "total_stages": 2970,
+    "note": "Hitting max10 is a protocol-compliant stop, not proof of convergence or of failure."
+  }
+]

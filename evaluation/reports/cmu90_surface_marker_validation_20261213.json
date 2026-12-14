@@ -1,0 +1,23 @@
+{
+  "status": "sparse_surface_marker_numerical_validation_passed_not_input_truth",
+  "candidate_input_sha256": "6c29a1cf6894b8b7cc61e3fee68bf43b30910c5deabe8a5c2e4abc2ab3c86f8f",
+  "module_sha256": "7e71c444ed63c97116763a4a7bfbfce56d4f55fda6a15caa6fbb6c571175f19c",
+  "frames": [
+    760,
+    782,
+    784,
+    804
+  ],
+  "sparse_vs_official_full_smplx_surface_frame_max_coordinate_error_m": 2.2370993946196904e-14,
+  "gradient": {
+    "scalar": "RIWR worldX vs right-wrist local axis-angleX, source782",
+    "autograd": -0.09274352107916843,
+    "independent_full_mesh_finite_difference": -0.09274352164023725,
+    "epsilon_rad": 1e-06,
+    "absolute_error": 5.61068816407051e-10
+  },
+  "limitations": [
+    "Validates our mathematical implementation under corrected poses; not marker observation accuracy or human truth.",
+    "Same geometric frame construction used with independent official full-mesh FK."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "robot": "unitree_g1",
+  "scope": "controlled_trial_reference_only",
+  "training_started": false,
+  "references": [
+    {
+      "motion_id": "cmu:90_19",
+      "variant": "run_20261213_training_adapt_trial_v2",
+      "stage": "data_ready_for_controlled_training_trial",
+      "output_dir": "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_trial_v2",
+      "robot_motion_npz": "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_trial_v2/robot_motion.npz",
+      "training_format_npz": "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_trial_v2/supermimic_reference/cmu90_19_G1_50fps.npz",
+      "training_format_sha256": "be65fd7e171da057efe08946e399adfbd41435e02340359f6c0a0d711e80ae0b",
+      "admission_path": "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_trial_v2/admission.json",
+      "admission_sha256": "8b87312719f4eb4a0428d57e7cb5e39620006fbc57182f111a92aa83f8e33cba",
+      "bundle_integrity_sha256": "a580652b060b490b3b7155f88058af7be949c052fa30b405cf34006a35f9d5fa",
+      "frames": 433,
+      "fps": 50,
+      "timestamp_span_s": 8.64,
+      "data_ready_for_training_trial": true,
+      "controlled_tracking_validated": false,
+      "policy_training_completed": false,
+      "real_robot_validated": false,
+      "semantic_label_reviewed": false
+    }
+  ],
+  "excluded_motion_ids": [
+    "cmu:85_14"
+  ],
+  "admission_is_not_dynamic_tracking_validation": true
+}

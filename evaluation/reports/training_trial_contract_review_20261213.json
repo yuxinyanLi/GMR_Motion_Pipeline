@@ -1,0 +1,28 @@
+{
+  "status": "pinned_training_contract_review_not_a_policy_test",
+  "source_sha256": {
+    "tracking_env_cfg.py": "1eeb4e51204dc6e73718f41953c069492b6a6250d89e68dc8bbb00ff73dfb053",
+    "mjlab_g1_env_cfgs.py": "ce67f0a0e4f8246aa13e7a1e855b30cbd5f5c40fec7ee8ee1c92ddf72ac44d50",
+    "supermimic_env_cfgs.py": "55efacc59cf50f18ce93e557d38406f5ac9534465fc52b8c9d5eedd4b5781696"
+  },
+  "base_tracking_reward_parameters": {
+    "root_position_std_m": 0.3,
+    "root_orientation_std_rad": 0.4,
+    "body_position_std_m": 0.3,
+    "body_orientation_std_rad": 0.4,
+    "body_linear_velocity_std_m_s": 1.0,
+    "body_angular_velocity_std_rad_s": 3.14
+  },
+  "base_tracking_termination_parameters": {
+    "anchor_z_error_threshold_m": 0.25,
+    "anchor_orientation_threshold": 0.8,
+    "end_effector_z_error_threshold_m": 0.25
+  },
+  "supermimic_gencoord_overrides": [
+    "pelvis anchor",
+    "ee_body_pos termination removed",
+    "self_collisions reward removed",
+    "joint_limit reward weight -2"
+  ],
+  "interpretation": "These are pinned configuration fields, not proof any candidate will track or train. Exact inverse-dynamics residual zero is not the task reward/termination definition; large sustained incompatibility still requires review."
+}

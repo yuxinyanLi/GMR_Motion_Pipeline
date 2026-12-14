@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-13",
+  "status": "paper_method_protocol_verified_quality_pending",
+  "environment": {
+    "numpy": "2.5.5",
+    "mujoco": "4.1.0",
+    "mink": "1.4.0",
+    "qpsolvers": "4.13.0",
+    "daqp": "0.12.0"
+  },
+  "python": "3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)]",
+  "runs": [
+    {
+      "motion_id": "cmu:90_19",
+      "output": "projects\\01_run_up_backflip\\outputs\\unitree_g1\\cmu_90_19\\run_20261213_paper_method_v1",
+      "frames": 520,
+      "integrity_verified_files": 13,
+      "max_stage_solves": 10,
+      "mean_stage_solves": 9.2,
+      "previous_frame_initialization_exact": true,
+      "height_shift_constant": true,
+      "root_yaw_only_initialization": true,
+      "report_sha256": "a871fc86c9d06a8f7b52423d70d11737b2289814c86203ace89dcaca6a1cf374",
+      "training_eligible": false
+    },
+    {
+      "motion_id": "cmu:85_14",
+      "output": "projects\\06_multiple_backflips\\outputs\\unitree_g1\\cmu_85_14\\run_20261213_paper_method_v1",
+      "frames": 1485,
+      "integrity_verified_files": 13,
+      "max_stage_solves": 10,
+      "mean_stage_solves": 9.642760942760942,
+      "previous_frame_initialization_exact": true,
+      "height_shift_constant": true,
+      "root_yaw_only_initialization": true,
+      "report_sha256": "d9f29706bc4bb0c9e77c7a48c18524703ae108cc1745bae36e8e02377677c7c8",
+      "training_eligible": false
+    }
+  ],
+  "scope": "Paper Section IV on existing CMU SMPL-X inputs, not full benchmark replication"
+}

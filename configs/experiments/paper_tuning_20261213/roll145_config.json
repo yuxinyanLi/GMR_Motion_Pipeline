@@ -1,0 +1,21 @@
+{
+  "experiment_id": "0004_paper_gmr",
+  "algorithm": "paper_section_IV_sequential_two_stage_differential_IK",
+  "upstream_revision": "25f56db79ac411258b377b6d4ccba0c8ff3372ac",
+  "robot_model": "configs/experiments/paper_tuning_20261213/g1_shoulder_roll145.xml",
+  "base_mapping": "third_party/GMR/general_motion_retargeting/ik_configs/smplx_to_g1.json",
+  "solver": "daqp",
+  "damping": 0.5,
+  "max_solves_per_stage": 10,
+  "absolute_objective_change_tolerance": 0.001,
+  "first_stage_position_bodies": [
+    "left_toe_link",
+    "right_toe_link",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link"
+  ],
+  "height_policy": "one_global_minimum_nonworld_body_origin_Z_over_entire_clip",
+  "source_grid_policy": "retain_original_60Hz_saved_human_FK_grid",
+  "parameter_disclosure": "Paper does not publish all numeric weights/damping; retain pinned upstream costs (effective least-square weights are their squares) and damping, except zero first-stage non-end-effector position costs to follow Eq4. Zero hand position costs in upstream stage1 are retained and disclosed. Narrow shoulder roll away from near-parallel pitch/yaw axes; all other geometry/physics preserved.",
+  "no_custom_extensions": true
+}

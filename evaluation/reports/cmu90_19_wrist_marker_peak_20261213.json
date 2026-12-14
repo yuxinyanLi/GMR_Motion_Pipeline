@@ -1,0 +1,68 @@
+{
+  "status": "marker_triangle_orientation_proxy_not_human_fit_acceptance",
+  "source_sha256": "12e5de8586cb1d2f22585ff38732d27b322c7cffec493c28eba23dab934ecadc",
+  "markers": [
+    "RIWR",
+    "ROWR",
+    "RFIN"
+  ],
+  "construction": "x=normalized(ROWR-RIWR), z=normalized(cross(x,RFIN-midwrist)), y=cross(z,x); use exact native source indices",
+  "peak_comparison": {
+    "source_indices": [
+      782,
+      784
+    ],
+    "marker_triangle_step_deg": 7.723873580974437,
+    "human_smplx_wrist_step_deg": 27.390479275571778,
+    "triangle_width_m": [
+      0.19777367926697292,
+      0.19779410841344855
+    ],
+    "triangle_altitude_m": [
+      0.04318672732781444,
+      0.04719311481196251
+    ]
+  },
+  "neighbor_steps": [
+    {
+      "source_pair": [
+        778,
+        780
+      ],
+      "marker_rotation_step_deg": 7.629642029407822
+    },
+    {
+      "source_pair": [
+        780,
+        782
+      ],
+      "marker_rotation_step_deg": 8.266628332105949
+    },
+    {
+      "source_pair": [
+        782,
+        784
+      ],
+      "marker_rotation_step_deg": 7.723873580974437
+    },
+    {
+      "source_pair": [
+        784,
+        786
+      ],
+      "marker_rotation_step_deg": 6.092260001425645
+    },
+    {
+      "source_pair": [
+        786,
+        788
+      ],
+      "marker_rotation_step_deg": 5.010943044368281
+    }
+  ],
+  "limitations": [
+    "Wrist pair and finger marker do not constitute a perfectly rigid hand calibration",
+    "Marker occlusion, skin motion and reconstructed marker quality not independently certified",
+    "Agreement supports source hand rotation as a contributor; does not prove robot tracking feasibility or exclude IK amplification"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-13",
+  "status": "matched_target_ablation_mixed_results_not_adopted",
+  "training_eligible": false,
+  "raw_sources_unchanged": true,
+  "default_selection_unchanged": true,
+  "artifacts": [
+    {
+      "motion_id": "cmu:90_19",
+      "output": "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_support_scale_v3",
+      "status": "target_stability_improved_contact_motion_not_improved",
+      "report_sha256": "a62f7e67c22dc8e320696bb8a5963aa904c4572ecfb6b99720b9b55fdfe3a442",
+      "verified_file_hashes": 30,
+      "frames": 433,
+      "fps": 50,
+      "optimization_window_frames": [
+        280,
+        335
+      ],
+      "outside_window_bitwise_unchanged": true,
+      "training_eligible": false,
+      "default_selected": false
+    },
+    {
+      "motion_id": "cmu:85_14",
+      "output": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261213_support_scale_v2",
+      "status": "mixed_target_effect_no_meaningful_dynamics_improvement",
+      "report_sha256": "c5ac397acc50d17c985cff424d36eedaa9b504b617fb20d3c2ebff7eafb15f1f",
+      "verified_file_hashes": 27,
+      "frames": 1485,
+      "fps": 60,
+      "optimization_window_frames": [
+        618,
+        745
+      ],
+      "outside_window_bitwise_unchanged": true,
+      "training_eligible": false,
+      "default_selected": false
+    }
+  ],
+  "candidate_index": "data\\indexes\\retargeting\\run_20261213_support_scale_v1\\candidates.csv",
+  "doc": "docs\\质量排查\\run_20261212_projects_v1\\论文启发_支撑目标修正对照_20261213.md",
+  "doc_sha256": "e6f901a3d882923da6a90b90c3f733a5a7ebd94d0cc36e64d1a83e29585af603",
+  "regression_tests_passed": 6
+}

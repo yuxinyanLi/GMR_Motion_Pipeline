@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-13",
+  "scope": [
+    "cmu:90_19",
+    "cmu:85_14"
+  ],
+  "training_eligible": false,
+  "original_sources_unchanged": true,
+  "default_selection_unchanged": true,
+  "new_visualization_or_training": false,
+  "artifacts": [
+    {
+      "motion_id": "cmu:90_19",
+      "output": "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_jointforce_v1",
+      "verified_files": 31,
+      "status": "failed_comparison",
+      "report_sha256": "1dc07abd5bfb256347d5c6f0dcb8fa574ba70d6f14a47e946f882f31081a9563",
+      "admission_checks": {
+        "finite_full_clip_and_original_sampling": true,
+        "native_120fps_verified": true,
+        "sampled_ground_no_penetration_over_1mm": true,
+        "configured_floor_no_penetration_over_1mm": true,
+        "sampled_physical_and_hand_proxy_no_penetration_over_1mm": true,
+        "specified_subframe_ground_no_penetration_over_1mm": true,
+        "specified_subframe_proxy_no_penetration_over_1mm": true,
+        "experimental_velocity_9rad_s_budget": true,
+        "experimental_acceleration_150rad_s2_budget": true,
+        "coupled_ankle_limits": true,
+        "physical_collider_floor": true,
+        "subframe_no_negative_distance_beyond_10microns": true
+      }
+    },
+    {
+      "motion_id": "cmu:90_19",
+      "output": "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_root_xyz_acc100_v2",
+      "verified_files": 26,
+      "status": "research_candidate_not_training_approved",
+      "report_sha256": "b139c04d8e97738c21c338eae54cac754fca4f3944bc64c4cfb9c8bdba243704",
+      "admission_checks": {
+        "finite_full_clip_and_original_sampling": true,
+        "native_120fps_verified": true,
+        "sampled_ground_no_penetration_over_1mm": true,
+        "configured_floor_no_penetration_over_1mm": true,
+        "sampled_physical_and_hand_proxy_no_penetration_over_1mm": true,
+        "specified_subframe_ground_no_penetration_over_1mm": true,
+        "specified_subframe_proxy_no_penetration_over_1mm": true,
+        "experimental_velocity_9rad_s_budget": true,
+        "experimental_acceleration_150rad_s2_budget": true,
+        "coupled_ankle_limits": true,
+        "physical_collider_floor": true,
+        "subframe_no_negative_distance_beyond_10microns": true,
+        "contact_force_and_moment_feasibility_validated": false,
+        "controlled_dynamic_tracking_validated": false,
+        "semantic_label_reviewed": false
+      }
+    },
+    {
+      "motion_id": "cmu:85_14",
+      "output": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261213_temporal_v2",
+      "verified_files": 23,
+      "status": "superseded_kinematic_candidate",
+      "report_sha256": "e01713d0da02217a7c4f7372a72197936ce5c076aa2ec2ca12a5c21f39e80305",
+      "admission_checks": {
+        "finite_full_clip_and_original_sampling": true,
+        "native_120fps_verified": false,
+        "sampled_ground_no_penetration_over_1mm": true,
+        "configured_floor_no_penetration_over_1mm": true,
+        "sampled_physical_and_hand_proxy_no_penetration_over_1mm": true,
+        "specified_subframe_ground_no_penetration_over_1mm": false,
+        "specified_subframe_proxy_no_penetration_over_1mm": false,
+        "experimental_velocity_9rad_s_budget": true,
+        "experimental_acceleration_150rad_s2_budget": true,
+        "coupled_ankle_limits": true,
+        "physical_collider_floor": true,
+        "subframe_no_negative_distance_beyond_10microns": false
+      }
+    },
+    {
+      "motion_id": "cmu:85_14",
+      "output": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261213_subframe_checkpoint_v1",
+      "verified_files": 25,
+      "status": "geometric_screen_pass_contact_pending",
+      "report_sha256": "be340670cd0081fd8efe095917133846c1be9b4f30b9bf0e149d2db59ab141e3",
+      "admission_checks": {
+        "finite_full_clip_and_original_sampling": true,
+        "native_120fps_verified": false,
+        "sampled_ground_no_penetration_over_1mm": true,
+        "configured_floor_no_penetration_over_1mm": true,
+        "sampled_physical_and_hand_proxy_no_penetration_over_1mm": true,
+        "specified_subframe_ground_no_penetration_over_1mm": true,
+        "specified_subframe_proxy_no_penetration_over_1mm": true,
+        "experimental_velocity_9rad_s_budget": true,
+        "experimental_acceleration_150rad_s2_budget": true,
+        "coupled_ankle_limits": true,
+        "physical_collider_floor": true,
+        "subframe_no_negative_distance_beyond_10microns": true,
+        "contact_force_and_moment_feasibility_validated": false,
+        "controlled_dynamic_tracking_validated": false,
+        "semantic_label_reviewed": false
+      }
+    }
+  ],
+  "candidate_index": "data\\indexes\\retargeting\\run_20261213_dual_motion_v1\\candidates.csv",
+  "candidate_index_sha256": "4761a7ee1442178ad2b22ed302c06592793bf30d764f2568819204ca83e7add1",
+  "log": "docs\\质量排查\\run_20261212_projects_v1\\90_19与85_14_同步修正_20261213.md",
+  "log_sha256": "63abaf2c6a343f3d45eae5d721be9506b7fb9fc729c1b6dcfa19c16e8569cc0b",
+  "checks": [
+    "Source and exported artifact hashes",
+    "Full frame/time-grid preservation",
+    "Independent sampled FK/floor/proxy collision audit",
+    "Nominal force-fit diagnostic with static control",
+    "Python compilation",
+    "Constrained-ramp control for free endpoints"
+  ]
+}

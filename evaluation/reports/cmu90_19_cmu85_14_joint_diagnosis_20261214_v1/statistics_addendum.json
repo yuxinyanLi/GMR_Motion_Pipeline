@@ -1,0 +1,41 @@
+{
+  "source_summary_sha256": "3a6e8b02011d5806b8caa9b6ac1cfab121316413be0741c717c8b17d1e4f6275",
+  "per_motion": {
+    "cmu:90_19": {
+      "waist_overlimit_frames_by_yaw_roll_pitch": [
+        0,
+        0,
+        18
+      ],
+      "waist_union_overlimit_frames": 18,
+      "joint_event_overlap_note": "Per-joint counts can overlap; union counts are computed once per frame"
+    },
+    "cmu:85_14": {
+      "waist_overlimit_frames_by_yaw_roll_pitch": [
+        5,
+        20,
+        73
+      ],
+      "waist_union_overlimit_frames": 87,
+      "joint_event_overlap_note": "Per-joint counts can overlap; union counts are computed once per frame"
+    }
+  },
+  "model_geometry_names": {
+    "25": {
+      "geom": "right_thigh_collision",
+      "body": "right_hip_yaw_link"
+    },
+    "65": {
+      "geom": "right_wrist_collision",
+      "body": "right_wrist_pitch_link"
+    },
+    "18": {
+      "geom": "left_foot5_collision",
+      "body": "left_ankle_roll_link"
+    },
+    "35": {
+      "geom": "right_foot5_collision",
+      "body": "right_ankle_roll_link"
+    }
+  }
+}

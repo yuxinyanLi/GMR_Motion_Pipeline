@@ -1,0 +1,24 @@
+{
+  "status": "derivative_controls_passed_not_motion_acceptance",
+  "motion": "evaluation/diagnostics/cmu90_19_training_adapt_50hz_v2/motion.npz",
+  "motion_sha256": "3d1e757f1f416637f1cc3369b452a1ae172c0bb35f4ff579e7dc7f8a8290fa4e",
+  "reviewed_output_frames": [
+    274,
+    285,
+    307
+  ],
+  "value_difference": 0.0,
+  "jacobian_max_abs_difference": 9.504899708190351e-05,
+  "jacobian_relative_norm_difference": 2.248457029145774e-08,
+  "direct_seconds": 0.42935799999395385,
+  "inverse_fd_seconds": 0.2697520999936387,
+  "module_hashes": {
+    "motion_pipeline/force_fit_residual.py": "2c11d325d2d71dfb8089eb7adc8215dfb4c5b3ffe289fbefa7d40e02205e780f",
+    "motion_pipeline/force_fit_derivatives.py": "0824ed467ee8245c92746aba8c3a92ad5d3778ec7658f739c0cd758cb4041e9e"
+  },
+  "additional_control": "Actuated-link unit test compares the complete Jacobians; static support and ballistic controls retained",
+  "limitations": [
+    "The envelope keeps material contact points fixed during a linearization; contact-set motion is nonsmooth",
+    "A single timing measurement is not a general performance benchmark"
+  ]
+}

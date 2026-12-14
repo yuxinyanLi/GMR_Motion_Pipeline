@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "created_at_utc": "2026-12-14T06:54:45.183512+00:00",
+  "checks": {
+    "24_unique_check_items": true,
+    "event_sample_and_span_arithmetic": true,
+    "current_source_evidence_hashes": true,
+    "original_motion_packages_unchanged": true,
+    "all_joint_log_links_resolve": true,
+    "independent_waist_calculation_consistent_with_saved_force_fit": true,
+    "git_diff_check": true
+  },
+  "source_bundle_files_verified": 121,
+  "source_models_and_motions_not_modified": true,
+  "numerical_optimization_or_training_started": false,
+  "per_motion_waist_consistency": [
+    {
+      "motion_id": "cmu:90_19",
+      "foot_only_frames": 212,
+      "waist_reconstruction_implied_motor_fraction_max": 1.0000000000000029,
+      "within_saved_fit_motor_bounds": true
+    },
+    {
+      "motion_id": "cmu:85_14",
+      "foot_only_frames": 799,
+      "waist_reconstruction_implied_motor_fraction_max": 1.0000000331756778,
+      "within_saved_fit_motor_bounds": true
+    }
+  ],
+  "summary_sha256": "3a6e8b02011d5806b8caa9b6ac1cfab121316413be0741c717c8b17d1e4f6275",
+  "statistics_integrity_sha256": "f9e40477aacec46f23a7a9ab4ffb757f1915fa2d96db51f68ffcd35351b0663b",
+  "joint_log_sha256": "5fe56b25ee30542bce80c75f15b07b1a7fdba8e76bcdbc6a641f2413d461d37d",
+  "source_environment": {
+    "python": "3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)]",
+    "numpy": "2.5.5",
+    "mujoco": "4.1.0"
+  },
+  "git_diff_check_stderr": "warning: in the working copy of 'AGENTS.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'motion_pipeline/smplx_adapter.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'requirements-gmr.txt', LF will be replaced by CRLF the next time Git touches it\n"
+}

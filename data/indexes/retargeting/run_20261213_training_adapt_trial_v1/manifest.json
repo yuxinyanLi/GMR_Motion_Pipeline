@@ -1,0 +1,53 @@
+{
+  "status": "reviewed_reference_data_for_controlled_trial",
+  "clips": [
+    {
+      "motion_id": "cmu:90_19",
+      "variant": "run_20261213_training_adapt_trial_v2",
+      "stage": "data_ready_for_controlled_training_trial",
+      "output_dir": "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_trial_v2",
+      "robot_motion_npz": "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_trial_v2/robot_motion.npz",
+      "training_format_npz": "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_trial_v2/supermimic_reference/cmu90_19_G1_50fps.npz",
+      "training_format_sha256": "be65fd7e171da057efe08946e399adfbd41435e02340359f6c0a0d711e80ae0b",
+      "admission_path": "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_trial_v2/admission.json",
+      "admission_sha256": "8b87312719f4eb4a0428d57e7cb5e39620006fbc57182f111a92aa83f8e33cba",
+      "bundle_integrity_sha256": "a580652b060b490b3b7155f88058af7be949c052fa30b405cf34006a35f9d5fa",
+      "frames": 433,
+      "fps": 50,
+      "timestamp_span_s": 8.64,
+      "data_ready_for_training_trial": true,
+      "controlled_tracking_validated": false,
+      "policy_training_completed": false,
+      "real_robot_validated": false,
+      "semantic_label_reviewed": false
+    },
+    {
+      "motion_id": "cmu:85_14",
+      "variant": "run_20261213_training_adapt_review_v2",
+      "stage": "not_ready_for_training_trial",
+      "output_dir": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261213_training_adapt_review_v2",
+      "robot_motion_npz": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261213_training_adapt_review_v2/robot_motion.npz",
+      "training_format_npz": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261213_training_adapt_review_v2/supermimic_reference/cmu85_14_G1_50fps.npz",
+      "training_format_sha256": "842943fe35174b01183e2e3ea4556100601bfad014da3cf0934492a32687d12b",
+      "admission_path": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261213_training_adapt_review_v2/admission.json",
+      "admission_sha256": "90c6a5f4874f1d8df959e684cf60eaeec4042d372dbb517920ae6ba6da4f1ee0",
+      "bundle_integrity_sha256": "20387942fa3c3cd0a3995085f04e01d2d80fc27eb8a89d1e38c465f483a7fe2e",
+      "frames": 1237,
+      "fps": 50,
+      "timestamp_span_s": 24.72,
+      "data_ready_for_training_trial": false,
+      "controlled_tracking_validated": false,
+      "policy_training_completed": false,
+      "real_robot_validated": false,
+      "semantic_label_reviewed": false
+    }
+  ],
+  "data_ready_for_training_trial_count": 1,
+  "quality_note": "docs/质量排查/run_20261212_projects_v1/整段训练适配与验收_20261213.md",
+  "scope": "Conditional engineering admission for an initial controlled trial; not validated policy tracking or hardware execution",
+  "notes": [
+    "CSV is an index; full motion and reference NPZ files are in projects.",
+    "Only cmu:90_19 belongs to the admitted trial list; cmu:85_14 remains a research candidate.",
+    "Paper baselines, original data, models and historical outputs are preserved."
+  ]
+}

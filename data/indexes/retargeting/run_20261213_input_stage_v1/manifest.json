@@ -1,0 +1,9 @@
+{
+  "status": "research_outputs_not_training_set",
+  "candidate_count": 4,
+  "training_eligible_count": 0,
+  "comparison_report": "evaluation/diagnostics/paper_training_comparison_20261213_v6/report.json",
+  "comparison_sha256": "e3a6f9b10eea48c48ba6122c69438a9c5e903ef68c85617b94970f84431522bd",
+  "index_sha256": "cae46d26ee1546650924a0fe90b07b335d810bbf3f7b5a4041e6f718e74e3e99",
+  "note": "90_19 input correction improves wrist-speed screen only. Three85_14 controls rejected; paper baseline retained."
+}

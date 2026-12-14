@@ -1,0 +1,92 @@
+{
+  "question": "Can tightened scalar joint ranges guarantee original coupled ankle limits without adding a new IK constraint?",
+  "changes": [
+    {
+      "joint": "left_ankle_pitch_joint",
+      "before": "-0.87267 0.5236",
+      "after": "-0.75 0.32"
+    },
+    {
+      "joint": "left_ankle_roll_joint",
+      "before": "-0.2618 0.2618",
+      "after": "-0.20 0.20"
+    },
+    {
+      "joint": "right_ankle_pitch_joint",
+      "before": "-0.87267 0.5236",
+      "after": "-0.75 0.32"
+    },
+    {
+      "joint": "right_ankle_roll_joint",
+      "before": "-0.2618 0.2618",
+      "after": "-0.20 0.20"
+    }
+  ],
+  "corners": [
+    {
+      "pitch": -0.75,
+      "roll": -0.2,
+      "linear_tendon_lengths": [
+        -0.14399,
+        -0.24870999999999996,
+        0.22628399999999999,
+        0.16641599999999995
+      ],
+      "upper_bounds": [
+        0.13708,
+        0.13708,
+        0.22846,
+        0.22846
+      ]
+    },
+    {
+      "pitch": -0.75,
+      "roll": 0.2,
+      "linear_tendon_lengths": [
+        -0.24870999999999996,
+        -0.14399,
+        0.16641599999999995,
+        0.22628399999999999
+      ],
+      "upper_bounds": [
+        0.13708,
+        0.13708,
+        0.22846,
+        0.22846
+      ]
+    },
+    {
+      "pitch": 0.32,
+      "roll": -0.2,
+      "linear_tendon_lengths": [
+        0.13613599999999998,
+        0.031416,
+        -0.05384199999999999,
+        -0.11370999999999999
+      ],
+      "upper_bounds": [
+        0.13708,
+        0.13708,
+        0.22846,
+        0.22846
+      ]
+    },
+    {
+      "pitch": 0.32,
+      "roll": 0.2,
+      "linear_tendon_lengths": [
+        0.031416,
+        0.13613599999999998,
+        -0.11370999999999999,
+        -0.05384199999999999
+      ],
+      "upper_bounds": [
+        0.13708,
+        0.13708,
+        0.22846,
+        0.22846
+      ]
+    }
+  ],
+  "reason": "Linear function over a rectangle attains extrema at corners; each foot shares these coefficients. This is a sufficient conservative subset, not the complete feasible ankle region."
+}

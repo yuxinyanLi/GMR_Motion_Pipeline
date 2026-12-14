@@ -1,0 +1,33 @@
+{
+  "created_at_utc": "2026-12-13T06:36:42.047910+00:00",
+  "status": "native_clock_verified_120fps",
+  "source_url": "https://mocap.cs.cmu.edu/subjects/85/85_14.c3d",
+  "c3d_sha256": "d3d5acaa49b305bd8299e977c100bf4fd523c9a7c256fa1ceb4e15081d57994d",
+  "npz_sha256": "ed06ba19a6e2ad73591e91d283685929b3a801adb60e94c92cd5d61db1598276",
+  "code_sha256": "acacf6440edb1a9b402a1cdfbf7bac78ed393fea37272a5ac15721a574000f34",
+  "header_rate": 120.0,
+  "POINT_RATE": 120.0,
+  "npz_declared_fps": 120.0,
+  "frames": 2969,
+  "c3d_absolute_frame_range": [
+    208,
+    3176
+  ],
+  "matched_marker_count": 41,
+  "matched_coordinates": 365187,
+  "marker_difference_max_m": 0.0,
+  "output_sampling": {
+    "fps": 60,
+    "stride": 2,
+    "source_indices_first_last": [
+      0,
+      2968
+    ],
+    "output_frames": 1485,
+    "timestamp_span_s": 24.733333333333334
+  },
+  "limitations": [
+    "Clock verification does not establish marker accuracy, human fit accuracy or motion quality",
+    "No input or previous report modified"
+  ]
+}

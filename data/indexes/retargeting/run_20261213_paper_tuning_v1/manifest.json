@@ -1,0 +1,9 @@
+{
+  "status": "research_candidates_not_training_set",
+  "candidate_count": 29,
+  "training_eligible_count": 0,
+  "screening_report": "evaluation/diagnostics/paper_training_comparison_20261213_v4/report.json",
+  "screening_report_sha256": "ec854d59d5b6edaf37f2882b752e3cb541080e390eee03035fcdf636b22686a2",
+  "index_sha256": "0700349d41105083b7fedb1ab8a6d6ab1ee188255d6923c82c27bd1282966093",
+  "source_models_and_clips_unchanged": true
+}

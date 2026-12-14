@@ -1,0 +1,30 @@
+{
+  "purpose": "Practical reference-data admission for a controlled training trial, distinct from proven policy tracking",
+  "status": "proposed_before_final_candidate_review",
+  "required": [
+    "Complete source lineage and consistent time/joint/quaternion conventions",
+    "Actual training loader accepts final50Hz file",
+    "No conspicuous joint branch jumps or nominal motor speed violations",
+    "No conspicuous ground/self penetration in saved frames and200Hz reference interpolation",
+    "Intended support intervals reviewed; no sustained unsupported poses or obvious source-motion distortion",
+    "No sustained gross force/moment incompatibility under sensitivity-reviewed diagnostics"
+  ],
+  "review_tolerances": {
+    "surface_penetration_m": 0.003,
+    "support_surface_gap_m": 0.012,
+    "nominal_motor_speed_fraction": 1.0
+  },
+  "threshold_note": "Engineering review tolerances, not universal trainability standards. Borderline values require evidence-based review; no automatic approval by file conversion or optimization exit status.",
+  "dynamics_note": "Uncalibrated normalized residual thresholds are diagnostic triggers, not universal pass/fail laws; large sustained unsupported demand remains a blocker.",
+  "separate_fields": [
+    "data_ready_for_training_trial",
+    "controlled_tracking_validated",
+    "policy_training_completed",
+    "real_robot_validated"
+  ],
+  "scope": [
+    "cmu:90_19",
+    "cmu:85_14"
+  ],
+  "do_not_start_training_during_preparation": true
+}

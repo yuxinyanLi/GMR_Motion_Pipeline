@@ -10,3 +10,5 @@ psutil
 opencv-python
 imageio[ffmpeg]
 matplotlib
+# Sparse multi-frame trajectory IK experiments (separate from upstream DAQP IK).
+osqp==1.1.3

@@ -1,0 +1,3 @@
+﻿motion_id,output,algorithm,primary_research_baseline,training_eligible,quality_status,frames,fps
+cmu:90_19,projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_paper_method_v1,paper_section_IV_sequential_differential_IK,true,false,not_accepted,520,60
+cmu:85_14,projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261213_paper_method_v1,paper_section_IV_sequential_differential_IK,true,false,not_accepted,1485,60

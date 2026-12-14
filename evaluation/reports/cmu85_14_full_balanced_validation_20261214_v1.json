@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "created_at_utc": "2026-12-14T06:26:58.733530+00:00",
+  "full_frames": 1237,
+  "fps": 50,
+  "timestamp_span_s": 24.72,
+  "video_duration_s": 24.74,
+  "removed_frames": 0,
+  "source_time_grid_preserved": true,
+  "root_and12leg_joints_bitwise_preserved_before_float32_conversion": true,
+  "prior_full90_19_and85_14_files_verified_unchanged": 115,
+  "historical_cropped_experiment_unchanged": true,
+  "tests_passed": 20,
+  "package_integrity_sha256": "668ec5e575ad3f64e38b1779c8a8af85629b5753f2e31c3b373cdfdee02f3384",
+  "training_reference_sha256": "0816de1bec17a878236f920bba16c1d9f5f7056d44f60226a4845e78b054fe04",
+  "video_sha256": "63664f148b6bf131223ff55fd1112847634098e5dbe051a41b56b2e454f2230c",
+  "trial_scope": "Complete empirical simulation-trial candidate with documented remaining waist/force risks",
+  "exact_dynamics_passed": false,
+  "training_started": false,
+  "commands": [
+    {
+      "command": [
+        ".venv-models/Scripts/python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "returncode": 0,
+      "stdout": "Motion interpolated, input frames: 100, input fps: 50.0, output frames: 100, output fps: 50.0\n",
+      "stderr": "test_nearby_multigeom_foot (test_contact_margin_refresh.ContactMarginTests.test_nearby_multigeom_foot) ... ok\ntest_static_force_and_overloaded_motor_are_separated (test_diagnostic_cone_projection.DiagnosticProjectionTests.test_static_force_and_overloaded_motor_are_separated) ... ok\ntest_ballistic_flight_and_envelope_derivative (test_force_fit_residual.ForceFitTests.test_ballistic_flight_and_envelope_derivative) ... C:\\Users\\tatak\\Projects\\GMR_Motion_Pipeline\\.venv-models\\Lib\\site-packages\\osqp\\interface.py:405: PendingDeprecationWarning: The default value of raise_error will change to True in the future.\n  warnings.warn(\nok\ntest_inverse_fd_matches_direct_derivative_with_an_actuated_link (test_force_fit_residual.ForceFitTests.test_inverse_fd_matches_direct_derivative_with_an_actuated_link) ... ok\ntest_peak_cost_derivative_matches_physical_projection_difference (test_force_fit_residual.ForceFitTests.test_peak_cost_derivative_matches_physical_projection_difference) ... ok\ntest_stalled_qp_uses_a_feasible_friction_cone_projection (test_force_fit_residual.ForceFitTests.test_stalled_qp_uses_a_feasible_friction_cone_projection) ... ok\ntest_static_near_floor_has_support_but_floating_static_does_not (test_force_fit_residual.ForceFitTests.test_static_near_floor_has_support_but_floating_static_does_not) ... ok\ntest_ballistic_articulated_body_needs_no_external_force_or_motor_torque (test_free_flight_rates.FreeFlightRateTests.test_ballistic_articulated_body_needs_no_external_force_or_motor_torque) ... ok\ntest_near_equal_rotations_preserve_frames_and_known_velocities (test_identity_training_grid.IdentityGridTests.test_near_equal_rotations_preserve_frames_and_known_velocities) ... ok\ntest_bound_constrained_solution_is_unchanged (test_qp_objective_scaling.ObjectiveScalingTests.test_bound_constrained_solution_is_unchanged) ... ok\ntest_effort_gradient_couples_root_and_joint (test_required_joint_effort.RequiredEffortTests.test_effort_gradient_couples_root_and_joint) ... ok\ntest_within_limit_has_no_soft_excess (test_required_joint_effort.RequiredEffortTests.test_within_limit_has_no_soft_excess) ... ok\ntest_equal_scales_and_no_phases_leave_targets_unchanged (test_support_target_correction.SupportTargetTests.test_equal_scales_and_no_phases_leave_targets_unchanged) ... ok\ntest_stationary_point_has_no_root_induced_drift_in_phase_core (test_support_target_correction.SupportTargetTests.test_stationary_point_has_no_root_induced_drift_in_phase_core) ... ok\ntest_improving_objective_does_not_override_nonlinear_quality_guard (test_temporal_quality_guard.QualityGuardTests.test_improving_objective_does_not_override_nonlinear_quality_guard) ... ok\ntest_nonlinear_support_limit_survives_improving_tracking_cost (test_temporal_support_guard.SupportGuardTest.test_nonlinear_support_limit_survives_improving_tracking_cost) ... ok\ntest_float32_input_preserves_double_precision_root_perturbations (test_trajectory_coordinate_precision.TrajectoryCoordinatePrecisionTests.test_float32_input_preserves_double_precision_root_perturbations) ... ok\ntest_alternating_displacement_is_not_hidden (test_trajectory_rates.TrajectoryRatesTests.test_alternating_displacement_is_not_hidden) ... ok\ntest_constant_acceleration (test_trajectory_rates.TrajectoryRatesTests.test_constant_acceleration) ... ok\ntest_constant_angular_velocity_and_quaternion_sign (test_trajectory_rates.TrajectoryRatesTests.test_constant_angular_velocity_and_quaternion_sign) ... ok\n\n----------------------------------------------------------------------\nRan 20 tests in 0.370s\n\nOK\n"
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "warning: in the working copy of 'AGENTS.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'motion_pipeline/smplx_adapter.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'requirements-gmr.txt', LF will be replaced by CRLF the next time Git touches it\n"
+    }
+  ]
+}

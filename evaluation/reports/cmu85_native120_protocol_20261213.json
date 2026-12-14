@@ -1,0 +1,15 @@
+{
+  "status": "native_sampling_protocol_passed_not_quality_approval",
+  "frames": 2969,
+  "fps": 120.00000000000682,
+  "source_indices": [
+    0,
+    2968
+  ],
+  "timestamp_span_s": 24.733333333333334,
+  "warm_start_exact": true,
+  "height_shift_only_constant_root_Z": true,
+  "frame_task_lm_damping": 1.0,
+  "max_solves_per_stage": 10,
+  "motion_sha256": "e4ae0591a5ceda68beeb47574ffa0c3149d9abda20d63eb45203c9c32882534f"
+}

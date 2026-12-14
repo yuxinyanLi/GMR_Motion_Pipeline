@@ -1,0 +1,1213 @@
+{
+  "status": "current_complete_motion_joint_diagnosis",
+  "created_at_utc": "2026-12-14T06:45:17.965438+00:00",
+  "clips": [
+    {
+      "motion_id": "cmu:90_19",
+      "bundle": "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_trial_v2",
+      "numerical_experiment": "evaluation\\diagnostics\\cmu90_19_training_forcefit_full_v8",
+      "training_reference": "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_trial_v2/supermimic_reference/cmu90_19_G1_50fps.npz",
+      "training_reference_sha256": "be65fd7e171da057efe08946e399adfbd41435e02340359f6c0a0d711e80ae0b",
+      "training_qpos_sha256": "bca396a0102f2b26cb06f34da35064158465732346ee5cf250d2ea01cf1668fe",
+      "bundle_integrity_sha256": "a580652b060b490b3b7155f88058af7be949c052fa30b405cf34006a35f9d5fa",
+      "source_motion_sha256": "12e5de8586cb1d2f22585ff38732d27b322c7cffec493c28eba23dab934ecadc",
+      "raw_source_description": "monkey backflip",
+      "source_semantics_reviewed": false,
+      "human_input_variant": {
+        "status": "input_research_candidate_for_controlled_retarget_comparison",
+        "motion_id": "cmu:90_19",
+        "original_source_sha256": "12e5de8586cb1d2f22585ff38732d27b322c7cffec493c28eba23dab934ecadc",
+        "corrected_source": "projects\\01_run_up_backflip\\derived\\cmu_90_19\\wrist_surface_refit_v2\\90_19_stageii.npz",
+        "human_trace": "projects\\01_run_up_backflip\\derived\\cmu_90_19\\wrist_surface_refit_v2\\human_trace.npz",
+        "human_trace_sha256": "77eead51107abf44cc743918d289d9652b5f5345b7f0d678184cecbf1b40cd87",
+        "input_hashes": {
+          "projects\\01_run_up_backflip\\motions\\90_19_stageii.npz": "12e5de8586cb1d2f22585ff38732d27b322c7cffec493c28eba23dab934ecadc",
+          "projects\\01_run_up_backflip\\derived\\cmu_90_19\\wrist_surface_refit_v2\\90_19_stageii.npz": "6c29a1cf6894b8b7cc61e3fee68bf43b30910c5deabe8a5c2e4abc2ab3c86f8f",
+          "evaluation\\diagnostics\\cmu90_19_surface_wrist_refit_v3\\report.json": "963ccf17d5cf1019a2f92d856a70d9e304d6abae3e7de9a4a151ecb8235f4cfc",
+          "evaluation\\diagnostics\\cmu90_19_surface_wrist_refit_v3\\observations_temporal100.npz": "7101d293fa2a57d3901d9b99a9d54a3ceab85872f300c62d0a2d261feacbadcf",
+          "evaluation\\diagnostics\\cmu90_19_surface_wrist_refit_v3\\baseline.npz": "11924ba6c03424bb0999ca73ecb24b15b8541632cd10467185d46c511fdfcd9a",
+          "assets\\body_models\\smplx\\SMPLX_MALE.pkl": "af7ebc82e44cf098598685474c0592049ddfaca8e850feb0c2b88343f9aacee3",
+          "motion_pipeline\\smplx_adapter.py": "0070ac037fd22592644756b5673fee0e10946fa8dac1d6c0c934b25ee596184f",
+          "scripts\\prepare_cmu90_wrist_variant.py": "5254c8d574e2fab5b0e5e36fbb82bb640dba034bdb5861b740046c464d921493"
+        },
+        "human_adapter": {
+          "gender": "male",
+          "height_proxy_m": 1.6415091613430708,
+          "height_proxy_warning": "Upstream beta0 heuristic; not a measured physical height",
+          "hand_face_policy": "Upstream baseline zero input parameters; model pose mean still applies"
+        },
+        "changes": {
+          "status": "derived_input_candidate_not_official_download_or_human_truth",
+          "original_source_sha256": "12e5de8586cb1d2f22585ff38732d27b322c7cffec493c28eba23dab934ecadc",
+          "audit": "evaluation\\diagnostics\\cmu90_19_surface_wrist_refit_v3\\report.json",
+          "selected_trial": "observations_temporal100",
+          "changed_source_frames": [
+            761,
+            803
+          ],
+          "changed_joints": [
+            "right_elbow",
+            "right_wrist"
+          ],
+          "markers_sim": "Reconstructed surface-frame markers using current official SMPL-X model; not an original MoSh rerun",
+          "source_markers_sim": "Byte-preserved original markers_sim array, in latent_labels order",
+          "training_eligible": false
+        },
+        "verification": {
+          "outside_window_fk_max_coordinate_difference_m": 0.0,
+          "other_body_fk_max_coordinate_difference_m": 0.0,
+          "elbow60_max_step_before_after_deg": [
+            12.503087668159242,
+            15.144889493705723
+          ],
+          "wrist60_max_step_before_after_deg": [
+            27.390472975155248,
+            15.504755817547206
+          ],
+          "marker_mean_before_after_m": [
+            0.010713163951466879,
+            0.00938880306988545
+          ]
+        },
+        "time": {
+          "source_fps": 120,
+          "source_frames": 1040,
+          "retarget_fps": 60,
+          "retarget_frames": 520,
+          "source_indices": [
+            0,
+            1038
+          ]
+        },
+        "conventions": {
+          "position": "m, source Z-up",
+          "human_quaternion": "wxyz",
+          "pose": "local axis-angle radians"
+        },
+        "training_eligible": false,
+        "limitations": [
+          "In-sample input fit; marker observations not independently certified.",
+          "Elbow global peak increased; must compare robot result rather than approve solely on wrist peak.",
+          "No contact, collision, dynamics or training acceptance."
+        ]
+      },
+      "frames": 433,
+      "fps": 50,
+      "timestamp_span_s": 8.64,
+      "video_equivalent_duration_s": 8.66,
+      "original_source_frames": 1040,
+      "source_fps": 120.0,
+      "native_source_frame_first_last": [
+        0.0,
+        1036.8000000000002
+      ],
+      "format_and_kinematic_checks": {
+        "full_uniform_source_interval": true,
+        "native_clock_verified": true,
+        "finite_actual_training_poses": true,
+        "actual_loader_constructor_passed": true,
+        "hard_joint_ranges": true,
+        "coupled_ankles": true,
+        "nominal_motor_speed": true,
+        "recorded_research_acceleration_budget_on_optimized_double": true,
+        "converted_acceleration_within_measured_conversion_error_bound": true,
+        "saved_ground_within3mm": true,
+        "saved_self_proxy_within3mm": true,
+        "200hz_ground_within3mm": true,
+        "200hz_self_proxy_within3mm": true
+      },
+      "geometry": {
+        "saved_visual_floor_min_m": 0.0019677407541505987,
+        "saved_physical_floor_min_m": 0.0020036086459555708,
+        "200hz_floor_min_m": 0.0018329208779632455,
+        "saved_self_proxy_min_m": 0.0009984518049893712,
+        "200hz_self_proxy_min_m": -0.001761735162189297,
+        "saved_floor_below_minus1mm_frames": 0,
+        "saved_configured_self_contact_frames": 0,
+        "negative_self_interpolation_intervals": [
+          143,
+          144,
+          262
+        ],
+        "self_below_minus1mm_interpolation_samples": [
+          [
+            262,
+            0.25,
+            -0.001761735162189297,
+            [
+              25,
+              65
+            ]
+          ]
+        ],
+        "deepest_self_interpolation": {
+          "output_interval": 262,
+          "fraction": 0.25,
+          "geoms": [
+            25,
+            65
+          ]
+        },
+        "sampled_200hz_total_frames": 1729
+      },
+      "ranges_and_rates": {
+        "maximum_joint_range_excess_rad": 4.0836334230798244e-07,
+        "maximum_tendon_excess": 6.212810688133175e-08,
+        "tendon_violating_frames": 0,
+        "nominal_speed_fraction_max": 0.4500001907348633,
+        "maximum_joint_step_deg": 10.313279151916504,
+        "maximum_joint_speed_rad_s": 9.000034630298806,
+        "maximum_joint_acceleration_rad_s2": 150.00097453593386,
+        "waist_jerk_rms_rad_s3": [
+          1522.216481853631,
+          1703.540845535353,
+          1394.3863585448598
+        ]
+      },
+      "forces": {
+        "solved_frames": 433,
+        "missing_frames": 0,
+        "median_max_component": 0.037036310970905616,
+        "p95_max_component": 0.45447975213326297,
+        "maximum_component": 0.9143482321273496,
+        "peak_frame_0based": 307,
+        "peak_time_s": 6.14,
+        "root_force_norm_max_over_BW": 1.1102065846369107,
+        "root_moment_norm_max_over_BW_halfmeter": 0.990911518374834,
+        "no_candidate_contact_frames": 17,
+        "nominal_fit_motor_saturation_frames": 115,
+        "flag_frame_counts": {
+          "force_component_over_0.25": 58,
+          "force_component_over_0.5": 13,
+          "force_component_over_1": 0,
+          "root_force_norm_over_1BW": 2,
+          "no_contact_and_force_component_over_0.5": 4,
+          "foot_only_waist_over_nominal": 18
+        },
+        "flag_union_frame_count": 71,
+        "margin30_on_optimized_double": {
+          "motion_sha256": "a7834825bf6e57859d15b24d1e445f34922c4567fd9d1909831758498a9cb7ea",
+          "maximum_component": 0.9143513671475767,
+          "note": "Optimized double trajectory, not exact float32 training file; separate sensitivity evidence"
+        }
+      },
+      "waist": {
+        "joint_names": [
+          "waist_yaw_joint",
+          "waist_roll_joint",
+          "waist_pitch_joint"
+        ],
+        "nominal_effort_limits_nm": [
+          88.0,
+          50.0,
+          50.0
+        ],
+        "foot_only_candidate_frames": 212,
+        "foot_only_overlimit_frames": 18,
+        "overlimit_percent_of_all_frames": 4.157043879907621,
+        "foot_only_required_abs_peak_nm": [
+          57.40542347315372,
+          40.132715501351306,
+          80.76547869701946
+        ],
+        "foot_only_maximum_fraction": 1.6153095739403893,
+        "peak_frame_0based": 266,
+        "peak_time_s": 5.32,
+        "overlimit_runs": [
+          {
+            "motion_id": "cmu:90_19",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 136,
+            "last_frame_0based": 145,
+            "first_time_s": 2.72,
+            "last_time_s": 2.9,
+            "samples": 10,
+            "timestamp_span_s": 0.17999999999999972,
+            "sample_coverage_s": 0.20000000000000018,
+            "peak_frame_0based": 145,
+            "peak_time_s": 2.9,
+            "peak_value": 1.239580157912625
+          },
+          {
+            "motion_id": "cmu:90_19",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 259,
+            "last_frame_0based": 266,
+            "first_time_s": 5.18,
+            "last_time_s": 5.32,
+            "samples": 8,
+            "timestamp_span_s": 0.14000000000000057,
+            "sample_coverage_s": 0.16000000000000014,
+            "peak_frame_0based": 266,
+            "peak_time_s": 5.32,
+            "peak_value": 1.6153095739403893
+          }
+        ]
+      },
+      "fidelity": {
+        "pelvis": {
+          "position_mean_m": 0.015809573451696528,
+          "position_p95_m": 0.03366330270203879,
+          "position_max_m": 0.04998962580321091,
+          "orientation_mean_deg": 26.683425299316493,
+          "orientation_p95_deg": 43.320776735646064
+        },
+        "left_hip_roll_link": {
+          "position_mean_m": 0.08531182248767102,
+          "position_p95_m": 0.10004068019148933,
+          "position_max_m": 0.13908737364704749,
+          "orientation_mean_deg": 23.875520371639965,
+          "orientation_p95_deg": 37.10605987641117
+        },
+        "left_knee_link": {
+          "position_mean_m": 0.06965652175014322,
+          "position_p95_m": 0.12454724847440807,
+          "position_max_m": 0.14710602261633698,
+          "orientation_mean_deg": 13.940981311736214,
+          "orientation_p95_deg": 22.49685450843848
+        },
+        "left_toe_link": {
+          "position_mean_m": 0.021697030462591697,
+          "position_p95_m": 0.04106717757131343,
+          "position_max_m": 0.07030163627767234,
+          "orientation_mean_deg": 1.0530946639720402,
+          "orientation_p95_deg": 4.398615883278069
+        },
+        "right_hip_roll_link": {
+          "position_mean_m": 0.08057016382167197,
+          "position_p95_m": 0.10956124168446937,
+          "position_max_m": 0.13751636188706373,
+          "orientation_mean_deg": 26.256768983595975,
+          "orientation_p95_deg": 39.51308964243518
+        },
+        "right_knee_link": {
+          "position_mean_m": 0.0647219408995775,
+          "position_p95_m": 0.10243217351295948,
+          "position_max_m": 0.14706284854312662,
+          "orientation_mean_deg": 12.229306481429099,
+          "orientation_p95_deg": 18.745495707838206
+        },
+        "right_toe_link": {
+          "position_mean_m": 0.026685451822110958,
+          "position_p95_m": 0.04680561008978216,
+          "position_max_m": 0.09741033499269441,
+          "orientation_mean_deg": 1.2822732314325227,
+          "orientation_p95_deg": 4.043377120690568
+        },
+        "torso_link": {
+          "position_mean_m": 0.20066356928319232,
+          "position_p95_m": 0.24128525943242865,
+          "position_max_m": 0.25284971836990766,
+          "orientation_mean_deg": 3.246618102929215,
+          "orientation_p95_deg": 7.371088987315922
+        },
+        "left_shoulder_yaw_link": {
+          "position_mean_m": 0.09794695341047323,
+          "position_p95_m": 0.11589830783916123,
+          "position_max_m": 0.13161226021891143,
+          "orientation_mean_deg": 19.771903189019813,
+          "orientation_p95_deg": 29.50485790356768
+        },
+        "left_elbow_link": {
+          "position_mean_m": 0.0538064848287649,
+          "position_p95_m": 0.09657052432141884,
+          "position_max_m": 0.12125236330493908,
+          "orientation_mean_deg": 18.46981139121301,
+          "orientation_p95_deg": 31.228700083586297
+        },
+        "left_wrist_yaw_link": {
+          "position_mean_m": 0.01634810913666063,
+          "position_p95_m": 0.0458126173154854,
+          "position_max_m": 0.08092160870307422,
+          "orientation_mean_deg": 3.445050619223326,
+          "orientation_p95_deg": 13.467934609563688
+        },
+        "right_shoulder_yaw_link": {
+          "position_mean_m": 0.11270349126344419,
+          "position_p95_m": 0.13977372090315543,
+          "position_max_m": 0.16703013172117623,
+          "orientation_mean_deg": 18.840196817330792,
+          "orientation_p95_deg": 35.02938600967077
+        },
+        "right_elbow_link": {
+          "position_mean_m": 0.04482987400287623,
+          "position_p95_m": 0.08456599895644437,
+          "position_max_m": 0.1282268263253482,
+          "orientation_mean_deg": 20.895182763396132,
+          "orientation_p95_deg": 38.84104251074945
+        },
+        "right_wrist_yaw_link": {
+          "position_mean_m": 0.016505767519470884,
+          "position_p95_m": 0.03622867486517922,
+          "position_max_m": 0.09030556451763204,
+          "orientation_mean_deg": 5.18593995353547,
+          "orientation_p95_deg": 14.857589245718117
+        }
+      },
+      "admission_snapshot": {
+        "decision": "data_ready_for_controlled_training_trial",
+        "admission_level": "conditional_controlled_trial",
+        "rationale": "完整 433 帧、50 Hz 时间网格与原始 120 Hz 来源一致；实际训练文件经固定加载器读取、模型范围、耦合踝、标称速度及整段 200 Hz 几何复核。保存帧无负间隙，帧间最深代理重叠约 1.76 mm，在此前记录的 3 mm 工程复核容差内。原先突出的穿地、关节分支跳变和长时支撑缺失已处理；受力峰值由几何版约 5.54 降至约 0.914，较大残差主要在短时接触转换。按用户允许保留轻微残差、先进入试训验证的目标，批准该具体文件进入受控试验，不宣称精确动力学可行或策略已可跟踪。",
+        "remaining_risks": [
+          "200 Hz 采样在约 5.245 s 仍有 1.76 mm 的凸代理重叠；未证明连续时间或精确三角网格无碰撞。",
+          "5.48–5.54 s 及 6.08–6.14 s 有短时受力残差，6.14 s 根力矩残差范数约为体重×0.5m的0.991倍；精确轨迹动力学可行性未通过。",
+          "支撑最大高度仍约 12.3 mm，固定材料点是假设；试训需检查实际触地时序与滑动。",
+          "动作语义标签仍为候选；以 cmu:90_19 标识，不宣称已审核助跑后空翻类别。"
+        ]
+      },
+      "controlled_tracking_validated": false,
+      "policy_training_completed": false,
+      "real_robot_validated": false,
+      "reporting_scope": "Current complete training file; exploratory trial candidate, not quality-certified formal training data or exact dynamics pass",
+      "check_item_counts": {
+        "已核验": 4,
+        "仍需处理或验证": 4,
+        "未验证": 4
+      }
+    },
+    {
+      "motion_id": "cmu:85_14",
+      "bundle": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_full_balanced_trial_v1",
+      "numerical_experiment": "evaluation\\diagnostics\\cmu85_14_full_balanced_20261214_v2",
+      "training_reference": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_full_balanced_trial_v1/supermimic_reference/cmu85_14_G1_50fps.npz",
+      "training_reference_sha256": "0816de1bec17a878236f920bba16c1d9f5f7056d44f60226a4845e78b054fe04",
+      "training_qpos_sha256": "8c17009c6fe1084071205b6ca38a8f0b27950f9db7f111e77d8f5ecefe999221",
+      "bundle_integrity_sha256": "668ec5e575ad3f64e38b1779c8a8af85629b5753f2e31c3b373cdfdee02f3384",
+      "source_motion_sha256": "ed06ba19a6e2ad73591e91d283685929b3a801adb60e94c92cd5d61db1598276",
+      "raw_source_description": "BreakSequencewithFlips",
+      "source_semantics_reviewed": false,
+      "human_input_variant": {},
+      "frames": 1237,
+      "fps": 50,
+      "timestamp_span_s": 24.72,
+      "video_equivalent_duration_s": 24.74,
+      "original_source_frames": 2969,
+      "source_fps": 120.0,
+      "native_source_frame_first_last": [
+        0.0,
+        2966.3999999999996
+      ],
+      "format_and_kinematic_checks": {
+        "full_uniform_source_interval": true,
+        "native_clock_verified": true,
+        "finite_actual_training_poses": true,
+        "actual_loader_constructor_passed": true,
+        "hard_joint_ranges": true,
+        "coupled_ankles": true,
+        "nominal_motor_speed": true,
+        "recorded_research_acceleration_budget_on_optimized_double": true,
+        "converted_acceleration_within_measured_conversion_error_bound": true,
+        "saved_ground_within3mm": true,
+        "saved_self_proxy_within3mm": true,
+        "200hz_ground_within3mm": true,
+        "200hz_self_proxy_within3mm": true
+      },
+      "geometry": {
+        "saved_visual_floor_min_m": 0.001999669677500565,
+        "saved_physical_floor_min_m": 0.001977598186441651,
+        "200hz_floor_min_m": 0.0018459455957331727,
+        "saved_self_proxy_min_m": 0.0009870040947809466,
+        "200hz_self_proxy_min_m": 0.00018623921207862326,
+        "saved_floor_below_minus1mm_frames": 0,
+        "saved_configured_self_contact_frames": 0,
+        "negative_self_interpolation_intervals": [],
+        "self_below_minus1mm_interpolation_samples": [],
+        "deepest_self_interpolation": {
+          "output_interval": 88,
+          "fraction": 0.5,
+          "geoms": [
+            18,
+            35
+          ]
+        },
+        "sampled_200hz_total_frames": 4945
+      },
+      "ranges_and_rates": {
+        "maximum_joint_range_excess_rad": 1.1034011843102931e-07,
+        "maximum_tendon_excess": 1.4617741100897419e-08,
+        "tendon_violating_frames": 0,
+        "nominal_speed_fraction_max": 0.4500001907348633,
+        "maximum_joint_step_deg": 10.313243865966797,
+        "maximum_joint_speed_rad_s": 9.0000033378603,
+        "maximum_joint_acceleration_rad_s2": 150.00134706496013,
+        "waist_jerk_rms_rad_s3": [
+          3319.8523797948324,
+          3393.0890227416,
+          2683.9459542171026
+        ]
+      },
+      "forces": {
+        "solved_frames": 1237,
+        "missing_frames": 0,
+        "median_max_component": 0.1863322488264788,
+        "p95_max_component": 0.7483071313525705,
+        "maximum_component": 1.3521524102850861,
+        "peak_frame_0based": 810,
+        "peak_time_s": 16.2,
+        "root_force_norm_max_over_BW": 1.3842731183412278,
+        "root_moment_norm_max_over_BW_halfmeter": 1.3135221013562457,
+        "no_candidate_contact_frames": 45,
+        "nominal_fit_motor_saturation_frames": 551,
+        "flag_frame_counts": {
+          "force_component_over_0.25": 465,
+          "force_component_over_0.5": 164,
+          "force_component_over_1": 13,
+          "root_force_norm_over_1BW": 17,
+          "no_contact_and_force_component_over_0.5": 27,
+          "foot_only_waist_over_nominal": 87
+        },
+        "flag_union_frame_count": 491,
+        "margin30_on_optimized_double": {
+          "motion_sha256": "91a9d9a792eff0bc418667e76995b4a53051e39c41663bc2b0f066084a90b5ef",
+          "maximum_component": 1.2701873458462742,
+          "note": "Optimized double trajectory, not exact float32 training file; separate sensitivity evidence"
+        }
+      },
+      "waist": {
+        "joint_names": [
+          "waist_yaw_joint",
+          "waist_roll_joint",
+          "waist_pitch_joint"
+        ],
+        "nominal_effort_limits_nm": [
+          88.0,
+          50.0,
+          50.0
+        ],
+        "foot_only_candidate_frames": 799,
+        "foot_only_overlimit_frames": 87,
+        "overlimit_percent_of_all_frames": 7.033144704931285,
+        "foot_only_required_abs_peak_nm": [
+          95.2142036580262,
+          68.60261338302732,
+          111.75768592953594
+        ],
+        "foot_only_maximum_fraction": 2.235153718590719,
+        "peak_frame_0based": 521,
+        "peak_time_s": 10.42,
+        "overlimit_runs": [
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 61,
+            "last_frame_0based": 61,
+            "first_time_s": 1.22,
+            "last_time_s": 1.22,
+            "samples": 1,
+            "timestamp_span_s": 0.0,
+            "sample_coverage_s": 0.019999999999999574,
+            "peak_frame_0based": 61,
+            "peak_time_s": 1.22,
+            "peak_value": 1.0629902472245485
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 162,
+            "last_frame_0based": 163,
+            "first_time_s": 3.24,
+            "last_time_s": 3.26,
+            "samples": 2,
+            "timestamp_span_s": 0.019999999999999574,
+            "sample_coverage_s": 0.03999999999999915,
+            "peak_frame_0based": 163,
+            "peak_time_s": 3.26,
+            "peak_value": 1.0797149295694946
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 178,
+            "last_frame_0based": 179,
+            "first_time_s": 3.56,
+            "last_time_s": 3.58,
+            "samples": 2,
+            "timestamp_span_s": 0.020000000000000018,
+            "sample_coverage_s": 0.03999999999999915,
+            "peak_frame_0based": 179,
+            "peak_time_s": 3.58,
+            "peak_value": 1.0233252200839644
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 183,
+            "last_frame_0based": 183,
+            "first_time_s": 3.66,
+            "last_time_s": 3.66,
+            "samples": 1,
+            "timestamp_span_s": 0.0,
+            "sample_coverage_s": 0.019999999999999574,
+            "peak_frame_0based": 183,
+            "peak_time_s": 3.66,
+            "peak_value": 1.0026413974125337
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 185,
+            "last_frame_0based": 185,
+            "first_time_s": 3.7,
+            "last_time_s": 3.7,
+            "samples": 1,
+            "timestamp_span_s": 0.0,
+            "sample_coverage_s": 0.019999999999999574,
+            "peak_frame_0based": 185,
+            "peak_time_s": 3.7,
+            "peak_value": 1.0635325985651363
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 190,
+            "last_frame_0based": 190,
+            "first_time_s": 3.8,
+            "last_time_s": 3.8,
+            "samples": 1,
+            "timestamp_span_s": 0.0,
+            "sample_coverage_s": 0.019999999999999574,
+            "peak_frame_0based": 190,
+            "peak_time_s": 3.8,
+            "peak_value": 1.028873140496489
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 192,
+            "last_frame_0based": 192,
+            "first_time_s": 3.84,
+            "last_time_s": 3.84,
+            "samples": 1,
+            "timestamp_span_s": 0.0,
+            "sample_coverage_s": 0.019999999999999574,
+            "peak_frame_0based": 192,
+            "peak_time_s": 3.84,
+            "peak_value": 1.01389780666389
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 194,
+            "last_frame_0based": 194,
+            "first_time_s": 3.88,
+            "last_time_s": 3.88,
+            "samples": 1,
+            "timestamp_span_s": 0.0,
+            "sample_coverage_s": 0.019999999999999574,
+            "peak_frame_0based": 194,
+            "peak_time_s": 3.88,
+            "peak_value": 1.0028289948223676
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 198,
+            "last_frame_0based": 198,
+            "first_time_s": 3.96,
+            "last_time_s": 3.96,
+            "samples": 1,
+            "timestamp_span_s": 0.0,
+            "sample_coverage_s": 0.019999999999999574,
+            "peak_frame_0based": 198,
+            "peak_time_s": 3.96,
+            "peak_value": 1.0514195168439595
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 269,
+            "last_frame_0based": 269,
+            "first_time_s": 5.38,
+            "last_time_s": 5.38,
+            "samples": 1,
+            "timestamp_span_s": 0.0,
+            "sample_coverage_s": 0.019999999999999574,
+            "peak_frame_0based": 269,
+            "peak_time_s": 5.38,
+            "peak_value": 1.0942665080446603
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 289,
+            "last_frame_0based": 289,
+            "first_time_s": 5.78,
+            "last_time_s": 5.78,
+            "samples": 1,
+            "timestamp_span_s": 0.0,
+            "sample_coverage_s": 0.019999999999999574,
+            "peak_frame_0based": 289,
+            "peak_time_s": 5.78,
+            "peak_value": 1.246944643015471
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 325,
+            "last_frame_0based": 325,
+            "first_time_s": 6.5,
+            "last_time_s": 6.5,
+            "samples": 1,
+            "timestamp_span_s": 0.0,
+            "sample_coverage_s": 0.019999999999999574,
+            "peak_frame_0based": 325,
+            "peak_time_s": 6.5,
+            "peak_value": 1.005191655284228
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 347,
+            "last_frame_0based": 347,
+            "first_time_s": 6.94,
+            "last_time_s": 6.94,
+            "samples": 1,
+            "timestamp_span_s": 0.0,
+            "sample_coverage_s": 0.019999999999999574,
+            "peak_frame_0based": 347,
+            "peak_time_s": 6.94,
+            "peak_value": 1.0325123649763805
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 391,
+            "last_frame_0based": 391,
+            "first_time_s": 7.82,
+            "last_time_s": 7.82,
+            "samples": 1,
+            "timestamp_span_s": 0.0,
+            "sample_coverage_s": 0.019999999999999574,
+            "peak_frame_0based": 391,
+            "peak_time_s": 7.82,
+            "peak_value": 1.0078854719644132
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 439,
+            "last_frame_0based": 439,
+            "first_time_s": 8.78,
+            "last_time_s": 8.78,
+            "samples": 1,
+            "timestamp_span_s": 0.0,
+            "sample_coverage_s": 0.019999999999999574,
+            "peak_frame_0based": 439,
+            "peak_time_s": 8.78,
+            "peak_value": 1.0081080786499137
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 453,
+            "last_frame_0based": 453,
+            "first_time_s": 9.06,
+            "last_time_s": 9.06,
+            "samples": 1,
+            "timestamp_span_s": 0.0,
+            "sample_coverage_s": 0.019999999999999574,
+            "peak_frame_0based": 453,
+            "peak_time_s": 9.06,
+            "peak_value": 1.3720522676605464
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 503,
+            "last_frame_0based": 503,
+            "first_time_s": 10.06,
+            "last_time_s": 10.06,
+            "samples": 1,
+            "timestamp_span_s": 0.0,
+            "sample_coverage_s": 0.019999999999999574,
+            "peak_frame_0based": 503,
+            "peak_time_s": 10.06,
+            "peak_value": 1.0211678832101998
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 511,
+            "last_frame_0based": 525,
+            "first_time_s": 10.22,
+            "last_time_s": 10.5,
+            "samples": 15,
+            "timestamp_span_s": 0.27999999999999936,
+            "sample_coverage_s": 0.2999999999999936,
+            "peak_frame_0based": 521,
+            "peak_time_s": 10.42,
+            "peak_value": 2.235153718590719
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 557,
+            "last_frame_0based": 570,
+            "first_time_s": 11.14,
+            "last_time_s": 11.4,
+            "samples": 14,
+            "timestamp_span_s": 0.2599999999999998,
+            "sample_coverage_s": 0.27999999999999403,
+            "peak_frame_0based": 559,
+            "peak_time_s": 11.18,
+            "peak_value": 2.09729444752502
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 601,
+            "last_frame_0based": 603,
+            "first_time_s": 12.02,
+            "last_time_s": 12.06,
+            "samples": 3,
+            "timestamp_span_s": 0.040000000000000924,
+            "sample_coverage_s": 0.05999999999999872,
+            "peak_frame_0based": 601,
+            "peak_time_s": 12.02,
+            "peak_value": 1.3455222698964056
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 605,
+            "last_frame_0based": 606,
+            "first_time_s": 12.1,
+            "last_time_s": 12.12,
+            "samples": 2,
+            "timestamp_span_s": 0.019999999999999574,
+            "sample_coverage_s": 0.03999999999999915,
+            "peak_frame_0based": 606,
+            "peak_time_s": 12.12,
+            "peak_value": 1.192005108257438
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 617,
+            "last_frame_0based": 617,
+            "first_time_s": 12.34,
+            "last_time_s": 12.34,
+            "samples": 1,
+            "timestamp_span_s": 0.0,
+            "sample_coverage_s": 0.019999999999999574,
+            "peak_frame_0based": 617,
+            "peak_time_s": 12.34,
+            "peak_value": 1.0161063785512714
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 625,
+            "last_frame_0based": 625,
+            "first_time_s": 12.5,
+            "last_time_s": 12.5,
+            "samples": 1,
+            "timestamp_span_s": 0.0,
+            "sample_coverage_s": 0.019999999999999574,
+            "peak_frame_0based": 625,
+            "peak_time_s": 12.5,
+            "peak_value": 1.0547964269470207
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 628,
+            "last_frame_0based": 628,
+            "first_time_s": 12.56,
+            "last_time_s": 12.56,
+            "samples": 1,
+            "timestamp_span_s": 0.0,
+            "sample_coverage_s": 0.019999999999999574,
+            "peak_frame_0based": 628,
+            "peak_time_s": 12.56,
+            "peak_value": 1.0264094922457139
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 632,
+            "last_frame_0based": 632,
+            "first_time_s": 12.64,
+            "last_time_s": 12.64,
+            "samples": 1,
+            "timestamp_span_s": 0.0,
+            "sample_coverage_s": 0.019999999999999574,
+            "peak_frame_0based": 632,
+            "peak_time_s": 12.64,
+            "peak_value": 1.0215079904177278
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 635,
+            "last_frame_0based": 635,
+            "first_time_s": 12.7,
+            "last_time_s": 12.7,
+            "samples": 1,
+            "timestamp_span_s": 0.0,
+            "sample_coverage_s": 0.019999999999999574,
+            "peak_frame_0based": 635,
+            "peak_time_s": 12.7,
+            "peak_value": 1.0251919361356185
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 637,
+            "last_frame_0based": 638,
+            "first_time_s": 12.74,
+            "last_time_s": 12.76,
+            "samples": 2,
+            "timestamp_span_s": 0.019999999999999574,
+            "sample_coverage_s": 0.03999999999999915,
+            "peak_frame_0based": 637,
+            "peak_time_s": 12.74,
+            "peak_value": 1.0819795870230249
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 640,
+            "last_frame_0based": 640,
+            "first_time_s": 12.8,
+            "last_time_s": 12.8,
+            "samples": 1,
+            "timestamp_span_s": 0.0,
+            "sample_coverage_s": 0.019999999999999574,
+            "peak_frame_0based": 640,
+            "peak_time_s": 12.8,
+            "peak_value": 1.0064486227838592
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 656,
+            "last_frame_0based": 664,
+            "first_time_s": 13.12,
+            "last_time_s": 13.28,
+            "samples": 9,
+            "timestamp_span_s": 0.16000000000000014,
+            "sample_coverage_s": 0.17999999999999616,
+            "peak_frame_0based": 659,
+            "peak_time_s": 13.18,
+            "peak_value": 1.3780306707595267
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 795,
+            "last_frame_0based": 795,
+            "first_time_s": 15.9,
+            "last_time_s": 15.9,
+            "samples": 1,
+            "timestamp_span_s": 0.0,
+            "sample_coverage_s": 0.019999999999999574,
+            "peak_frame_0based": 795,
+            "peak_time_s": 15.9,
+            "peak_value": 1.0681777836394541
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 799,
+            "last_frame_0based": 804,
+            "first_time_s": 15.98,
+            "last_time_s": 16.08,
+            "samples": 6,
+            "timestamp_span_s": 0.09999999999999787,
+            "sample_coverage_s": 0.11999999999999744,
+            "peak_frame_0based": 804,
+            "peak_time_s": 16.08,
+            "peak_value": 1.3364283808380797
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 807,
+            "last_frame_0based": 807,
+            "first_time_s": 16.14,
+            "last_time_s": 16.14,
+            "samples": 1,
+            "timestamp_span_s": 0.0,
+            "sample_coverage_s": 0.019999999999999574,
+            "peak_frame_0based": 807,
+            "peak_time_s": 16.14,
+            "peak_value": 1.172720711095881
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 1084,
+            "last_frame_0based": 1086,
+            "first_time_s": 21.68,
+            "last_time_s": 21.72,
+            "samples": 3,
+            "timestamp_span_s": 0.03999999999999915,
+            "sample_coverage_s": 0.05999999999999872,
+            "peak_frame_0based": 1084,
+            "peak_time_s": 21.68,
+            "peak_value": 1.1203890450553444
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 1092,
+            "last_frame_0based": 1095,
+            "first_time_s": 21.84,
+            "last_time_s": 21.9,
+            "samples": 4,
+            "timestamp_span_s": 0.05999999999999872,
+            "sample_coverage_s": 0.0799999999999983,
+            "peak_frame_0based": 1093,
+            "peak_time_s": 21.86,
+            "peak_value": 1.0691762457751741
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 1101,
+            "last_frame_0based": 1101,
+            "first_time_s": 22.02,
+            "last_time_s": 22.02,
+            "samples": 1,
+            "timestamp_span_s": 0.0,
+            "sample_coverage_s": 0.019999999999999574,
+            "peak_frame_0based": 1101,
+            "peak_time_s": 22.02,
+            "peak_value": 1.0156261087789584
+          },
+          {
+            "motion_id": "cmu:85_14",
+            "event": "foot_only_waist_over_nominal",
+            "first_frame_0based": 1126,
+            "last_frame_0based": 1126,
+            "first_time_s": 22.52,
+            "last_time_s": 22.52,
+            "samples": 1,
+            "timestamp_span_s": 0.0,
+            "sample_coverage_s": 0.019999999999999574,
+            "peak_frame_0based": 1126,
+            "peak_time_s": 22.52,
+            "peak_value": 1.0699820041316326
+          }
+        ]
+      },
+      "fidelity": {
+        "pelvis": {
+          "position_mean_m": 0.022695176873068764,
+          "position_p95_m": 0.04424876919881089,
+          "position_max_m": 0.06173971839233534,
+          "orientation_mean_deg": 17.768793014161396,
+          "orientation_p95_deg": 31.38867002551905
+        },
+        "left_hip_roll_link": {
+          "position_mean_m": 0.09410511396345378,
+          "position_p95_m": 0.12383470533707656,
+          "position_max_m": 0.14419897273835255,
+          "orientation_mean_deg": 21.14685446247857,
+          "orientation_p95_deg": 34.41805814325605
+        },
+        "left_knee_link": {
+          "position_mean_m": 0.08753686768420274,
+          "position_p95_m": 0.13432140507714643,
+          "position_max_m": 0.24439845429161045,
+          "orientation_mean_deg": 12.444920780815066,
+          "orientation_p95_deg": 22.23441005682278
+        },
+        "left_toe_link": {
+          "position_mean_m": 0.018157081632866837,
+          "position_p95_m": 0.040990284112818465,
+          "position_max_m": 0.10095510519482581,
+          "orientation_mean_deg": 1.0799836726554635,
+          "orientation_p95_deg": 4.842251047719701
+        },
+        "right_hip_roll_link": {
+          "position_mean_m": 0.09487193106724666,
+          "position_p95_m": 0.12418537114107005,
+          "position_max_m": 0.14300457823883717,
+          "orientation_mean_deg": 24.23345519796872,
+          "orientation_p95_deg": 33.27566349332258
+        },
+        "right_knee_link": {
+          "position_mean_m": 0.09700876642853323,
+          "position_p95_m": 0.12051984132465138,
+          "position_max_m": 0.1570036262645552,
+          "orientation_mean_deg": 9.916799424590646,
+          "orientation_p95_deg": 19.16720112699803
+        },
+        "right_toe_link": {
+          "position_mean_m": 0.02403237683628725,
+          "position_p95_m": 0.05025260318786465,
+          "position_max_m": 0.08326629661934118,
+          "orientation_mean_deg": 1.6580337470560893,
+          "orientation_p95_deg": 5.802768736811482
+        },
+        "torso_link": {
+          "position_mean_m": 0.20349634788037316,
+          "position_p95_m": 0.24638838641890323,
+          "position_max_m": 0.2716820216983528,
+          "orientation_mean_deg": 5.5756266743254335,
+          "orientation_p95_deg": 17.020302695830527
+        },
+        "left_shoulder_yaw_link": {
+          "position_mean_m": 0.11274137653373162,
+          "position_p95_m": 0.1422636330990115,
+          "position_max_m": 0.1655013982317256,
+          "orientation_mean_deg": 20.687476277078467,
+          "orientation_p95_deg": 35.31277101405068
+        },
+        "left_elbow_link": {
+          "position_mean_m": 0.0491804187724833,
+          "position_p95_m": 0.08172295657180259,
+          "position_max_m": 0.12430972599853478,
+          "orientation_mean_deg": 21.09075220931334,
+          "orientation_p95_deg": 35.74926490575804
+        },
+        "left_wrist_yaw_link": {
+          "position_mean_m": 0.023986452320484086,
+          "position_p95_m": 0.06069732242883014,
+          "position_max_m": 0.08539445951716232,
+          "orientation_mean_deg": 5.4079284568843375,
+          "orientation_p95_deg": 16.6845597125501
+        },
+        "right_shoulder_yaw_link": {
+          "position_mean_m": 0.11392513619043514,
+          "position_p95_m": 0.1442449338088003,
+          "position_max_m": 0.1696103874440847,
+          "orientation_mean_deg": 21.57602663946049,
+          "orientation_p95_deg": 36.69974455806686
+        },
+        "right_elbow_link": {
+          "position_mean_m": 0.04437808746048807,
+          "position_p95_m": 0.07570812508913884,
+          "position_max_m": 0.09923772092789103,
+          "orientation_mean_deg": 19.198460352987755,
+          "orientation_p95_deg": 33.19961631127092
+        },
+        "right_wrist_yaw_link": {
+          "position_mean_m": 0.025933014260611578,
+          "position_p95_m": 0.07118575541858836,
+          "position_max_m": 0.10148182432261656,
+          "orientation_mean_deg": 4.328765475976685,
+          "orientation_p95_deg": 13.184245370519527
+        }
+      },
+      "admission_snapshot": {
+        "decision": "data_ready_for_controlled_training_trial",
+        "admission_level": "conditional_full_motion_reference_candidate_with_known_dynamics_risk",
+        "rationale": "????1237??50Hz?24.72s???12???????????????????????????/???????????200Hz????????????????1.761??1.352?????????????138??112Nm???jerk RMS???4%?9%???????????????????????????????????????????????????????????????????????????????",
+        "remaining_risks": [
+          "??????????????????111.8Nm???????50Nm???87????????????????????????????????????",
+          "16.20s????????????????15/30mm????????1.352/1.270??????????????",
+          "??jerk????????????????????????????????????????????",
+          "200Hz?????????????????????????????????"
+        ]
+      },
+      "controlled_tracking_validated": false,
+      "policy_training_completed": false,
+      "real_robot_validated": false,
+      "reporting_scope": "Current complete training file; exploratory trial candidate, not quality-certified formal training data or exact dynamics pass",
+      "check_item_counts": {
+        "已核验": 5,
+        "仍需处理或验证": 3,
+        "未验证": 4
+      }
+    }
+  ],
+  "category_definitions": [
+    {
+      "id": "C01",
+      "name": "完整性与时间基准"
+    },
+    {
+      "id": "C02",
+      "name": "格式、四元数与参考加载"
+    },
+    {
+      "id": "C03",
+      "name": "关节范围、耦合踝与标称速度"
+    },
+    {
+      "id": "C04",
+      "name": "地面几何（保存帧与200Hz）"
+    },
+    {
+      "id": "C05",
+      "name": "自碰代理几何（保存帧与200Hz）"
+    },
+    {
+      "id": "C06",
+      "name": "动作平顺性与快速变化"
+    },
+    {
+      "id": "C07",
+      "name": "足部候选支撑时必要腰力矩"
+    },
+    {
+      "id": "C08",
+      "name": "接触、腾空与根受力残差"
+    },
+    {
+      "id": "C09",
+      "name": "全身动作还原的正式人工验收"
+    },
+    {
+      "id": "C10",
+      "name": "动作语义标签"
+    },
+    {
+      "id": "C11",
+      "name": "闭环跟踪与策略训练"
+    },
+    {
+      "id": "C12",
+      "name": "实机验证"
+    }
+  ],
+  "check_item_counts_total": {
+    "已核验": 9,
+    "仍需处理或验证": 7,
+    "未验证": 8
+  },
+  "counting_note": "12 categories per motion,24 review items; not24 distinct faults. Diagnostic masks overlap; counts must not be summed as unique bad frames.",
+  "waist_effort_scope": "M*qacc+bias-passive; necessary effort only under the selected foot-only candidate support assumption. Other contact configurations need force allocation.",
+  "threshold_notes": {
+    "force_component_0_25_0_5_1": "Uncalibrated diagnosis triggers, not trainability laws",
+    "nominal_waist_fraction_1_00001": "Nominal model bound plus numerical tolerance, conditional on foot-only support",
+    "sample_coverage": "N/FPS; timestamp span=(N-1)/FPS for consecutive frames, neither proves continuous-time duration"
+  },
+  "shared_robot_model": "evaluation/diagnostics/cmu90_19_supermimic_contract_v1/training_g1_diagnostic.xml",
+  "shared_robot_model_sha256": "0a8c755b327ecf9600713934bb6ed80f7e1bf8ff59c19330548eabdc795ad8aa",
+  "body_weight_N": 327.07660302000005,
+  "producer_sha256": "bd699e6bd56908ee7c4b674ad49d559736a8a5c23f871b9aaaf71476a32ce279",
+  "rates_module_sha256": "41cd7a4b0e53aac48eaf02c996a1cab3c74c4a0d7f58b9afb1e207b9ee2e1351",
+  "evidence_sha256": {
+    "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_trial_v2/integrity.json": "a580652b060b490b3b7155f88058af7be949c052fa30b405cf34006a35f9d5fa",
+    "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_trial_v2/report.json": "d7d0079e7bae55abcd73bac94b66050eb0146ee4a316cf0ee6ea2b0cc87a770d",
+    "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_trial_v2/profile.json": "f0ecfe5b55623ef359f772c7bdc14be6393718b9561321a16f88cb75ed2f0d4d",
+    "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_trial_v2/admission.json": "8b87312719f4eb4a0428d57e7cb5e39620006fbc57182f111a92aa83f8e33cba",
+    "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_trial_v2/supermimic_reference/cmu90_19_G1_50fps.npz": "be65fd7e171da057efe08946e399adfbd41435e02340359f6c0a0d711e80ae0b",
+    "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_trial_v2/supermimic_reference/reference_qpos_50fps.npz": "bca396a0102f2b26cb06f34da35064158465732346ee5cf250d2ea01cf1668fe",
+    "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_trial_v2/trial_review.json": "2e3d4b60065cd8f411cda17d956f5b73cf21315b151d2c4675921fe509cdb4f8",
+    "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_trial_v2/training_file_audit.json": "bc5e4f3b5a74df2d4f76b76be7442649231f770c36b60dcb66892ec942b6fb7d",
+    "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_trial_v2/training_file_interpolation_audit.json": "ac49b0a750ef5927eb978e7bd74e48ce79f7b3eaca7b4908a8c0dab78e8902e4",
+    "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_trial_v2/supermimic_reference/dynamics_screen/report.json": "499dfb323c5ed20625ee51ffe332f096f6a79b1d340dcd8ef931cd0d537b5bbc",
+    "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_trial_v2/supermimic_reference/dynamics_screen/frames.csv": "f17d0b20226fe7f0c5b97412bca3b03bbb4b1725068783512642e7d2ee28868c",
+    "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_trial_v2/supermimic_reference/dynamics_screen/residuals.npz": "0641780d2e3993959d47b38a18efff57763fb325f0006fc6b6ba6c9668a5c610",
+    "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_trial_v2/dynamics_margin30.json": "27ada66988757577ad712b52acf685d5d7040a8736e19082f8c590dcd4dcddc1",
+    "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_full_balanced_trial_v1/integrity.json": "668ec5e575ad3f64e38b1779c8a8af85629b5753f2e31c3b373cdfdee02f3384",
+    "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_full_balanced_trial_v1/report.json": "6862f2f6f1b02b22c15abd8b083c1aa5916db319657cf549ec10ca6a549ad9dc",
+    "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_full_balanced_trial_v1/profile.json": "5a98d3978910b86aa7b1c1b8fb6ad24556ceae36ee22a06497d6f63b2b683b94",
+    "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_full_balanced_trial_v1/admission.json": "c7aeb34829fb1db868d6c9e6597c71241cf942c0c82605caa9877661ddeac0af",
+    "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_full_balanced_trial_v1/supermimic_reference/cmu85_14_G1_50fps.npz": "0816de1bec17a878236f920bba16c1d9f5f7056d44f60226a4845e78b054fe04",
+    "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_full_balanced_trial_v1/supermimic_reference/reference_qpos_50fps.npz": "8c17009c6fe1084071205b6ca38a8f0b27950f9db7f111e77d8f5ecefe999221",
+    "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_full_balanced_trial_v1/trial_review.json": "64c023c81038ea9e72bed874d60e9c9b815249805d9b4a2244657ef901ead31c",
+    "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_full_balanced_trial_v1/training_file_audit.json": "4511bd5a53350a7a75dd0edccbc49c631c5f3e01d7a962153b8e33f1342725fe",
+    "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_full_balanced_trial_v1/training_file_interpolation_audit.json": "ac0eb536d3d6c5be39995acd7a6386d95d1d6a0d1e8ad08fd9bf4f076204fa25",
+    "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_full_balanced_trial_v1/supermimic_reference/dynamics_screen/report.json": "cd0f95ed994bb74820c42ffb186749f2e89eb3d591abf1eb8dfe872e5a816e10",
+    "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_full_balanced_trial_v1/supermimic_reference/dynamics_screen/frames.csv": "17c668e2529913f696a4a8605332af986c3071ac546c28dc1666c449ae7fcf1f",
+    "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_full_balanced_trial_v1/supermimic_reference/dynamics_screen/residuals.npz": "ea686974209878ae00d57eed418bab4e2784a008e71af1aacfd8c184e9b71ce3",
+    "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_full_balanced_trial_v1/dynamics_margin30.json": "f0ac890f7e1ed4141e52653de1e0caec6b58bd8c07b5c5d831b6083582e51291"
+  },
+  "no_source_mutation_or_new_optimization": true
+}

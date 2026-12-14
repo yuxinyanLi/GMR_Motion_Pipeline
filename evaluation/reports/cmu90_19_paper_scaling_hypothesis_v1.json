@@ -1,0 +1,19 @@
+{
+  "status": "scaling_hypothesis_not_verified_cause",
+  "paper": "https://arxiv.org/html/2510.02252v1#S4",
+  "human_trace_sha256": "849b4a02a338c8d2cf28611df7bcecee3d15fe3e832bbd44502252883314e6ee",
+  "mapping_sha256": "9b1d73ec69477d64fec20daba06cde38ffe7a0aa87ee916132719be47203a5ff",
+  "window_s": [
+    5.82,
+    6.2
+  ],
+  "effective_root_scale": 0.8207545806715354,
+  "effective_right_wrist_scale": 0.729559627263587,
+  "root_scale_difference_xy_term_max_m": 0.04196860268712044,
+  "derivation": "p_target=s_hand*p_hand+(s_root-s_hand)*p_root; before rotation-dependent positional offsets",
+  "limitations": [
+    "A wrist joint is not a fixed palm contact point",
+    "This isolates one target term, not total target slip or robot slip",
+    "No retarget, source change or training acceptance"
+  ]
+}

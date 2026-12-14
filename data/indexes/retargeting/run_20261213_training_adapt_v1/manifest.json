@@ -1,0 +1,44 @@
+{
+  "status": "complete_geometry_candidates_not_training_set",
+  "clips": [
+    {
+      "motion_id": "cmu:90_19",
+      "variant": "training_adapt_geometry_v1",
+      "stage": "geometry_candidate_pending_force_repair",
+      "output_dir": "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_geometry_v1",
+      "robot_motion_npz": "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_geometry_v1/robot_motion.npz",
+      "training_format_npz": "projects/01_run_up_backflip/outputs/unitree_g1/cmu_90_19/run_20261213_training_adapt_geometry_v1/supermimic_reference/cmu90_19_G1_50fps.npz",
+      "frames": 433,
+      "fps": 50,
+      "robot_motion_sha256": "16d734e731e866232dee0680b21358301d307498e476f12042fa4293e8585861",
+      "training_format_sha256": "585d5a0fbaccc5191790f189b950bc77bf9f869aa364b3142c3df8f8bb3b7ba3",
+      "data_ready_for_training_trial": false,
+      "controlled_tracking_validated": false,
+      "policy_training_completed": false,
+      "semantic_label_reviewed": false
+    },
+    {
+      "motion_id": "cmu:85_14",
+      "variant": "training_adapt_geometry_v1",
+      "stage": "geometry_candidate_pending_force_repair",
+      "output_dir": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261213_training_adapt_geometry_v1",
+      "robot_motion_npz": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261213_training_adapt_geometry_v1/robot_motion.npz",
+      "training_format_npz": "projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261213_training_adapt_geometry_v1/supermimic_reference/cmu85_14_G1_50fps.npz",
+      "frames": 1237,
+      "fps": 50,
+      "robot_motion_sha256": "9cd96580da4681daa9b0c531a6ff9740f4f0dcc1d10873a0300e4adea902b92c",
+      "training_format_sha256": "46a0e15cdd5504f92a86d4da67198b1926cda04844a9323fdfe6691d3f8671f7",
+      "data_ready_for_training_trial": false,
+      "controlled_tracking_validated": false,
+      "policy_training_completed": false,
+      "semantic_label_reviewed": false
+    }
+  ],
+  "data_ready_for_training_trial_count": 0,
+  "notes": [
+    "Actual full NPZ/PKL are in each owning project output directory; CSV is only an index",
+    "Paper baselines and original input preserved",
+    "Force/moment adaptation continues in separately named experiments; no training or upload"
+  ],
+  "quality_note": "docs/质量排查/run_20261212_projects_v1/整段训练适配与验收_20261213.md"
+}
