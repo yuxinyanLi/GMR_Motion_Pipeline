@@ -1,0 +1,113 @@
+{
+  "scope": "Public aggregate summary only; complete licensed motion arrays, per-frame diagnostics, models and videos remain local.",
+  "robot": "booster_k1",
+  "latest_85_14": {
+    "reference": "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261218_k1_85_balanced_final_v4/reference/cmu85_14_K1_50fps.npz",
+    "sha256": "0207a7255d77dd80dd92f00a06d4b8c7b2073247b492eed710c57b3ee986358a",
+    "frames": 1237,
+    "fps": 50,
+    "time_span_s": 24.72,
+    "method": "Independent constrained temporal adaptation after GMR baseline; actual SO3 root angular-rate penalties, joint smoothing and staged force-fit repairs",
+    "status": "continuity_improved_reference_with_documented_contact_limitations",
+    "fidelity": {
+      "mean_m": 0.09110275514227342,
+      "p95_m": 0.17446164387500182,
+      "mean_orientation_deg": 13.073755295615438,
+      "note": "Mapped body origins and rotations; includes zero-position-weight upstream tasks, not marker fitting accuracy"
+    },
+    "dynamics": {
+      "motion_id": "cmu:85_14",
+      "reference": "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261218_k1_85_smooth_flight_v57/reference/cmu85_14_K1_50fps.npz",
+      "sha256": "0207a7255d77dd80dd92f00a06d4b8c7b2073247b492eed710c57b3ee986358a",
+      "frames": 1237,
+      "all_frames_solved": true,
+      "contact_query_margin_m": 0.015,
+      "component_median": 0.11816171133979743,
+      "component_p95": 0.729733530899982,
+      "component_peak": 1.3498229877895376,
+      "component_peak_time_s": 15.14,
+      "root_force_residual_peak_over_bw": 1.5962998571260802,
+      "no_candidate_contact_frames": 54,
+      "limitations": "Candidate contact and nominal XML motor-force bounds, not measured forces, calibrated training criteria, closed-loop tracking or hardware proof"
+    },
+    "sampled_geometry": {
+      "samples": 4945,
+      "minimum_physical_surface_z_m": 2.9996416214830846e-05,
+      "minimum_visual_surface_z_m": 3.096027712504168e-05,
+      "physical_penetration_over_1mm_samples": 0,
+      "physical_penetration_over_10mm_samples": 0,
+      "internal_negative_contact_samples": 0
+    },
+    "continuity_window_comparison": {
+      "v3": {
+        "window_s": [
+          20.5,
+          22.2
+        ],
+        "joint_acceleration_peak_rad_s2": 200.0013366341591,
+        "joint_acceleration_rms_rad_s2": 70.06285146865764,
+        "joint_jerk_rms_rad_s3": 3970.222789312787,
+        "root_angular_acceleration_peak_rad_s2": 577.0721111127864,
+        "root_angular_speed_peak_rad_s": 15.240323728829651,
+        "whole_clip_root_angular_acceleration_peak_rad_s2": 577.0721111127864,
+        "hand_candidate_horizontal_speed_peak_m_s": 5.274891612389461
+      },
+      "v4": {
+        "window_s": [
+          20.5,
+          22.2
+        ],
+        "joint_acceleration_peak_rad_s2": 99.99990463256836,
+        "joint_acceleration_rms_rad_s2": 19.3070166480214,
+        "joint_jerk_rms_rad_s3": 524.1337950302515,
+        "root_angular_acceleration_peak_rad_s2": 288.4567733937716,
+        "root_angular_speed_peak_rad_s": 7.823971306008233,
+        "whole_clip_root_angular_acceleration_peak_rad_s2": 412.38116990315456,
+        "hand_candidate_horizontal_speed_peak_m_s": 1.9443683887794103
+      }
+    },
+    "max_hinge_change_deg": 16.09103775995794,
+    "max_root_translation_change_m": 0.05906448434270582,
+    "max_root_rotation_change_deg": 13.765554541456604,
+    "unchanged_outside_variable_frame_interval": [
+      1002,
+      1118
+    ],
+    "video": "visualization/demos/k1_review_20261218_v2/cmu85_14_K1_CONTINUITY_v4_FULL_50fps.mp4",
+    "evidence": {
+      "geometry": {
+        "path": "evaluation/diagnostics/k1_85_smooth_flight_v57_geometry_v1/summary.json",
+        "sha256": "1f8c5b3328a657408ab465bdc70fe3338cd0778e3298f5bb4b9d97ff111149aa"
+      },
+      "dynamics": {
+        "path": "evaluation/diagnostics/k1_85_smooth_flight_v57_dynamics_v1/report.json",
+        "sha256": "3b84a23bbf018cb3c82f88793ad45488444c0d33de4f4f274bc06ee964b1c7be"
+      },
+      "fidelity": {
+        "path": "evaluation/diagnostics/k1_85_smooth_flight_v57_quality_v1/report.json",
+        "sha256": "692005c6d215a61ef3d3121941fdcb0721e4c813b262bb43f80fbf2f0d36d1b5"
+      },
+      "continuity_comparison": {
+        "path": "evaluation/diagnostics/k1_85_21s_continuity_review_v1/report.json",
+        "sha256": "5cdf55c32487af4fc03a9764021f5cb09c74be75452f27da1e144984ff4c276f"
+      }
+    }
+  },
+  "frozen_90_19": {
+    "reference": "projects/01_run_up_backflip/outputs/booster_k1/cmu_90_19/run_20261218_k1_preserve_merge_v16/reference/cmu90_19_K1_50fps.npz",
+    "sha256": "5e265b710315c7a2e3b5bb6c307e2dcf062569795b83e09cae2ebc3d35e20d3b",
+    "frames": 433,
+    "fps": 50,
+    "modified": false
+  },
+  "limitations": [
+    "A lower force-fit residual does not establish sticking/friction feasibility.",
+    "Near-ground hand material-point horizontal speed remains up to 1.944 m/s; this is not certified stationary support.",
+    "Window metrics do not replace whole-clip metrics; root angular acceleration outside the inspected window remains up to 412.381 rad/s^2.",
+    "Whole-clip hinge speed peak changes from 8.000034 to 8.001000 rad/s (approximately +0.000965 rad/s), with a research budget of 8.001.",
+    "Relative to v3, mean mapped-position error increases approximately 1.068 mm, P95 increases 2.638 mm, mean orientation error increases 0.492 degrees.",
+    "Legacy training_eligible=false remains unchanged; this package is not a training or hardware certificate."
+  ],
+  "training_assessment": "out_of_scope",
+  "tests": "30 unittest tests passed, including actual SO3 residual derivatives and trajectory/force/geometry safeguards"
+}

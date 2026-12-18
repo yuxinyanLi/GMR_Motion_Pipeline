@@ -1,0 +1,22 @@
+{
+  "selected": "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261218_k1_85_balanced_final_v2/reference/cmu85_14_K1_50fps.npz",
+  "sha256": "4a635156cf26d460ca9b53c1b61d3c5052d4d377178eaa63a21b54667d116659",
+  "audited_reference": "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261218_k1_85_translation_air_v44/reference/cmu85_14_K1_50fps.npz",
+  "audited_sha256": "4a635156cf26d460ca9b53c1b61d3c5052d4d377178eaa63a21b54667d116659",
+  "all_npz_arrays_identical": true,
+  "byte_identical": true,
+  "training_started": false,
+  "training_eligible": false,
+  "evidence": [
+    "evaluation/diagnostics/k1_85_translation_v44_dynamics_v1/report.json",
+    "evaluation/diagnostics/k1_85_translation_v44_geometry_v1/summary.json",
+    "evaluation/diagnostics/k1_85_translation_v44_quality_v1/report.json",
+    "evaluation/diagnostics/k1_85_translation_v44_invariants_v1/report.json"
+  ],
+  "evidence_sha256": {
+    "evaluation/diagnostics/k1_85_translation_v44_dynamics_v1/report.json": "87c39509a45f3719f35ceae7088c2503cf73d1f609dc331d861eee8e1413b322",
+    "evaluation/diagnostics/k1_85_translation_v44_geometry_v1/summary.json": "05316a66aaa6fcb0057b25915f1fb5503b43b273fba2f633a91c0b826dd3a932",
+    "evaluation/diagnostics/k1_85_translation_v44_quality_v1/report.json": "d663387f954211d28df422ff3a1ff8f589646d10c0515b0214feacd80955e3d0",
+    "evaluation/diagnostics/k1_85_translation_v44_invariants_v1/report.json": "b011c739ee01ee5c146f082cee1a10286b09747dcbf18fadf5a1a080e7c3d6c1"
+  }
+}

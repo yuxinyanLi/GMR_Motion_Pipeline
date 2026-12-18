@@ -28,6 +28,7 @@ class TemporalSettings:
     qp_eps: float = 1e-6
     geometry_tolerance_m: float = 1e-5
     qp_objective_scale: float = 1.
+    line_search_alphas: tuple = (1., .5, .25, .125, .0625, .03125)
 
 
 def derivative_operators(n,dimension,dt):
@@ -86,8 +87,8 @@ def solve_hinge_trajectory(initial,lower,upper,evaluate,settings,progress=None,c
             break
         dx=answer.x.copy();dx[fixed]=0.
         oldobj=objective(z,r);oldmerit=oldobj+1e7*(infeasibility(z)+meta.get('geometry_violation_squared',0.)+meta.get('collision_violation_squared',0.))+1e6*meta.get('centroidal_force_violation_l1_scaled',0.)
-        accepted=False
-        for alpha in (1.,.5,.25,.125,.0625,.03125):
+        accepted=False;first_rejection=None
+        for alpha in settings.line_search_alphas:
             candidate=(z+alpha*dx).reshape(n,d)
             cr,_,_,_,cm=evaluate(candidate,False)
             merit=objective(candidate.ravel(),cr)+1e7*(infeasibility(candidate.ravel())+cm.get('geometry_violation_squared',0.)+cm.get('collision_violation_squared',0.))+1e6*cm.get('centroidal_force_violation_l1_scaled',0.)
@@ -98,6 +99,13 @@ def solve_hinge_trajectory(initial,lower,upper,evaluate,settings,progress=None,c
             support_threshold=max(meta.get('support_height_limit_m',np.inf)+settings.geometry_tolerance_m,meta.get('max_support_height_m',0.)-1e-6)
             if merit<=oldmerit+1e-7 and cm.get('quality_guard_ok',True) and cm['min_variable_mesh_clearance_m']>=floor_threshold and cm.get('minimum_self_distance_m',np.inf)>=collision_threshold and cm.get('centroidal_force_constraint_violation_max',0.)<=force_threshold and cm.get('max_support_height_m',0.)<=support_threshold:
                 x=candidate;accepted=True;break
+            if first_rejection is None:
+                first_rejection={'alpha':alpha,'merit_before':oldmerit,'merit_candidate':merit,
+                    'failed_checks':[name for name,ok in [('merit',merit<=oldmerit+1e-7),('quality_guard',cm.get('quality_guard_ok',True)),
+                        ('floor',cm['min_variable_mesh_clearance_m']>=floor_threshold),('self_collision',cm.get('minimum_self_distance_m',np.inf)>=collision_threshold),
+                        ('force_constraint',cm.get('centroidal_force_constraint_violation_max',0.)<=force_threshold),('support_height',cm.get('max_support_height_m',0.)<=support_threshold)] if not ok],
+                    'floor_m':cm['min_variable_mesh_clearance_m'],'self_distance_m':cm.get('minimum_self_distance_m'),
+                    'fidelity':cm.get('fidelity'),'force_peaks':{k:v for k,v in cm.get('force_fit',{}).items() if k in ['maximum_residual_component','maximum_root_force_residual_over_bw','unweighted_norm_max']}}
         entry={'iteration':it,'objective_before':oldobj,'objective_after':objective(x.ravel(),cr) if accepted else oldobj,
             'restoration_velocity_factor':vfactor,'restoration_acceleration_factor':afactor,
             'qp_status':answer.info.status,'alpha':alpha if accepted else 0.,'accepted':accepted,
@@ -108,6 +116,7 @@ def solve_hinge_trajectory(initial,lower,upper,evaluate,settings,progress=None,c
         for key in ['max_support_height_m','max_coupled_tendon_violation','centroidal_force_constraint_violation_max','minimum_normal_force_over_bw','flight_force_residual_max_over_bw']:
             if key in meta:entry[key]=cm[key] if accepted else meta[key]
         log.append(entry)
+        if first_rejection is not None:entry['first_rejected_trial']=first_rejection
         if progress:progress(entry)
         if checkpoint and accepted:checkpoint(x,log)
         if not accepted or np.abs(alpha*dx).max()<1e-5:break

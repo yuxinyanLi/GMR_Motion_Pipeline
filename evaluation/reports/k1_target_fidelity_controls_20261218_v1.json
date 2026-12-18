@@ -1,0 +1,42 @@
+[
+  {
+    "motion_id": "90_19",
+    "run": "run_20261217_k1_pair_baseline_v1",
+    "fidelity": {
+      "mean_m": 0.08856505238917911,
+      "p95_m": 0.1611535385856826,
+      "mean_orientation_deg": 9.791122224326108,
+      "note": "Mapped body origins and rotations; includes zero-position-weight upstream tasks, not marker fitting accuracy"
+    }
+  },
+  {
+    "motion_id": "90_19",
+    "run": "run_20261217_k1_forcefit90_v3",
+    "fidelity": {
+      "mean_m": 0.11144345303243648,
+      "p95_m": 0.22856575844572236,
+      "mean_orientation_deg": 13.493733582089371,
+      "note": "Mapped body origins and rotations; includes zero-position-weight upstream tasks, not marker fitting accuracy"
+    }
+  },
+  {
+    "motion_id": "85_14",
+    "run": "run_20261217_k1_pair_baseline_v1",
+    "fidelity": {
+      "mean_m": 0.0845412581835121,
+      "p95_m": 0.16469962976478,
+      "mean_orientation_deg": 11.15583639409913,
+      "note": "Mapped body origins and rotations; includes zero-position-weight upstream tasks, not marker fitting accuracy"
+    }
+  },
+  {
+    "motion_id": "85_14",
+    "run": "run_20261218_k1_ballistic85_v7",
+    "fidelity": {
+      "mean_m": 0.08961245548707902,
+      "p95_m": 0.1727454756992617,
+      "mean_orientation_deg": 12.480353756697262,
+      "note": "Mapped body origins and rotations; includes zero-position-weight upstream tasks, not marker fitting accuracy"
+    }
+  }
+]

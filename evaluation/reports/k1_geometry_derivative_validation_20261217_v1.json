@@ -1,0 +1,16 @@
+[
+  {
+    "motion_id": "cmu:90_19",
+    "time_s": 3.545,
+    "signed_penetration_distance_m": -0.07607591369888807,
+    "full_tangent_jacobian_max_error": 1.6044218558386447e-05,
+    "passed": true
+  },
+  {
+    "motion_id": "cmu:85_14",
+    "time_s": 17.97,
+    "signed_penetration_distance_m": -0.07326161352389458,
+    "full_tangent_jacobian_max_error": 1.8385942220228157e-05,
+    "passed": true
+  }
+]

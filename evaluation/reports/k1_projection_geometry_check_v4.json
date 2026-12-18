@@ -1,0 +1,16 @@
+[
+  {
+    "motion": "evaluation\\diagnostics\\k1_alternating_projection_v4\\cmu_85_14\\motion.npz",
+    "frames": 1237,
+    "minimum_floor_m": -9.460089505919367e-07,
+    "minimum_self_m": 0.0004854672609224367,
+    "joint_velocity_max": 11.117019788376869
+  },
+  {
+    "motion": "evaluation\\diagnostics\\k1_alternating_projection_v4\\cmu_90_19\\motion.npz",
+    "frames": 433,
+    "minimum_floor_m": -8.983068231008251e-07,
+    "minimum_self_m": 0.0004990137590146336,
+    "joint_velocity_max": 8.3928134266154
+  }
+]

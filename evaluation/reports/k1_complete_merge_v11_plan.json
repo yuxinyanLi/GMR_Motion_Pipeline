@@ -1,0 +1,24 @@
+{
+  "motions": [
+    {
+      "clip": "90_19",
+      "seed": "projects/01_run_up_backflip/outputs/booster_k1/cmu_90_19/run_20261217_k1_forcefit90_v3",
+      "parts": [
+        "projects/01_run_up_backflip/outputs/booster_k1/cmu_90_19/run_20261218_k1_local_trust90_early_v10",
+        "projects/01_run_up_backflip/outputs/booster_k1/cmu_90_19/run_20261218_k1_local_trust90_v9",
+        "projects/01_run_up_backflip/outputs/booster_k1/cmu_90_19/run_20261218_k1_local_trust90_tail_v10"
+      ],
+      "output": "projects/01_run_up_backflip/outputs/booster_k1/cmu_90_19/run_20261218_k1_complete_merge_v11"
+    },
+    {
+      "clip": "85_14",
+      "seed": "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261218_k1_ballistic85_v7",
+      "parts": [
+        "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261218_k1_local_trust85_mid_v8",
+        "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261218_k1_local_trust85_flip_v9",
+        "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261218_k1_local_trust85_late_v8"
+      ],
+      "output": "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261218_k1_complete_merge_v11"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "robot": "booster_k1",
+  "scope": "Diagnostic candidates only; not training admission",
+  "references": [
+    {
+      "motion_id": "cmu:90_19",
+      "version": "run_20261217_k1_geometry_adapt_v5",
+      "reference": "projects/01_run_up_backflip/outputs/booster_k1/cmu_90_19/run_20261217_k1_geometry_adapt_v5/reference/cmu90_19_K1_50fps.npz",
+      "sha256": "832b22d88794cc3e81c51f4319a5b6e6ad3f270a96f3e21e0a3ec957b50552c7",
+      "training_eligible": false
+    },
+    {
+      "motion_id": "cmu:85_14",
+      "version": "run_20261217_k1_geometry_adapt85_v4",
+      "reference": "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261217_k1_geometry_adapt85_v4/reference/cmu85_14_K1_50fps.npz",
+      "sha256": "c4a2c8071bab0c34a2e3fe3804dc96cb5992aa48bba1ae14d22b014872519992",
+      "training_eligible": false
+    }
+  ]
+}

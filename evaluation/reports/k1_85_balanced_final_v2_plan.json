@@ -1,0 +1,12 @@
+{
+  "motions": [
+    {
+      "clip": "85_14",
+      "seed": "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261218_k1_85_balanced_final_v1",
+      "parts": [
+        "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261218_k1_85_translation_air_v44"
+      ],
+      "output": "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261218_k1_85_balanced_final_v2"
+    }
+  ]
+}

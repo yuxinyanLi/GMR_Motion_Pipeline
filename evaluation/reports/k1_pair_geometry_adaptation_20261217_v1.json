@@ -1,0 +1,273 @@
+{
+  "results": [
+    {
+      "motion_id": "cmu:90_19",
+      "version": "run_20261217_k1_geometry_adapt_v5",
+      "reference": "projects/01_run_up_backflip/outputs/booster_k1/cmu_90_19/run_20261217_k1_geometry_adapt_v5/reference/cmu90_19_K1_50fps.npz",
+      "sha256": "832b22d88794cc3e81c51f4319a5b6e6ad3f270a96f3e21e0a3ec957b50552c7",
+      "admission": "diagnostic_geometry_candidate_not_training_eligible",
+      "training_eligible": false,
+      "geometry_audit": {
+        "motion_id": "cmu:90_19",
+        "reference": "projects/01_run_up_backflip/outputs/booster_k1/cmu_90_19/run_20261217_k1_geometry_adapt_v5/reference/cmu90_19_K1_50fps.npz",
+        "sha256": "832b22d88794cc3e81c51f4319a5b6e6ad3f270a96f3e21e0a3ec957b50552c7",
+        "input_hashes_verified": true,
+        "verified_output_files": 18,
+        "frames": 433,
+        "fps": 50,
+        "source_code_drift": {},
+        "joint_count": 22,
+        "format_valid": true,
+        "finite": true,
+        "max_quaternion_norm_error": 3.205991361276972e-08,
+        "max_joint_limit_violation_rad": 1.1801719668191879e-07,
+        "joint_range_pass": true,
+        "complete_time_grid_pass": true,
+        "largest_joint_step": {
+          "joint": "Right_Elbow_Yaw",
+          "frames": [
+            226,
+            227
+          ],
+          "times_s": [
+            4.52,
+            4.54
+          ],
+          "step_deg": 13.79103644375326,
+          "interval_velocity_rad_s": 12.034949660301208
+        },
+        "saved_50hz": {
+          "samples": 433,
+          "minimum_physical_surface_z_m": 0.0009052105813336653,
+          "minimum_visual_surface_z_m": 0.0007677407897707968,
+          "physical_penetration_over_1mm_samples": 0,
+          "physical_penetration_over_10mm_samples": 0,
+          "internal_negative_contact_samples": 39
+        },
+        "interpolated_200hz": {
+          "samples": 1729,
+          "minimum_physical_surface_z_m": 0.0007053361683155429,
+          "minimum_visual_surface_z_m": 0.0007128146790410066,
+          "physical_penetration_over_1mm_samples": 0,
+          "physical_penetration_over_10mm_samples": 0,
+          "internal_negative_contact_samples": 173
+        },
+        "deepest_physical_ground": {
+          "time_s": 3.19,
+          "surface_z_m": 0.0007053361683155429,
+          "geom_id": 43,
+          "geom_name": "(unnamed)",
+          "body": "right_foot_link"
+        },
+        "deepest_internal_contact": {
+          "time_s": 4.56,
+          "distance_m": -0.0319815132853327,
+          "geoms": [
+            {
+              "geom_id": 14,
+              "geom_name": "(unnamed)",
+              "body": "left_hand_link"
+            },
+            {
+              "geom_id": 26,
+              "geom_name": "(unnamed)",
+              "body": "Left_Hip_Yaw"
+            }
+          ],
+          "pair_present_at_default_pose": false
+        },
+        "default_pose_negative_internal_pairs": [],
+        "negative_contact_pair_count": 12,
+        "pairs_also_present_at_default_count": 0,
+        "admission": "not_eligible_for_training_trial",
+        "verified_blocker": "Internal contact/continuity/dynamics require review; no training approval",
+        "pending": [
+          "Review large joint changes against human targets and IK iteration history",
+          "Review model internal contact pairs against actual geometry",
+          "Contact/dynamics/actuator capability, K1 loader compatibility and closed-loop tracking unverified"
+        ],
+        "thresholds": {
+          "joint_range_tolerance_rad": 1e-06,
+          "contact_diagnostic_tolerance_m": 1e-05,
+          "ground_reporting_bands_m": [
+            0.001,
+            0.01
+          ],
+          "note": "Reporting bands, not universal training pass laws; centimetre-scale physical penetration is the present blocker"
+        },
+        "interpolation": "Root SLERP; linear translation and hinge coordinates, 200Hz; diagnostic assumption, not verified K1 loader behavior",
+        "model_sha256": "ca24d9c2d11ec0c30827eaa7cd2183f60ff83c6aeca94659f7c482588b329303",
+        "code_sha256": "0c4b263b3d7ccad9b97122b1c79d5e61a374fbe5a1c29112fc94706e8fb001a8"
+      },
+      "dynamics_screen": {
+        "motion_id": "cmu:90_19",
+        "reference": "projects/01_run_up_backflip/outputs/booster_k1/cmu_90_19/run_20261217_k1_geometry_adapt_v5/reference/cmu90_19_K1_50fps.npz",
+        "sha256": "832b22d88794cc3e81c51f4319a5b6e6ad3f270a96f3e21e0a3ec957b50552c7",
+        "frames": 433,
+        "all_frames_solved": true,
+        "contact_query_margin_m": 0.015,
+        "component_median": 0.06867673397041882,
+        "component_p95": 1.4898343613838554,
+        "component_peak": 4.508610035301482,
+        "component_peak_time_s": 5.44,
+        "root_force_residual_peak_over_bw": 6.118507477595164,
+        "no_candidate_contact_frames": 13,
+        "limitations": "Candidate contact and nominal XML motor-force bounds, not measured forces, calibrated training criteria, closed-loop tracking or hardware proof"
+      },
+      "static_force_control": {
+        "max_normalized_residual_component": 1.3037489758183445e-09,
+        "normal_force_over_bw": 0.9999999987178609,
+        "candidate_contacts": 8
+      },
+      "fidelity": {
+        "root_xy_and_quaternions_unchanged": true,
+        "human_and_time_arrays_unchanged": true,
+        "max_root_z_change_m": 0.1459779847294035,
+        "joint_change_rms_deg": 8.44983693351399,
+        "largest_joint_change_from_baseline_deg": 48.92602744176362,
+        "mean_stage2_position_error_before_after_m": [
+          0.08856505269891252,
+          0.10918638372402321
+        ],
+        "human_motion_fidelity_formally_reviewed": false
+      }
+    },
+    {
+      "motion_id": "cmu:85_14",
+      "version": "run_20261217_k1_geometry_adapt85_v4",
+      "reference": "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261217_k1_geometry_adapt85_v4/reference/cmu85_14_K1_50fps.npz",
+      "sha256": "c4a2c8071bab0c34a2e3fe3804dc96cb5992aa48bba1ae14d22b014872519992",
+      "admission": "diagnostic_geometry_candidate_not_training_eligible",
+      "training_eligible": false,
+      "geometry_audit": {
+        "motion_id": "cmu:85_14",
+        "reference": "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261217_k1_geometry_adapt85_v4/reference/cmu85_14_K1_50fps.npz",
+        "sha256": "c4a2c8071bab0c34a2e3fe3804dc96cb5992aa48bba1ae14d22b014872519992",
+        "input_hashes_verified": true,
+        "verified_output_files": 18,
+        "frames": 1237,
+        "fps": 50,
+        "source_code_drift": {},
+        "joint_count": 22,
+        "format_valid": true,
+        "finite": true,
+        "max_quaternion_norm_error": 4.104218942480031e-08,
+        "max_joint_limit_violation_rad": 2.2315979020248733e-07,
+        "joint_range_pass": true,
+        "complete_time_grid_pass": true,
+        "largest_joint_step": {
+          "joint": "ALeft_Shoulder_Pitch",
+          "frames": [
+            1058,
+            1059
+          ],
+          "times_s": [
+            21.16,
+            21.18
+          ],
+          "step_deg": 12.912513607044126,
+          "interval_velocity_rad_s": 11.268293857574463
+        },
+        "saved_50hz": {
+          "samples": 1237,
+          "minimum_physical_surface_z_m": 0.0005616201421478756,
+          "minimum_visual_surface_z_m": 0.0007032280487305614,
+          "physical_penetration_over_1mm_samples": 0,
+          "physical_penetration_over_10mm_samples": 0,
+          "internal_negative_contact_samples": 16
+        },
+        "interpolated_200hz": {
+          "samples": 4945,
+          "minimum_physical_surface_z_m": 0.00023215594499127745,
+          "minimum_visual_surface_z_m": 0.0005830090593041404,
+          "physical_penetration_over_1mm_samples": 0,
+          "physical_penetration_over_10mm_samples": 0,
+          "internal_negative_contact_samples": 55
+        },
+        "deepest_physical_ground": {
+          "time_s": 17.935,
+          "surface_z_m": 0.00023215594499127745,
+          "geom_id": 32,
+          "geom_name": "(unnamed)",
+          "body": "left_foot_link"
+        },
+        "deepest_internal_contact": {
+          "time_s": 17.97,
+          "distance_m": -0.03720554382999781,
+          "geoms": [
+            {
+              "geom_id": 14,
+              "geom_name": "(unnamed)",
+              "body": "left_hand_link"
+            },
+            {
+              "geom_id": 24,
+              "geom_name": "(unnamed)",
+              "body": "Left_Hip_Roll"
+            }
+          ],
+          "pair_present_at_default_pose": false
+        },
+        "default_pose_negative_internal_pairs": [],
+        "negative_contact_pair_count": 10,
+        "pairs_also_present_at_default_count": 0,
+        "admission": "not_eligible_for_training_trial",
+        "verified_blocker": "Internal contact/continuity/dynamics require review; no training approval",
+        "pending": [
+          "Review large joint changes against human targets and IK iteration history",
+          "Review model internal contact pairs against actual geometry",
+          "Contact/dynamics/actuator capability, K1 loader compatibility and closed-loop tracking unverified"
+        ],
+        "thresholds": {
+          "joint_range_tolerance_rad": 1e-06,
+          "contact_diagnostic_tolerance_m": 1e-05,
+          "ground_reporting_bands_m": [
+            0.001,
+            0.01
+          ],
+          "note": "Reporting bands, not universal training pass laws; centimetre-scale physical penetration is the present blocker"
+        },
+        "interpolation": "Root SLERP; linear translation and hinge coordinates, 200Hz; diagnostic assumption, not verified K1 loader behavior",
+        "model_sha256": "ca24d9c2d11ec0c30827eaa7cd2183f60ff83c6aeca94659f7c482588b329303",
+        "code_sha256": "0c4b263b3d7ccad9b97122b1c79d5e61a374fbe5a1c29112fc94706e8fb001a8"
+      },
+      "dynamics_screen": {
+        "motion_id": "cmu:85_14",
+        "reference": "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261217_k1_geometry_adapt85_v4/reference/cmu85_14_K1_50fps.npz",
+        "sha256": "c4a2c8071bab0c34a2e3fe3804dc96cb5992aa48bba1ae14d22b014872519992",
+        "frames": 1237,
+        "all_frames_solved": true,
+        "contact_query_margin_m": 0.015,
+        "component_median": 0.2403290101972434,
+        "component_p95": 2.568536371734292,
+        "component_peak": 7.645337146237258,
+        "component_peak_time_s": 13.7,
+        "root_force_residual_peak_over_bw": 9.015362739017906,
+        "no_candidate_contact_frames": 18,
+        "limitations": "Candidate contact and nominal XML motor-force bounds, not measured forces, calibrated training criteria, closed-loop tracking or hardware proof"
+      },
+      "static_force_control": {
+        "max_normalized_residual_component": 1.3037489758183445e-09,
+        "normal_force_over_bw": 0.9999999987178609,
+        "candidate_contacts": 8
+      },
+      "fidelity": {
+        "root_xy_and_quaternions_unchanged": true,
+        "human_and_time_arrays_unchanged": true,
+        "max_root_z_change_m": 0.10562852293875713,
+        "joint_change_rms_deg": 5.315917242548931,
+        "largest_joint_change_from_baseline_deg": 58.985164989314775,
+        "mean_stage2_position_error_before_after_m": [
+          0.08454125827202774,
+          0.08793381672847618
+        ],
+        "human_motion_fidelity_formally_reviewed": false
+      }
+    }
+  ],
+  "scope": "Two complete K1 geometry candidates; original G1 and K1 baseline preserved; not final training data",
+  "verified_candidate_package_files": 36,
+  "training_started": false,
+  "visualization_created": false,
+  "next_priority": "Independent arm/hip internal collision and source-contact/root dynamics diagnosis, not indiscriminate smoothing"
+}

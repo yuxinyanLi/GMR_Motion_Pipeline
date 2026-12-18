@@ -1,0 +1,30 @@
+{
+  "selection": [
+    {
+      "run": "run_20261218_k1_85_recovery_v33",
+      "peak": 1.542225514332417,
+      "root_peak": 1.0109739340132782,
+      "sha256": "627a290a61709bb737675a85d2971df72dfbb87e6d3543183252fc919dd39734"
+    },
+    {
+      "run": "run_20261218_k1_85_recovery_v40",
+      "peak": 1.1824835795978548,
+      "root_peak": 0.8015175144314367,
+      "sha256": "bd70488bd50e67da4caf67e74be9f966cb3953c05816695356f53e66cf1f5d0a"
+    }
+  ],
+  "motions": [
+    {
+      "clip": "85_14",
+      "seed": "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261218_k1_85_complete_guard_v31",
+      "parts": [
+        "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261218_k1_85_early_v33",
+        "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261218_k1_85_seam_v32",
+        "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261218_k1_85_transition_v33",
+        "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261218_k1_85_recovery_v40",
+        "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261218_k1_85_landing_v35"
+      ],
+      "output": "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261218_k1_85_balanced_final_v1"
+    }
+  ]
+}

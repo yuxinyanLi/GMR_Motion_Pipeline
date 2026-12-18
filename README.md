@@ -1,10 +1,12 @@
 # GMR_Motion_Pipeline
 
+**2026-12-18 K1 最新状态：** 90_19 冻结于 `run_20261218_k1_preserve_merge_v16`；85_14 完整修正为 `run_20261218_k1_85_balanced_final_v4`（1237 帧 / 50 FPS，未裁剪）。21 秒附近全身与根旋转急变已专项降低，接触合理性仍有已知局限，不声称动力学完全合格。见[跳变修正记录](docs/质量排查/run_20261218_k1_force_review_v1/85_14_21秒跳变修正_20261218.md)、[最终版本统计与哈希](evaluation/reports/k1_final_delivery_20261218_v4.json)、[本次 GitHub 同步范围](docs/GitHub同步范围_20261218.md)。当前只处理动作数据，不涉及训练；下方 G1 更新保留为历史记录。
+
 GitHub同步范围：代码、配置与共同诊断摘要纳入版本管理；完整动作、模型权重、视频和逐帧派生数据按已有许可隔离规则保留本地，见[本次同步范围](docs/GitHub同步范围_20261214.md)。
 
 两套当前完整动作的统一结论见[90_19 与 85_14 共同诊断日志](docs/质量排查/run_20261212_projects_v1/90_19与85_14_共同诊断日志_20261214.md)：24 项检查中9项已核验、7项仍需处理/验证、8项未验证。两条都仍有必要腰力矩超限及接触/受力风险；条件受限的试训候选不等于正式训练质量或动力学通过。
 
-**当前主线已按用户澄清修正：完整 85_14 的适中候选已另存，1237 帧 / 50 Hz，未裁剪。** [完整训练文件](projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_full_balanced_trial_v1/supermimic_reference/cmu85_14_G1_50fps.npz) · [完整 MP4](visualization/videos/CMU85_14_GMR_FULL_BALANCED_20261214_v1.mp4) · [修改与风险记录](docs/质量排查/run_20261212_projects_v1/85_14_完整动作折中与用户澄清_20261214.md)。仅作为有已知动力学风险的小规模仿真试训参考，仍有腰部超限，尚未训练。下方五段裁剪方案及视频仅为历史对照。90_19 保持不动。
+**2026-12-14 G1 历史记录：完整 85_14 的适中候选已另存，1237 帧 / 50 Hz，未裁剪。** [完整训练文件](projects/06_multiple_backflips/outputs/unitree_g1/cmu_85_14/run_20261214_full_balanced_trial_v1/supermimic_reference/cmu85_14_G1_50fps.npz) · [完整 MP4](visualization/videos/CMU85_14_GMR_FULL_BALANCED_20261214_v1.mp4) · [修改与风险记录](docs/质量排查/run_20261212_projects_v1/85_14_完整动作折中与用户澄清_20261214.md)。仅作为有已知动力学风险的小规模仿真试训参考，仍有腰部超限，尚未训练。下方五段裁剪方案及视频仅为历史对照。90_19 保持不动。
 
 85_14 的五个正式试训片段已按实际训练文件逐帧导出：[打开五段播放页面](visualization/demos/cmu85-14-trial-segments-20261214-v1/index.html) · [导出与核验记录](docs/质量排查/run_20261212_projects_v1/85_14_试训片段可视化_20261214.md)。共 421 帧、50 FPS、8.42 秒；第四段末帧保留受力复查提示。
 

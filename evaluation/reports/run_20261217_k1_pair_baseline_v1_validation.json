@@ -1,0 +1,28 @@
+{
+  "status": "integrity_and_kinematic_schema_verified_not_training_admission",
+  "verified_output_files": 26,
+  "reference_checks": [
+    {
+      "motion_id": "cmu:90_19",
+      "reference": "projects/01_run_up_backflip/outputs/booster_k1/cmu_90_19/run_20261217_k1_pair_baseline_v1/reference/cmu90_19_K1_50fps.npz",
+      "sha256": "8ad013d664b7a3d02688137ede1561b21b4fe5f5e54c33d118b0d7333eb8c9cf",
+      "float32_reference_limit_violation_rad": 2.8610229518832853e-08,
+      "human_fk_max_difference_m": 0.0,
+      "frames": 433,
+      "g1_anchor_unchanged": true
+    },
+    {
+      "motion_id": "cmu:85_14",
+      "reference": "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261217_k1_pair_baseline_v1/reference/cmu85_14_K1_50fps.npz",
+      "sha256": "0b77b3a88e92421eb44dfab55eb819fa04716e08155455442bfa1e53fd993367",
+      "float32_reference_limit_violation_rad": 2.8610229518832853e-08,
+      "human_fk_max_difference_m": 0.0,
+      "frames": 1237,
+      "g1_anchor_unchanged": true
+    }
+  ],
+  "regression_tests_passed": 20,
+  "g1_inputs_and_models_unchanged": true,
+  "training_started": false,
+  "visualization_generated": false
+}

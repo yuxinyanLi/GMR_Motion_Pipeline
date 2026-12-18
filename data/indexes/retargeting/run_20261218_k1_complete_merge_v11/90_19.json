@@ -1,0 +1,14 @@
+{
+  "robot": "booster_k1",
+  "plan_sha256": "dd0dd77b56c684c0312326dcd7e36f99b3488317ee0bc88248b7908e1b15d036",
+  "references": [
+    {
+      "motion_id": "cmu:90_19",
+      "output_dir": "projects/01_run_up_backflip/outputs/booster_k1/cmu_90_19/run_20261218_k1_complete_merge_v11",
+      "reference": "projects/01_run_up_backflip/outputs/booster_k1/cmu_90_19/run_20261218_k1_complete_merge_v11/reference/cmu90_19_K1_50fps.npz",
+      "sha256": "d2e9c457138b2a5987c890025c950368d65d78c398c00df626897bc06371ddf5",
+      "frames": 433,
+      "training_eligible": false
+    }
+  ]
+}

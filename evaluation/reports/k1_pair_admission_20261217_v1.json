@@ -1,0 +1,201 @@
+{
+  "scope": "actual K1 float32 references; read-only admission audit",
+  "results": [
+    {
+      "motion_id": "cmu:90_19",
+      "reference": "projects/01_run_up_backflip/outputs/booster_k1/cmu_90_19/run_20261217_k1_pair_baseline_v1/reference/cmu90_19_K1_50fps.npz",
+      "sha256": "8ad013d664b7a3d02688137ede1561b21b4fe5f5e54c33d118b0d7333eb8c9cf",
+      "input_hashes_verified": true,
+      "verified_output_files": 13,
+      "frames": 433,
+      "fps": 50,
+      "joint_count": 22,
+      "format_valid": true,
+      "finite": true,
+      "max_quaternion_norm_error": 3.205991361276972e-08,
+      "max_joint_limit_violation_rad": 2.8610229518832853e-08,
+      "joint_range_pass": true,
+      "complete_time_grid_pass": true,
+      "largest_joint_step": {
+        "joint": "ALeft_Shoulder_Pitch",
+        "frames": [
+          287,
+          288
+        ],
+        "times_s": [
+          5.74,
+          5.76
+        ],
+        "step_deg": 42.70450103069744,
+        "interval_velocity_rad_s": 37.26670742034912
+      },
+      "saved_50hz": {
+        "samples": 433,
+        "minimum_physical_surface_z_m": -0.0834868160298958,
+        "minimum_visual_surface_z_m": -0.08342023585725186,
+        "physical_penetration_over_1mm_samples": 416,
+        "physical_penetration_over_10mm_samples": 412,
+        "internal_negative_contact_samples": 242
+      },
+      "interpolated_200hz": {
+        "samples": 1729,
+        "minimum_physical_surface_z_m": -0.08389138420961471,
+        "minimum_visual_surface_z_m": -0.08364764838031306,
+        "physical_penetration_over_1mm_samples": 1664,
+        "physical_penetration_over_10mm_samples": 1645,
+        "internal_negative_contact_samples": 956
+      },
+      "deepest_physical_ground": {
+        "time_s": 3.715,
+        "surface_z_m": -0.08389138420961471,
+        "geom_id": 43,
+        "geom_name": "(unnamed)",
+        "body": "right_foot_link"
+      },
+      "deepest_internal_contact": {
+        "time_s": 3.545,
+        "distance_m": -0.07607591369888807,
+        "geoms": [
+          {
+            "geom_id": 14,
+            "geom_name": "(unnamed)",
+            "body": "left_hand_link"
+          },
+          {
+            "geom_id": 28,
+            "geom_name": "(unnamed)",
+            "body": "Left_Shank"
+          }
+        ],
+        "pair_present_at_default_pose": false
+      },
+      "default_pose_negative_internal_pairs": [],
+      "negative_contact_pair_count": 15,
+      "pairs_also_present_at_default_count": 0,
+      "admission": "not_eligible_for_training_trial",
+      "verified_blocker": "Substantial physical collision geometry penetrates flat ground",
+      "pending": [
+        "Review large joint changes against human targets and IK iteration history",
+        "Review model internal contact pairs against actual geometry",
+        "Contact/dynamics/actuator capability, K1 loader compatibility and closed-loop tracking unverified"
+      ],
+      "thresholds": {
+        "joint_range_tolerance_rad": 1e-06,
+        "contact_diagnostic_tolerance_m": 1e-05,
+        "ground_reporting_bands_m": [
+          0.001,
+          0.01
+        ],
+        "note": "Reporting bands, not universal training pass laws; centimetre-scale physical penetration is the present blocker"
+      },
+      "interpolation": "Root SLERP; linear translation and hinge coordinates, 200Hz; diagnostic assumption, not verified K1 loader behavior",
+      "model_sha256": "ca24d9c2d11ec0c30827eaa7cd2183f60ff83c6aeca94659f7c482588b329303",
+      "code_sha256": "1cd3e8ce6336bd9e43602662188365c348a89075c2b4d151fb8863e3d3e04bd3",
+      "independent_ground_contact_check": {
+        "time_s": 3.715,
+        "minimum_ground_contact_distance_m": -0.08389138420961471,
+        "analytic_surface_z_m": -0.08389138420961471
+      }
+    },
+    {
+      "motion_id": "cmu:85_14",
+      "reference": "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261217_k1_pair_baseline_v1/reference/cmu85_14_K1_50fps.npz",
+      "sha256": "0b77b3a88e92421eb44dfab55eb819fa04716e08155455442bfa1e53fd993367",
+      "input_hashes_verified": true,
+      "verified_output_files": 13,
+      "frames": 1237,
+      "fps": 50,
+      "joint_count": 22,
+      "format_valid": true,
+      "finite": true,
+      "max_quaternion_norm_error": 4.104218942480031e-08,
+      "max_joint_limit_violation_rad": 2.8610229518832853e-08,
+      "joint_range_pass": true,
+      "complete_time_grid_pass": true,
+      "largest_joint_step": {
+        "joint": "Right_Elbow_Pitch",
+        "frames": [
+          1091,
+          1092
+        ],
+        "times_s": [
+          21.82,
+          21.84
+        ],
+        "step_deg": 68.63438530892373,
+        "interval_velocity_rad_s": 59.89480018615723
+      },
+      "saved_50hz": {
+        "samples": 1237,
+        "minimum_physical_surface_z_m": -0.13512801981834452,
+        "minimum_visual_surface_z_m": -0.13512801981834452,
+        "physical_penetration_over_1mm_samples": 1035,
+        "physical_penetration_over_10mm_samples": 819,
+        "internal_negative_contact_samples": 199
+      },
+      "interpolated_200hz": {
+        "samples": 4945,
+        "minimum_physical_surface_z_m": -0.13512801981834452,
+        "minimum_visual_surface_z_m": -0.13512801981834452,
+        "physical_penetration_over_1mm_samples": 4134,
+        "physical_penetration_over_10mm_samples": 3270,
+        "internal_negative_contact_samples": 783
+      },
+      "deepest_physical_ground": {
+        "time_s": 10.72,
+        "surface_z_m": -0.13512801981834452,
+        "geom_id": 14,
+        "geom_name": "(unnamed)",
+        "body": "left_hand_link"
+      },
+      "deepest_internal_contact": {
+        "time_s": 17.97,
+        "distance_m": -0.07326161352389458,
+        "geoms": [
+          {
+            "geom_id": 3,
+            "geom_name": "(unnamed)",
+            "body": "Trunk"
+          },
+          {
+            "geom_id": 14,
+            "geom_name": "(unnamed)",
+            "body": "left_hand_link"
+          }
+        ],
+        "pair_present_at_default_pose": false
+      },
+      "default_pose_negative_internal_pairs": [],
+      "negative_contact_pair_count": 26,
+      "pairs_also_present_at_default_count": 0,
+      "admission": "not_eligible_for_training_trial",
+      "verified_blocker": "Substantial physical collision geometry penetrates flat ground",
+      "pending": [
+        "Review large joint changes against human targets and IK iteration history",
+        "Review model internal contact pairs against actual geometry",
+        "Contact/dynamics/actuator capability, K1 loader compatibility and closed-loop tracking unverified"
+      ],
+      "thresholds": {
+        "joint_range_tolerance_rad": 1e-06,
+        "contact_diagnostic_tolerance_m": 1e-05,
+        "ground_reporting_bands_m": [
+          0.001,
+          0.01
+        ],
+        "note": "Reporting bands, not universal training pass laws; centimetre-scale physical penetration is the present blocker"
+      },
+      "interpolation": "Root SLERP; linear translation and hinge coordinates, 200Hz; diagnostic assumption, not verified K1 loader behavior",
+      "model_sha256": "ca24d9c2d11ec0c30827eaa7cd2183f60ff83c6aeca94659f7c482588b329303",
+      "code_sha256": "1cd3e8ce6336bd9e43602662188365c348a89075c2b4d151fb8863e3d3e04bd3",
+      "independent_ground_contact_check": {
+        "time_s": 10.72,
+        "minimum_ground_contact_distance_m": -0.13512801981834452,
+        "analytic_surface_z_m": -0.13512801981834452
+      }
+    }
+  ],
+  "training_eligible": false,
+  "training_started": false,
+  "dynamics_validated": false,
+  "independent_ground_check_passed": true
+}

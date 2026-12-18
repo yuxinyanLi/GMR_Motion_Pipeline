@@ -1,0 +1,13 @@
+{
+  "robot": "booster_k1",
+  "references": [
+    {
+      "motion_id": "cmu:90_19",
+      "output_dir": "projects/01_run_up_backflip/outputs/booster_k1/cmu_90_19/run_20261218_k1_ballistic90_v6",
+      "reference": "projects/01_run_up_backflip/outputs/booster_k1/cmu_90_19/run_20261218_k1_ballistic90_v6/reference/cmu90_19_K1_50fps.npz",
+      "sha256": "2c8ff3f81347618383833bfcf57053683ff6f6897dd190777c0fa8b169cab70c",
+      "frames": 433,
+      "training_eligible": false
+    }
+  ]
+}

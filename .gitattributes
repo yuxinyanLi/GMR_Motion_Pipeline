@@ -44,3 +44,15 @@ scripts/optimize_training_force_fit.py -text -whitespace
 scripts/optimize_training_force_fit_fast.py -text -whitespace
 scripts/render_final_training_adapt.py -text -whitespace
 tests/test_contact_margin_refresh.py -text -whitespace
+
+# K1 experiment indexes and hashed producer sources retain exact bytes.
+data/indexes/retargeting/run_2026121[78]*/** -text -whitespace
+evaluation/reports/k1* -text -whitespace
+evaluation/reports/run_20261217_k1* -text -whitespace
+motion_pipeline/plane_geometry.py -text -whitespace
+motion_pipeline/trajectory_coordinates.py -text -whitespace
+motion_pipeline/k1_*.py -text -whitespace
+motion_pipeline/rotation_smoothness.py -text -whitespace
+scripts/*k1*.py -text -whitespace
+tests/test_rotation_smoothness.py -text -whitespace
+tests/test_slerp_analytic_maps.py -text -whitespace

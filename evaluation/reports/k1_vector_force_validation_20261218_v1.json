@@ -1,0 +1,14 @@
+{
+  "model_sha256": "ca24d9c2d11ec0c30827eaa7cd2183f60ff83c6aeca94659f7c482588b329303",
+  "case": "Synthetic unsupported K1 body with known root perturbation; actual bounded motor-force projection",
+  "scalar_cost": 16067.768756682175,
+  "vector_cost": 16067.768756682179,
+  "absolute_cost_difference": 3.637978807091713e-12,
+  "gradient_max_relative_difference": 8.273397325999613e-10,
+  "scalar_J_rank": 1,
+  "vector_J_rank": 3,
+  "source_hashes": {
+    "motion_pipeline\\k1_vector_force_fit.py": "cc145288cf3986c8e70b8e71a6d711356edde70d749ac34871aff749b2bfde46",
+    "scripts\\optimize_k1_feasible_trajectory.py": "9326b761cc5fe6a490646aa34afc5bd824a4607f580dc6ffa81228cbe4ee83e1"
+  }
+}

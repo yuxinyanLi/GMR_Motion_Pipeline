@@ -1,0 +1,19 @@
+{
+  "status": "diagnostic_candidates_verified_not_training_admission",
+  "verified_candidate_package_files": 36,
+  "g1_reference_hashes_unchanged": {
+    "90_19": "be65fd7e171da057efe08946e399adfbd41435e02340359f6c0a0d711e80ae0b",
+    "85_14": "0816de1bec17a878236f920bba16c1d9f5f7056d44f60226a4845e78b054fe04"
+  },
+  "actual_float32_references_verified": true,
+  "regression_tests_passed": 20,
+  "python_compile_passed": true,
+  "git_diff_check_passed": true,
+  "training_started": false,
+  "visualization_created": false,
+  "record_hashes": {
+    "docs/质量排查/run_20261217_k1_pair_v1/K1整段修正与G1经验对照_20261217.md": "dcaa788ea47f517fa282937d3ca8d73b5160633a0defa928cfb3a101009cc6c7",
+    "evaluation/reports/k1_pair_geometry_adaptation_20261217_v1.json": "e3ec97a7ca32bdbde7721af6c3497ee1ca689fd7f110b913cb9edd1715b594db",
+    "data/indexes/retargeting/run_20261217_k1_pair_geometry_review_v1/manifest.json": "0bdfd8695f6f3409343ed3e8b6acb1b445ee18cbc1d533a27c5e08ee3af9ba96"
+  }
+}

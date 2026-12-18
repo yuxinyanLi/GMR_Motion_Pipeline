@@ -1,0 +1,1190 @@
+{
+  "experiment": "run_20261218_k1_complete_merge_v11",
+  "decision": "Both remain diagnostic candidates; no training started",
+  "results": [
+    {
+      "motion_id": "cmu:90_19",
+      "reference": "projects/01_run_up_backflip/outputs/booster_k1/cmu_90_19/run_20261218_k1_complete_merge_v11/reference/cmu90_19_K1_50fps.npz",
+      "sha256": "d2e9c457138b2a5987c890025c950368d65d78c398c00df626897bc06371ddf5",
+      "frames": 433,
+      "decision": "not_admitted_for_training_trial",
+      "complete_clip": true,
+      "sampled_geometry_bands_pass": true,
+      "geometry": {
+        "samples": 1729,
+        "minimum_physical_surface_z_m": 0.0005017083811755807,
+        "minimum_visual_surface_z_m": 0.0004800125900785643,
+        "physical_penetration_over_1mm_samples": 0,
+        "physical_penetration_over_10mm_samples": 0,
+        "internal_negative_contact_samples": 0
+      },
+      "nominal_force_fit": {
+        "motion_id": "cmu:90_19",
+        "reference": "projects/01_run_up_backflip/outputs/booster_k1/cmu_90_19/run_20261218_k1_complete_merge_v11/reference/cmu90_19_K1_50fps.npz",
+        "sha256": "d2e9c457138b2a5987c890025c950368d65d78c398c00df626897bc06371ddf5",
+        "frames": 433,
+        "all_frames_solved": true,
+        "contact_query_margin_m": 0.015,
+        "component_median": 0.05365771422888019,
+        "component_p95": 0.4154915790446188,
+        "component_peak": 1.7371118655840112,
+        "component_peak_time_s": 3.84,
+        "root_force_residual_peak_over_bw": 1.9009053987932458,
+        "no_candidate_contact_frames": 19,
+        "limitations": "Candidate contact and nominal XML motor-force bounds, not measured forces, calibrated training criteria, closed-loop tracking or hardware proof"
+      },
+      "continuity": {
+        "speed": {
+          "value_rad_s": 8.392813429236412,
+          "joint": "AAHead_yaw",
+          "time_s": 8.56
+        },
+        "acceleration": {
+          "value_rad_s2": 200.00018179416656,
+          "joint": "Right_Ankle_Pitch",
+          "time_s": 5.48
+        }
+      },
+      "fidelity": {
+        "mean_m": 0.11254044301676386,
+        "p95_m": 0.22880013935962626,
+        "mean_orientation_deg": 13.78449916689305,
+        "note": "Mapped body origins and rotations; includes zero-position-weight upstream tasks, not marker fitting accuracy"
+      },
+      "reporting_bands_not_pass_laws": [
+        {
+          "reporting_band": 0.25,
+          "frames": 74,
+          "sample_duration_s": 1.48,
+          "runs_s": [
+            [
+              3.16,
+              3.18
+            ],
+            [
+              3.22,
+              3.22
+            ],
+            [
+              3.32,
+              3.32
+            ],
+            [
+              3.36,
+              3.36
+            ],
+            [
+              3.5,
+              3.52
+            ],
+            [
+              3.58,
+              3.6
+            ],
+            [
+              3.64,
+              3.7
+            ],
+            [
+              3.74,
+              3.88
+            ],
+            [
+              3.92,
+              3.92
+            ],
+            [
+              3.96,
+              4.06
+            ],
+            [
+              4.1,
+              4.1
+            ],
+            [
+              4.14,
+              4.16
+            ],
+            [
+              4.2,
+              4.26
+            ],
+            [
+              4.3,
+              4.3
+            ],
+            [
+              4.52,
+              4.6
+            ],
+            [
+              4.64,
+              4.68
+            ],
+            [
+              4.86,
+              4.88
+            ],
+            [
+              4.92,
+              4.94
+            ],
+            [
+              5.28,
+              5.28
+            ],
+            [
+              5.56,
+              5.72
+            ],
+            [
+              6.0,
+              6.12
+            ],
+            [
+              6.3,
+              6.3
+            ],
+            [
+              6.42,
+              6.42
+            ],
+            [
+              7.02,
+              7.02
+            ],
+            [
+              7.12,
+              7.12
+            ],
+            [
+              7.2,
+              7.2
+            ],
+            [
+              7.4,
+              7.4
+            ],
+            [
+              7.46,
+              7.5
+            ]
+          ]
+        },
+        {
+          "reporting_band": 0.5,
+          "frames": 14,
+          "sample_duration_s": 0.28,
+          "runs_s": [
+            [
+              3.52,
+              3.52
+            ],
+            [
+              3.6,
+              3.6
+            ],
+            [
+              3.64,
+              3.64
+            ],
+            [
+              3.68,
+              3.68
+            ],
+            [
+              3.8,
+              3.88
+            ],
+            [
+              3.98,
+              3.98
+            ],
+            [
+              4.14,
+              4.14
+            ],
+            [
+              4.26,
+              4.26
+            ],
+            [
+              4.52,
+              4.52
+            ],
+            [
+              7.46,
+              7.46
+            ]
+          ]
+        },
+        {
+          "reporting_band": 1.0,
+          "frames": 2,
+          "sample_duration_s": 0.04,
+          "runs_s": [
+            [
+              3.68,
+              3.68
+            ],
+            [
+              3.84,
+              3.84
+            ]
+          ]
+        },
+        {
+          "reporting_band": 2.0,
+          "frames": 0,
+          "sample_duration_s": 0.0,
+          "runs_s": []
+        }
+      ]
+    },
+    {
+      "motion_id": "cmu:85_14",
+      "reference": "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261218_k1_complete_merge_v11/reference/cmu85_14_K1_50fps.npz",
+      "sha256": "7a9f278ebb3e3007521c18ab66456aecfa00664ea797d60cca3178d41951bf23",
+      "frames": 1237,
+      "decision": "not_admitted_for_training_trial",
+      "complete_clip": true,
+      "sampled_geometry_bands_pass": true,
+      "geometry": {
+        "samples": 4945,
+        "minimum_physical_surface_z_m": 2.6661440680489368e-05,
+        "minimum_visual_surface_z_m": 6.472514629977943e-05,
+        "physical_penetration_over_1mm_samples": 0,
+        "physical_penetration_over_10mm_samples": 0,
+        "internal_negative_contact_samples": 0
+      },
+      "nominal_force_fit": {
+        "motion_id": "cmu:85_14",
+        "reference": "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261218_k1_complete_merge_v11/reference/cmu85_14_K1_50fps.npz",
+        "sha256": "7a9f278ebb3e3007521c18ab66456aecfa00664ea797d60cca3178d41951bf23",
+        "frames": 1237,
+        "all_frames_solved": true,
+        "contact_query_margin_m": 0.015,
+        "component_median": 0.14221953181983535,
+        "component_p95": 1.193069601635505,
+        "component_peak": 3.376592265377293,
+        "component_peak_time_s": 21.84,
+        "root_force_residual_peak_over_bw": 3.353313743914602,
+        "no_candidate_contact_frames": 53,
+        "limitations": "Candidate contact and nominal XML motor-force bounds, not measured forces, calibrated training criteria, closed-loop tracking or hardware proof"
+      },
+      "continuity": {
+        "speed": {
+          "value_rad_s": 8.000059053301811,
+          "joint": "Right_Hip_Pitch",
+          "time_s": 10.56
+        },
+        "acceleration": {
+          "value_rad_s2": 201.81432366371155,
+          "joint": "Left_Elbow_Yaw",
+          "time_s": 21.32
+        }
+      },
+      "fidelity": {
+        "mean_m": 0.09010878207709135,
+        "p95_m": 0.17268302389550932,
+        "mean_orientation_deg": 12.582935164582414,
+        "note": "Mapped body origins and rotations; includes zero-position-weight upstream tasks, not marker fitting accuracy"
+      },
+      "reporting_bands_not_pass_laws": [
+        {
+          "reporting_band": 0.25,
+          "frames": 432,
+          "sample_duration_s": 8.64,
+          "runs_s": [
+            [
+              1.74,
+              1.74
+            ],
+            [
+              1.78,
+              1.82
+            ],
+            [
+              2.22,
+              2.24
+            ],
+            [
+              2.4,
+              2.4
+            ],
+            [
+              2.44,
+              2.44
+            ],
+            [
+              2.48,
+              2.48
+            ],
+            [
+              3.24,
+              3.28
+            ],
+            [
+              3.6,
+              3.6
+            ],
+            [
+              3.64,
+              3.64
+            ],
+            [
+              3.74,
+              3.76
+            ],
+            [
+              4.02,
+              4.1
+            ],
+            [
+              4.44,
+              4.46
+            ],
+            [
+              4.56,
+              4.58
+            ],
+            [
+              4.62,
+              4.62
+            ],
+            [
+              4.66,
+              4.68
+            ],
+            [
+              4.76,
+              4.78
+            ],
+            [
+              4.98,
+              5.0
+            ],
+            [
+              5.1,
+              5.1
+            ],
+            [
+              5.16,
+              5.18
+            ],
+            [
+              5.24,
+              5.28
+            ],
+            [
+              5.44,
+              5.56
+            ],
+            [
+              5.6,
+              5.6
+            ],
+            [
+              5.68,
+              5.7
+            ],
+            [
+              5.76,
+              5.82
+            ],
+            [
+              5.98,
+              5.98
+            ],
+            [
+              6.08,
+              6.08
+            ],
+            [
+              6.12,
+              6.14
+            ],
+            [
+              6.18,
+              6.2
+            ],
+            [
+              6.26,
+              6.32
+            ],
+            [
+              6.5,
+              6.5
+            ],
+            [
+              7.1,
+              7.12
+            ],
+            [
+              7.66,
+              7.68
+            ],
+            [
+              7.76,
+              7.82
+            ],
+            [
+              8.94,
+              8.96
+            ],
+            [
+              9.28,
+              9.3
+            ],
+            [
+              9.56,
+              9.58
+            ],
+            [
+              9.82,
+              9.82
+            ],
+            [
+              10.22,
+              10.22
+            ],
+            [
+              10.36,
+              11.16
+            ],
+            [
+              11.2,
+              11.2
+            ],
+            [
+              11.26,
+              12.04
+            ],
+            [
+              12.16,
+              12.2
+            ],
+            [
+              12.38,
+              12.46
+            ],
+            [
+              12.52,
+              12.56
+            ],
+            [
+              12.64,
+              12.9
+            ],
+            [
+              12.96,
+              13.0
+            ],
+            [
+              13.46,
+              13.46
+            ],
+            [
+              13.56,
+              13.58
+            ],
+            [
+              13.7,
+              13.86
+            ],
+            [
+              13.9,
+              14.1
+            ],
+            [
+              14.18,
+              14.2
+            ],
+            [
+              14.28,
+              14.32
+            ],
+            [
+              14.4,
+              14.4
+            ],
+            [
+              14.44,
+              14.52
+            ],
+            [
+              14.58,
+              14.62
+            ],
+            [
+              14.66,
+              14.76
+            ],
+            [
+              14.84,
+              14.84
+            ],
+            [
+              14.88,
+              14.88
+            ],
+            [
+              14.92,
+              14.92
+            ],
+            [
+              15.0,
+              15.22
+            ],
+            [
+              15.26,
+              15.26
+            ],
+            [
+              15.3,
+              15.34
+            ],
+            [
+              15.42,
+              15.44
+            ],
+            [
+              15.48,
+              15.5
+            ],
+            [
+              16.14,
+              16.2
+            ],
+            [
+              16.24,
+              16.7
+            ],
+            [
+              16.74,
+              16.78
+            ],
+            [
+              16.9,
+              16.92
+            ],
+            [
+              17.36,
+              17.36
+            ],
+            [
+              17.46,
+              17.48
+            ],
+            [
+              17.64,
+              17.64
+            ],
+            [
+              17.7,
+              17.7
+            ],
+            [
+              17.84,
+              18.02
+            ],
+            [
+              18.08,
+              18.08
+            ],
+            [
+              18.22,
+              18.22
+            ],
+            [
+              18.26,
+              18.26
+            ],
+            [
+              18.84,
+              18.84
+            ],
+            [
+              18.94,
+              18.94
+            ],
+            [
+              18.98,
+              18.98
+            ],
+            [
+              19.02,
+              19.22
+            ],
+            [
+              19.26,
+              19.34
+            ],
+            [
+              19.38,
+              19.44
+            ],
+            [
+              19.54,
+              19.54
+            ],
+            [
+              19.6,
+              19.62
+            ],
+            [
+              19.66,
+              19.68
+            ],
+            [
+              19.78,
+              20.02
+            ],
+            [
+              20.08,
+              20.1
+            ],
+            [
+              20.3,
+              20.3
+            ],
+            [
+              20.36,
+              20.36
+            ],
+            [
+              20.48,
+              20.56
+            ],
+            [
+              20.62,
+              20.62
+            ],
+            [
+              20.74,
+              20.88
+            ],
+            [
+              20.92,
+              21.06
+            ],
+            [
+              21.1,
+              21.64
+            ],
+            [
+              21.68,
+              21.98
+            ],
+            [
+              22.04,
+              22.04
+            ],
+            [
+              22.14,
+              22.34
+            ],
+            [
+              22.46,
+              22.5
+            ]
+          ]
+        },
+        {
+          "reporting_band": 0.5,
+          "frames": 230,
+          "sample_duration_s": 4.6,
+          "runs_s": [
+            [
+              2.48,
+              2.48
+            ],
+            [
+              3.24,
+              3.28
+            ],
+            [
+              4.02,
+              4.1
+            ],
+            [
+              4.68,
+              4.68
+            ],
+            [
+              5.26,
+              5.28
+            ],
+            [
+              5.44,
+              5.5
+            ],
+            [
+              5.76,
+              5.76
+            ],
+            [
+              5.8,
+              5.82
+            ],
+            [
+              6.14,
+              6.14
+            ],
+            [
+              6.3,
+              6.3
+            ],
+            [
+              7.8,
+              7.8
+            ],
+            [
+              9.58,
+              9.58
+            ],
+            [
+              10.38,
+              10.38
+            ],
+            [
+              10.44,
+              10.44
+            ],
+            [
+              10.58,
+              10.8
+            ],
+            [
+              10.86,
+              10.98
+            ],
+            [
+              11.12,
+              11.14
+            ],
+            [
+              11.2,
+              11.2
+            ],
+            [
+              11.34,
+              11.34
+            ],
+            [
+              11.46,
+              11.68
+            ],
+            [
+              11.8,
+              12.04
+            ],
+            [
+              12.38,
+              12.44
+            ],
+            [
+              12.66,
+              12.76
+            ],
+            [
+              12.84,
+              12.9
+            ],
+            [
+              13.46,
+              13.46
+            ],
+            [
+              13.56,
+              13.56
+            ],
+            [
+              13.74,
+              13.84
+            ],
+            [
+              13.92,
+              14.1
+            ],
+            [
+              14.18,
+              14.18
+            ],
+            [
+              14.28,
+              14.28
+            ],
+            [
+              14.4,
+              14.4
+            ],
+            [
+              14.44,
+              14.46
+            ],
+            [
+              14.5,
+              14.52
+            ],
+            [
+              14.58,
+              14.58
+            ],
+            [
+              14.76,
+              14.76
+            ],
+            [
+              15.02,
+              15.08
+            ],
+            [
+              15.12,
+              15.16
+            ],
+            [
+              15.2,
+              15.2
+            ],
+            [
+              15.3,
+              15.32
+            ],
+            [
+              16.14,
+              16.2
+            ],
+            [
+              16.24,
+              16.32
+            ],
+            [
+              16.36,
+              16.36
+            ],
+            [
+              16.42,
+              16.5
+            ],
+            [
+              16.54,
+              16.62
+            ],
+            [
+              16.74,
+              16.76
+            ],
+            [
+              16.9,
+              16.9
+            ],
+            [
+              17.36,
+              17.36
+            ],
+            [
+              17.46,
+              17.48
+            ],
+            [
+              17.88,
+              17.98
+            ],
+            [
+              18.22,
+              18.22
+            ],
+            [
+              19.04,
+              19.18
+            ],
+            [
+              19.4,
+              19.42
+            ],
+            [
+              19.78,
+              19.98
+            ],
+            [
+              20.02,
+              20.02
+            ],
+            [
+              20.5,
+              20.5
+            ],
+            [
+              20.84,
+              20.84
+            ],
+            [
+              20.92,
+              20.92
+            ],
+            [
+              20.98,
+              21.0
+            ],
+            [
+              21.04,
+              21.06
+            ],
+            [
+              21.1,
+              21.34
+            ],
+            [
+              21.42,
+              21.48
+            ],
+            [
+              21.52,
+              21.64
+            ],
+            [
+              21.7,
+              21.72
+            ],
+            [
+              21.78,
+              21.94
+            ],
+            [
+              22.18,
+              22.24
+            ],
+            [
+              22.28,
+              22.32
+            ],
+            [
+              22.46,
+              22.48
+            ]
+          ]
+        },
+        {
+          "reporting_band": 1.0,
+          "frames": 83,
+          "sample_duration_s": 1.66,
+          "runs_s": [
+            [
+              4.06,
+              4.08
+            ],
+            [
+              5.46,
+              5.46
+            ],
+            [
+              10.38,
+              10.38
+            ],
+            [
+              10.62,
+              10.68
+            ],
+            [
+              10.72,
+              10.72
+            ],
+            [
+              11.12,
+              11.14
+            ],
+            [
+              11.86,
+              11.88
+            ],
+            [
+              11.92,
+              12.02
+            ],
+            [
+              12.4,
+              12.42
+            ],
+            [
+              12.72,
+              12.76
+            ],
+            [
+              12.84,
+              12.84
+            ],
+            [
+              13.56,
+              13.56
+            ],
+            [
+              13.76,
+              13.76
+            ],
+            [
+              13.8,
+              13.8
+            ],
+            [
+              13.98,
+              13.98
+            ],
+            [
+              14.44,
+              14.44
+            ],
+            [
+              15.02,
+              15.08
+            ],
+            [
+              16.2,
+              16.2
+            ],
+            [
+              16.24,
+              16.24
+            ],
+            [
+              16.28,
+              16.28
+            ],
+            [
+              16.36,
+              16.36
+            ],
+            [
+              16.46,
+              16.48
+            ],
+            [
+              19.04,
+              19.04
+            ],
+            [
+              19.1,
+              19.16
+            ],
+            [
+              19.82,
+              19.86
+            ],
+            [
+              19.9,
+              19.94
+            ],
+            [
+              19.98,
+              19.98
+            ],
+            [
+              21.04,
+              21.06
+            ],
+            [
+              21.1,
+              21.1
+            ],
+            [
+              21.14,
+              21.34
+            ],
+            [
+              21.54,
+              21.62
+            ],
+            [
+              21.7,
+              21.7
+            ],
+            [
+              21.78,
+              21.94
+            ],
+            [
+              22.2,
+              22.22
+            ]
+          ]
+        },
+        {
+          "reporting_band": 2.0,
+          "frames": 24,
+          "sample_duration_s": 0.48,
+          "runs_s": [
+            [
+              12.0,
+              12.0
+            ],
+            [
+              12.72,
+              12.76
+            ],
+            [
+              15.04,
+              15.06
+            ],
+            [
+              19.12,
+              19.12
+            ],
+            [
+              19.84,
+              19.84
+            ],
+            [
+              21.04,
+              21.06
+            ],
+            [
+              21.1,
+              21.1
+            ],
+            [
+              21.14,
+              21.22
+            ],
+            [
+              21.26,
+              21.3
+            ],
+            [
+              21.54,
+              21.54
+            ],
+            [
+              21.82,
+              21.84
+            ],
+            [
+              21.92,
+              21.94
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence_hashes": {
+    "data/indexes/retargeting/run_20261218_k1_complete_merge_v11/manifest.json": "5b4dd3d554d99fb2fcd43f7ed5bc8df90c5f6845126968cabd8e6699d639fa13",
+    "evaluation/diagnostics/k1_complete_merge_v11_geometry_v1/summary.json": "1aa084b25811b1f50e1108c6011aa4fea68127fc62eb4f2293f467cd0797eb7b",
+    "evaluation/diagnostics/k1_complete_merge_v11_dynamics_v1/report.json": "3237025b1801da9b557c87119010213e8bbf36d0ba1349b792309e8e7bd0d0bf",
+    "evaluation/diagnostics/k1_complete_merge_v11_quality_v1/report.json": "dd50ff786732280579ffbbf304df896f85f8959d951203ce1ceeb4c9d2bce5a2"
+  },
+  "rejected_controls": [
+    "k1_exact_flight90_v8: whole-clip force peaks worsened",
+    "k1_newton_root90_control_v13: necessary COM condition passed, full force peak worsened to 3.147 at 5.48s",
+    "k1_newton_root85_control_v13: primal infeasible under fixed-shape, sampled support, root bounds and COM-cone constraints"
+  ],
+  "next_diagnosis": [
+    "90_19: COM acceleration/friction and contact transitions at 3.68-3.98s; head yaw at 8.56s separately",
+    "85_14: COM/contact at 12.74 and 15.06s; root moment/contact around 21.26-21.92s; left elbow acceleration at 21.32s",
+    "Validate independent K1 training task, joint ordering, action bounds and motion loader before controlled training"
+  ],
+  "limitations": [
+    "Nominal XML dynamics and sampled interpolation, not measured loads or hardware validity",
+    "Reporting bands not calibrated universal training criteria",
+    "G1 references, original human data, baseline and K1 XML preserved"
+  ]
+}
