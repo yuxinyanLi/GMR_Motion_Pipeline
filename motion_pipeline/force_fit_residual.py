@@ -68,12 +68,15 @@ class ForceFitResidual:
             for sx,sy in [(1,1),(1,-1),(-1,1),(-1,-1)]:
                 row=np.zeros(total);row[j*3:j*3+3]=[sx,sy,-mu];friction.append(row)
         A=sparse.vstack([sparse.csc_matrix(E),sparse.eye(total),sparse.csc_matrix(np.array(friction).reshape(-1,total))],format='csc')
-        solver=osqp.OSQP();solver.setup(P=sparse.diags(np.r_[np.full(nw,1e-8),np.ones(m.nv)],format='csc'),q=np.zeros(total),A=A,l=np.r_[required,lo,np.full(len(friction),-np.inf)],u=np.r_[required,hi,np.zeros(len(friction))],verbose=False,eps_abs=1e-6,eps_rel=1e-6,max_iter=10000,polishing=True)
+        tolerance=getattr(self,'projection_tolerance',1e-6)
+        assert 0<tolerance<=1e-4
+        primal_tolerance=min(1e-4,100*tolerance)
+        solver=osqp.OSQP();solver.setup(P=sparse.diags(np.r_[np.full(nw,1e-8),np.ones(m.nv)],format='csc'),q=np.zeros(total),A=A,l=np.r_[required,lo,np.full(len(friction),-np.inf)],u=np.r_[required,hi,np.zeros(len(friction))],verbose=False,eps_abs=tolerance,eps_rel=tolerance,max_iter=10000,polishing=True)
         solution=solver.solve()
-        if solution.info.status_val not in (1,2) or solution.info.prim_res>1e-4:
+        if solution.info.status_val not in (1,2) or solution.info.prim_res>primal_tolerance:
             self.diagnostics['extended_qp_retries']+=1;solver.update_settings(max_iter=100000)
             solution=solver.solve()
-        if solution.info.status_val not in (1,2) or solution.info.prim_res>1e-4:
+        if solution.info.status_val not in (1,2) or solution.info.prim_res>primal_tolerance:
             # The projection is always feasible because the residual is free.
             # Use a different bounded least-squares formulation when ADMM stalls.
             # Four nonnegative cone-edge coefficients generate exactly the same

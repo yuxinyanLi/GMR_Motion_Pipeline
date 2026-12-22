@@ -12,12 +12,13 @@ from scipy import sparse
 from scipy.spatial.transform import Rotation
 from motion_pipeline.temporal_ik import TemporalSettings,solve_hinge_trajectory
 from motion_pipeline.trajectory_coordinates import TrajectoryCoordinates
-from motion_pipeline.plane_geometry import PlaneGeometry
+from motion_pipeline.plane_geometry import PlaneGeometry,nonredundant_floor_points
 from motion_pipeline.mesh_separation import MeshSeparation
 from motion_pipeline.force_fit_derivatives import FastForceFitResidual
 from motion_pipeline.k1_vector_force_fit import K1VectorForceFit
 from motion_pipeline.k1_peak_force_fit import K1PeakForceFit
 from motion_pipeline.rotation_smoothness import rotation_smoothness
+from motion_pipeline.pose_tracking import pose_tracking,point_tracking
 
 
 def sha(p):
@@ -75,11 +76,21 @@ def main():
     p.add_argument('--acceleration-cost',type=float,default=5e-5)
     p.add_argument('--root-angular-velocity-cost',type=float,default=0.)
     p.add_argument('--root-angular-acceleration-cost',type=float,default=0.)
+    p.add_argument('--pose-position-cost',type=float,default=0.)
+    p.add_argument('--pose-rotation-cost',type=float,default=0.)
+    p.add_argument('--contact-anchors',type=Path)
+    p.add_argument('--anchor-cost',type=float,default=0.)
+    p.add_argument('--projection-tolerance',type=float,default=1e-6,help='Numerical force-projection QP accuracy, not a physical acceptance threshold')
+    p.add_argument('--prune-floor-rows',action='store_true',help='Discard only tangent floor rows implied inside the current trust box')
     p.add_argument('--trust-radius',type=float,default=.15);a=p.parse_args()
     assert not(a.root_xyz and a.free_root)
     assert a.force_guard_relaxation>=1.
     assert a.joint_velocity>0 and a.joint_acceleration>0 and a.velocity_cost>=0 and a.acceleration_cost>=0
     assert a.root_angular_velocity_cost>=0 and a.root_angular_acceleration_cost>=0
+    assert a.pose_position_cost>=0 and a.pose_rotation_cost>=0
+    assert a.anchor_cost>=0 and (not a.anchor_cost or a.contact_anchors)
+    assert 0<a.projection_tolerance<=1e-4
+    assert not a.prune_floor_rows or a.all_floor_corners
     assert not (a.root_angular_velocity_cost or a.root_angular_acceleration_cost) or a.free_root
     assert not a.root_only or a.free_root
     assert not a.linear_force_guard or a.force_deadzone>0
@@ -129,6 +140,20 @@ def main():
     targets=trace['scaled_target_positions_m'];target_names=trace['scaled_target_names'].tolist()
     names_human=trace['human_joint_names'].tolist();human_quats=trace['human_quaternions_wxyz']
     target_quats={body:(Rotation.from_quat(human_quats[:,names_human.index(entry[0])],scalar_first=True)*Rotation.from_quat(entry[4],scalar_first=True)) for body,entry in mapping['ik_match_table2'].items()}
+    pose_tasks=[(m.body(body).id,targets[:,target_names.index(entry[0])],target_quats[body],bool(entry[1]),bool(entry[2])) for body,entry in mapping['ik_match_table2'].items()]
+    anchor_tasks=[]
+    if a.contact_anchors:
+        anchors=json.loads(a.contact_anchors.read_text('utf-8'))
+        assert anchors['motion_id']=='cmu:'+a.clip and anchors['seed_sha256']==sha(a.seed.resolve())
+        assert anchors['model_sha256']==sha(xml) and anchors['source_sha256']==sha(ROOT/anchors['source'])
+        assert np.array_equal(anchors['source_frame_indices'],full_source)
+        for task in anchors['tasks']:
+            i=task['frame'];assert 0<=i<len(full_q)
+            if start<=i<=end:
+                local=np.asarray(task['local_point_m']);target=np.asarray(task['target_world_m']);weight=task['confidence']
+                assert local.shape==target.shape==(3,) and np.isfinite(local).all() and np.isfinite(target).all() and 0<weight<=1
+                anchor_tasks.append((i-start,m.body(task['body']).id,local,target,weight))
+        shutil.copyfile(a.contact_anchors,out/'contact_anchors.json')
     def fidelity(poses):
         pos=[];rot=[]
         for i,pose in enumerate(poses):
@@ -147,12 +172,14 @@ def main():
     for module_name in ['k1_vector_force_fit.py','k1_peak_force_fit.py']:
         shutil.copyfile(ROOT/'motion_pipeline'/module_name,out/module_name)
     shutil.copyfile(ROOT/'motion_pipeline/rotation_smoothness.py',out/'rotation_smoothness.py')
+    shutil.copyfile(ROOT/'motion_pipeline/pose_tracking.py',out/'pose_tracking.py')
     fitter=None;force_initial=None;initial_force_cache=None;force_limits=None
     if a.force_weight:
         fm=mujoco.MjModel.from_xml_path(str(xml))
         force_frames=range(1,n-1) if window else range(n)
         force_class=K1PeakForceFit if a.force_deadzone else K1VectorForceFit if a.vector_force else K1ForceFit
         fitter=force_class(fm,coords,.02,force_frames,weight=a.force_weight,margin=.015)
+        fitter.projection_tolerance=a.projection_tolerance
         assert a.force_deadzone>=0 and (not a.force_deadzone or a.vector_force)
         fitter.deadzone=a.force_deadzone
         fitter.linearize_all_forces=a.linear_force_guard
@@ -199,11 +226,18 @@ def main():
                 pose,A,B=coords.interpolate(i,f,x,sample_jacobian);endpoints=[i,i+1];maps=[A,B]
             data.qpos[:]=pose;mujoco.mj_forward(m,data)
             floor_margin=0. if window and all(e<2 or e>=n-2 for e in endpoints) else a.floor_margin
+            rotation_cache={}
             for g in plane.geoms:
                 height,point=plane.lowest(data,g);minfloor=min(minfloor,height);floorv+=max(floor_margin-height,0.)**2
                 if sample_jacobian and height<.025:
                     corners=a.all_floor_corners and (a.floor_corner_scope=='all' or m.geom_contype[g] or m.geom_conaffinity[g])
                     points=plane.near_floor_points(data,g) if corners else [point]
+                    if corners and a.prune_floor_rows:
+                        body=int(m.geom_bodyid[g])
+                        if body not in rotation_cache:
+                            jpbody=np.zeros((3,m.nv));jrbody=np.zeros_like(jpbody);mujoco.mj_jacBody(m,data,jpbody,jrbody,body)
+                            rotation_cache[body]=np.hstack([jrbody@T for T in maps])
+                        points=nonredundant_floor_points(points,point,rotation_cache[body],a.trust_radius)
                     for support_point in points:
                         mujoco.mj_jac(m,data,jp,None,support_point,int(m.geom_bodyid[g]));add(endpoints,maps,-jp[2],float(support_point[2])-floor_margin)
             for body,mask in support_masks.items():
@@ -293,6 +327,14 @@ def main():
             angular_r,angular_J=rotation_smoothness(coords,x,.02,a.root_angular_velocity_cost,a.root_angular_acceleration_cost,jacobian)
             r=np.r_[r,angular_r]
             if jacobian:J=sparse.vstack([J,angular_J],format='csc')
+        if a.pose_position_cost or a.pose_rotation_cost:
+            pose_r,pose_J=pose_tracking(m,coords,x,pose_tasks,a.pose_position_cost,a.pose_rotation_cost,jacobian)
+            r=np.r_[r,pose_r]
+            if jacobian:J=sparse.vstack([J,pose_J],format='csc')
+        if a.anchor_cost:
+            anchor_r,anchor_J=point_tracking(m,coords,x,anchor_tasks,a.anchor_cost,jacobian)
+            r=np.r_[r,anchor_r]
+            if jacobian:J=sparse.vstack([J,anchor_J],format='csc')
         return r,J,G,np.array(hh),meta
     count=len(selected)
     root_prefix=6 if a.free_root else 3 if a.root_xyz else 0
@@ -315,6 +357,10 @@ def main():
         force_guard_limits=force_limits,force_guard_report=str(a.force_guard_report),
         force_guard_relaxation=a.force_guard_relaxation,
         root_angular_velocity_cost=a.root_angular_velocity_cost,root_angular_acceleration_cost=a.root_angular_acceleration_cost,
+        pose_position_cost=a.pose_position_cost,pose_rotation_cost=a.pose_rotation_cost,
+        contact_anchors=str(a.contact_anchors),anchor_cost=a.anchor_cost,
+        projection_tolerance=a.projection_tolerance,
+        prune_floor_rows=a.prune_floor_rows,
         note='K1-independent full-clip extension. Research budgets, not actuator speed ratings.'))
     def checkpoint(x,hist):
         poses=np.array([coords.pose(i,x[i]) for i in range(n)])
@@ -334,6 +380,8 @@ def main():
     with (out/'robot_motion.pkl').open('wb') as f:pickle.dump(dict(fps=50.,root_pos=poses[:,:3],root_rot=poses[:,[4,5,6,3]],dof_pos=poses[:,7:]),f)
     write(out/'optimization.json',history);shutil.copyfile(parent/'mapping.json',out/'mapping.json')
     inputs=[parent/'trace.npz',parent/'report.json',a.seed.resolve(),xml,Path(__file__),ROOT/'motion_pipeline/rotation_smoothness.py']
+    inputs.append(ROOT/'motion_pipeline/pose_tracking.py')
+    if a.contact_anchors:inputs.append(a.contact_anchors.resolve())
     if a.force_guard_report:inputs.append(a.force_guard_report.resolve())
     if a.contacts:
         inputs.append(a.contacts.resolve());shutil.copyfile(a.contacts,out/'source_contacts.json')

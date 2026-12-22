@@ -1,0 +1,52 @@
+{
+  "status": "pose_fidelity_improved_candidate_pending_contact_and_visual_review",
+  "reference": "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261221_k1_85_pose_tracking_v3/reference/cmu85_14_K1_50fps.npz",
+  "sha256": "f69db815cdc35cc9d134192a51ed770b2b077a8be8ad5c523a40bb5195deec06",
+  "frames": 1237,
+  "fps": 50,
+  "unchanged_outside_frames_inclusive": [
+    927,
+    1148
+  ],
+  "fidelity": {
+    "mean_m": 0.08862501349631453,
+    "p95_m": 0.16764506697337614,
+    "mean_orientation_deg": 12.307143299924126,
+    "note": "Mapped body origins and rotations; includes zero-position-weight upstream tasks, not marker fitting accuracy"
+  },
+  "dynamics": {
+    "motion_id": "cmu:85_14",
+    "reference": "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261221_k1_85_pose_tracking_v3/reference/cmu85_14_K1_50fps.npz",
+    "sha256": "f69db815cdc35cc9d134192a51ed770b2b077a8be8ad5c523a40bb5195deec06",
+    "frames": 1237,
+    "all_frames_solved": true,
+    "contact_query_margin_m": 0.015,
+    "component_median": 0.11963397860772576,
+    "component_p95": 0.7627318979319707,
+    "component_peak": 1.3498229877895376,
+    "component_peak_time_s": 15.14,
+    "root_force_residual_peak_over_bw": 1.5962998571260802,
+    "no_candidate_contact_frames": 85,
+    "limitations": "Candidate contact and nominal XML motor-force bounds, not measured forces, calibrated training criteria, closed-loop tracking or hardware proof"
+  },
+  "geometry_200hz": {
+    "samples": 4945,
+    "minimum_physical_surface_z_m": 2.7009631140675894e-05,
+    "minimum_visual_surface_z_m": 2.6835882694507124e-05,
+    "physical_penetration_over_1mm_samples": 0,
+    "physical_penetration_over_10mm_samples": 0,
+    "internal_negative_contact_samples": 0
+  },
+  "limitations": [
+    "User reported both reference MP4 and independent control simulation unsatisfactory; no controller attribution is claimed.",
+    "Geometric candidate contact absence increased from 54 to 85 frames and is unresolved.",
+    "Force residual P95 increased from 0.729734 to 0.762732, despite unchanged peak.",
+    "No visual or physical-execution acceptance; do not replace delivered/downloaded v4 automatically."
+  ],
+  "evidence": {
+    "evaluation\\diagnostics\\k1_85_pose_tracking_20261221_v3_quality\\report.json": "caa66449891f9029c014e0fd69f26a27291e18cc2705a7edb15248a6c885ac48",
+    "evaluation\\diagnostics\\k1_85_pose_tracking_20261221_v3_dynamics\\report.json": "c7523d770bf0f8f2396286ab30eaa5534819011f104f2a0beea794c0c1fba092",
+    "evaluation\\diagnostics\\k1_85_pose_tracking_20261221_v3_geometry\\summary.json": "260071f777e93be306904f34d6327f78ab9cb3d737ffb02304b6895d4912e126"
+  },
+  "training_started": false
+}

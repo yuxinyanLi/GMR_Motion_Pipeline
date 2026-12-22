@@ -1,0 +1,13 @@
+{
+  "robot": "booster_k1",
+  "references": [
+    {
+      "motion_id": "cmu:85_14",
+      "output_dir": "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261221_k1_85_pose_tracking_v1",
+      "reference": "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261221_k1_85_pose_tracking_v1/reference/cmu85_14_K1_50fps.npz",
+      "sha256": "7f3319a509aab0f22fda5588da7dc6ba26fecd491574dad2fbf9c45efb405d84",
+      "frames": 1237,
+      "training_eligible": false
+    }
+  ]
+}

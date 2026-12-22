@@ -1,0 +1,30 @@
+{
+  "robot": "booster_k1",
+  "selection_date": "2026-12-21",
+  "selection_status": "user_selected_for_controlled_trial",
+  "selection_basis": "User reviewed the complete v11 video and judged it suitable for inclusion in training motion data.",
+  "automatic_replacement_allowed": false,
+  "training_started": false,
+  "diagnostic_record": "docs/质量排查/run_20261221_k1_85_pose_review_v1/85_14_v11_人工视频复核.md",
+  "references": [
+    {
+      "motion_id": "cmu:85_14",
+      "output_dir": "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261221_k1_85_foot_anchor_v11",
+      "reference": "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261221_k1_85_foot_anchor_v11/reference/cmu85_14_K1_50fps.npz",
+      "sha256": "558cd2f0870d9014fb0d2999d2518bac3ff99ccccbfabbc50264c89381d1d02a",
+      "frames": 1237,
+      "fps": 50,
+      "timestamp_span_s": 24.72,
+      "user_selected_for_trial": true,
+      "training_eligible": false,
+      "eligibility_note": "Existing automatic diagnostic eligibility remains false. User visual acceptance selects this exact file for an optional controlled trial; it does not override unresolved numerical findings.",
+      "review_video": "visualization/demos/k1_review_20261221_contact_v11_pending/cmu85_14_K1_CONTACT_v11_PENDING_FULL_50fps.mp4",
+      "review_video_sha256": "1917962852652fff496cfb17622b501dd2046555ad4341fdd996d7783522c649",
+      "known_limitations": [
+        "10-18 s source-support review still identifies material-point sliding and support-height discrepancies.",
+        "This exact candidate has not passed a complete independent final dynamics review.",
+        "No closed-loop policy tracking, training result or hardware validation is available for this candidate."
+      ]
+    }
+  ]
+}
